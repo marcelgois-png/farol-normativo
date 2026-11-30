@@ -28,6 +28,10 @@ data_coleta: 2026-11-30
 
 **Normas da UFPB que a citam (1):** UFPB-GR-PORT-124-2021
 
+**Esta norma sobre outras:**
+
+- **REVOGA (total)** UFPB-GR-PORT-323-2020 (norma inteira) — nesta norma: art. 1º
+
 **Outras normas sobre esta:**
 
 - **REVOGA (total)** por UFPB-GR-PORT-124-2021 (texto (Boletim de Serviço))

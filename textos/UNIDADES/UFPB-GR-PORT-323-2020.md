@@ -6,7 +6,7 @@ numero: "323/2020"
 data: "2020-10-16"
 nivel: N10
 situacao: "revogada"
-situacao_base: "revogada por UFPB-GR-PORT-243-2022 (art. 1º); texto lido na Rodada 6"
+situacao_base: "revogada por UFPB-GR-PORT-60-2021 (art. 1º); texto lido na Rodada 6"
 ementa: "Dispõe sobre as medidas de prevenção e adequação do funcionamento da Universidade Federal da Paraíba às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19)."
 fonte_oficial: https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=441
 arquivo_local: "originais_boletins/bs_0441__BS_41-2020.pdf"
@@ -20,13 +20,13 @@ data_coleta: 2026-11-30
 
 **Ementa:** Dispõe sobre as medidas de prevenção e adequação do funcionamento da Universidade Federal da Paraíba às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19).
 
-**Situação no acervo:** revogada — revogada por UFPB-GR-PORT-243-2022 (art. 1º); texto lido na Rodada 6
+**Situação no acervo:** revogada — revogada por UFPB-GR-PORT-60-2021 (art. 1º); texto lido na Rodada 6
 
 **Publicação:** Boletim de Serviço da UFPB nº 41/2020, de 26/10/2020
 
 **Fonte oficial:** https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=441 (arquivo: https://sig-arq.ufpb.br/arquivos/20202540597fb22579521ff6e3af37cef/BS_41-2020.pdf)
 
-**Normas da UFPB que a citam (4):** UFPB-GR-PORT-243-2022, UFPB-GR-PORT-347-2020, UFPB-PRPG-PORT-02-2021, UFPB-PRPG-PORT-06-2021
+**Normas da UFPB que a citam (6):** UFPB-GR-PORT-243-2022, UFPB-GR-PORT-244-2022, UFPB-GR-PORT-347-2020, UFPB-GR-PORT-60-2021, UFPB-PRPG-PORT-02-2021, UFPB-PRPG-PORT-06-2021
 
 **Esta norma sobre outras:**
 
@@ -35,7 +35,9 @@ data_coleta: 2026-11-30
 **Outras normas sobre esta:**
 
 - **ALTERA** por UFPB-GR-PORT-347-2020 (texto (Boletim de Serviço))
+- **REVOGA (total)** por UFPB-GR-PORT-60-2021 (texto (Boletim de Serviço))
 - **REVOGA (total)** por UFPB-GR-PORT-243-2022 (texto (Boletim de Serviço))
+- **REVOGA (total)** por UFPB-GR-PORT-244-2022 (texto (Boletim de Serviço))
 
 **Fundamenta-se em:** BR-LEI-13979-2020, BR-LEI-9394-1996, BR-LEI-9784-1999, BR-MEC-PORT-544-2020, BR-MEC-PORT-572-2020, UFPB-CONSEPE-RES-19-2020, UFPB-CONSUNI-RES-02-2020
 

@@ -6,59 +6,59 @@ Data: 30/11/2026. Fonte: Boletins de Serviço da UFPB publicados no portal públ
 
 | | Antes (Rodada 5) | Depois (Rodada 6) |
 |---|---|---|
-| Normas na base | 7.772 | 7.867 |
-| Normas com texto integral | 3.728 | **3.811** (+83) |
-| — de unidades, pró-reitorias e Reitoria (N9 e N10) | 8 | **86** |
-| Relações | 30.203 | 30.670 (+467) |
-| Relações estruturais (altera, revoga, regulamenta…) | 5.614 | 5.643 |
-| Fila de coleta (sem texto, no escopo D104) | 613 | 635 |
+| Normas na base | 7.772 | 7.979 |
+| Normas com texto integral | 3.728 | **3.891** (+163) |
+| — de unidades, pró-reitorias e Reitoria (N9 e N10) | 8 | **157** |
+| Relações | 30.203 | 30.999 (+796) |
+| Relações estruturais (altera, revoga, regulamenta…) | 5.614 | 5.680 |
+| Fila de coleta (sem texto, no escopo D104) | 613 | 671 |
 
-**Leitura dos números.** O Boletim de Serviço é, na prática, a única fonte oficial on-line das portarias e instruções normativas da Reitoria e das pró-reitorias publicadas desde 2016: antes desta rodada o acervo tinha só 8 atos desse nível com texto. A maior parte do boletim, porém, é ato de pessoal (cerca de 31 mil dos 32 mil atos lidos), que não é norma e não entrou na base (D110). O aumento da fila (+22) vem, quase todo, de atos federais de pessoal citados pelas portarias (instruções normativas do SIPEC, portarias do Ministério da Economia) e portarias da Reitoria revogadas que não estavam nos boletins baixados.
+**Leitura dos números.** O Boletim de Serviço é, na prática, a única fonte oficial on-line das portarias e instruções normativas da Reitoria e das pró-reitorias: antes desta rodada o acervo tinha só 8 atos desse nível com texto; agora tem 157. A maior parte do boletim, porém, é ato de pessoal (cerca de 42 mil dos 43,8 mil atos lidos), que não é norma e não entrou na base (D110). O aumento da fila (+58) vem, quase todo, de atos federais citados pelas portarias (decretos e instruções normativas de pessoal e de contratações, portarias do Ministério da Economia e da CGU) e de portarias de unidades revogadas ou citadas que não foram publicadas nos boletins.
 
 ## 1. Coleta
 
-- **Inventário completo**: 702 boletins, de 1/2014 (22/01/2014) a 49/2026 (23/11/2026), com número, data e endereço no SIPAC (`base/boletins/inventario_boletins.csv`). Para 621 deles foi registrado também o endereço direto do PDF no sig-arq.
-- **Baixados nesta rodada: 405 boletins** (1,8 GB), quase todos de 2016 a 2022, mais 6 edições antigas com nome no formato do SIPAC (`legado_BS_<n><ano>.pdf`).
-- **Pendentes: 297 boletins** — cerca de 220 de 2023 a 2026 (o Chrome bloqueou os downloads automáticos do sig-arq até a liberação do site, e a retomada foi barrada pela proteção de permissões da sessão) e cerca de 75 de 2014 a 2018, que o SIPAC entrega como download direto. Os endereços estão no inventário; a coleta continua na próxima rodada.
-- **Texto**: camada de texto dos PDFs (pdftotext). Só 2 edições têm menos de 2 mil caracteres (BS 8/2017 e 6/2017) e ficam para OCR.
+- **Inventário completo e coleta completa**: 702 boletins, de 1/2014 (22/01/2014) a 49/2026 (23/11/2026), todos baixados e com texto extraído (`base/boletins/inventario_boletins.csv`, com o endereço no SIPAC, o endereço direto no sig-arq quando houver e o SHA-256 de cada PDF).
+- Os boletins de 2014 a 2018 chegam do SIPAC como download direto com nome sem extensão (`BS_<n><ano>`); foram guardados como `legado_BS_<n><ano>.pdf`. Os demais, como `bs_<idBoletim>__BS_<n>-<ano>.pdf`. Os BS 10/2016 e 43/2018 foram baixados manualmente pela coordenação.
+- **Texto**: camada de texto dos PDFs (pdftotext). Duas edições têm menos de 2 mil caracteres (BS 8/2017 e 6/2017) e ficam para OCR.
 
 ## 2. Separação dos atos e seleção
 
-`divide.py` separa cada edição em atos pelo cabeçalho (PORTARIA, RESOLUÇÃO, INSTRUÇÃO NORMATIVA, ORDEM DE SERVIÇO, EDITAL, ATO, DECISÃO com número), descartando o cabeçalho e o rodapé das páginas e as linhas de preâmbulo que só citam outra norma. Resultado: **32.304 atos**, assim classificados:
+`divide.py` separa cada edição em atos pelo cabeçalho (PORTARIA, RESOLUÇÃO, INSTRUÇÃO NORMATIVA, ORDEM DE SERVIÇO, EDITAL, ATO, DECISÃO com número), descartando cabeçalho e rodapé das páginas e as linhas de preâmbulo que só citam outra norma. Resultado: **43.807 atos**:
 
 | Classe | Atos |
 |---|---|
-| Pessoal (designação, dispensa, progressão, férias, PAD, comissões…) | 31.327 |
-| Administrativo (retificação, credenciamento, delegação para assinar termo…) | 354 |
-| Resoluções dos conselhos superiores | 281 |
-| Normativo (portaria ou instrução normativa com regra geral) | 173 |
-| Editais | 122 |
-| Outras resoluções (conselhos de centro, departamentos, colegiados, PPGs) | 47 |
+| Pessoal (designação, dispensa, progressão, férias, PAD, comissões…) | 41.786 |
+| Administrativo (retificação, credenciamento, delegação para assinar termo…) | 733 |
+| Normativo (portaria ou instrução normativa com regra geral) — candidato | 531 |
+| Resoluções dos conselhos superiores | 489 |
+| Editais | 198 |
+| Outras resoluções (conselhos de centro, departamentos, colegiados, PPGs) | 70 |
 
-`r6_ids.py` atribui órgão, número, ano e ID a cada candidato (o órgão das resoluções vem da cláusula "O CONSELHO…, no uso de suas atribuições"; o das portarias, da sigla do cabeçalho ou da assinatura). `r6_seleciona.py` decide pelo dispositivo principal (art. 1º, ou art. 2º quando o 1º só revoga): entram os atos que estabelecem normas, critérios ou procedimentos, disciplinam, regulamentam, delegam ou subdelegam competência, instituem política, programa ou auxílio; ficam fora designações, comissões, prorrogações, retificações de ato de pessoal e equivalências de componentes curriculares. A revisão manual (`r6_ajustes.json`) acrescentou 10 atos, excluiu 1 (recorte que só trouxe o bloco de assinatura do SIPAC), resolveu 15 casos sem órgão ou número e corrigiu o ano de 1 ID. Decisão de cada candidato em `scripts/r6/decisoes_r6.tsv`.
+`r6_ids.py` atribui órgão, número, ano e ID (órgão das resoluções pela cláusula "O CONSELHO…, no uso de suas atribuições"; das portarias pela sigla do cabeçalho ou pela assinatura). `r6_seleciona.py` decide pelo dispositivo principal (art. 1º, ou art. 2º quando o 1º só revoga) e pela ementa: entram os atos que estabelecem normas, critérios ou procedimentos, disciplinam, regulamentam, delegam ou subdelegam competência, instituem política, programa, auxílio ou comitê permanente; ficam fora designações, comissões, grupos de trabalho, equipes de planejamento de contratação, prorrogações, retificações de ato de pessoal e equivalências de componentes curriculares. A revisão manual (`r6_ajustes.json`) decidiu os 60 atos sem órgão ou número identificável (entre os excluídos, atos da Procuradoria Federal, minutas sem número e linhas de bibliografia), acrescentou 10 atos, retirou 5 (entre eles 2 recortes incompletos) e corrigiu 1 ID. Decisão de cada candidato em `scripts/r6/decisoes_r6.tsv`.
 
 ## 3. O que entrou na base
 
-- **72 normas novas**: 59 portarias e instruções normativas (N10), 13 resoluções de conselho de centro, departamento, colegiado de curso e PPG (N9) e 2 resoluções do CONSUNI ausentes do SIGRH (20/2018 e 21/2018, D107). Destaques: medidas de enfrentamento da covid-19 (Portarias GR 90, 120, 154, 231 e 323/2020 e a cadeia de retorno ao trabalho presencial de 2021–2022), jornada de trabalho e controle de frequência dos técnico-administrativos (Portarias GR 164 e 165/2019), delegações de competência ao Pró-Reitor de Gestão de Pessoas (GR 230, 235 e 236/2019), heteroidentificação (IN 02/2020), diárias e passagens (IN 01/2020), colação de grau (IN PRG 03/2021, 01, 02 e 07/2022), fiscalização de contratos (GR 640/2021), comunicação institucional (IN conjunta ASCOM/SCS 02/2023).
-- **6 normas da fila** ganharam texto: Portarias GR 154/2020, 164/2019, 244/2022 e 323/2020 e Portarias PRPG 46/2017 e 65/2020.
-- **3 resoluções do CONSEPE com arquivo ruim no SIGRH** passaram a ter texto pelo boletim: 18/2019 e 15/2021 (arquivo sem texto) e 01/2021 (arquivo com outra norma) — D105.
-- **303 resoluções do CONSUNI e do CONSEPE** que já tinham texto foram conferidas com a publicação no boletim: o art. 1º coincide. A segunda publicação ficou anotada no campo `obs`. Em 4 casos o boletim traz, com o mesmo número, ato de outro assunto (D106); nada foi alterado.
+- **152 normas novas**: 113 portarias e instruções normativas (N10), 28 resoluções de conselho de centro, departamento, colegiado de curso, PPG e órgãos (N9) e 11 resoluções do CONSUNI que não estavam na base — 20 e 21/2018 (ausentes do SIGRH, D107) e 23 a 31/2026 (posteriores à última coleta do SIGRH: regimentos do CTDR e do CRAS, IPE-UFPB, dispositivos digitais nas escolas vinculadas, Política de Qualidade de Vida no Trabalho, escolha de diretores de Centro, cursos técnico em Enfermagem e de Educação Especial).
+- Destaques entre as portarias: medidas da covid-19 (GR 90, 120, 154, 231 e 323/2020) e o retorno ao trabalho presencial (2021–2022); jornada e frequência dos técnico-administrativos (GR 164 e 165/2019, GR 60 e 31/2026, flexibilização da jornada); delegações de competência (GR 230, 235 e 236/2019; 31/2025; 94/2023; 536, 609 e 610/2016); heteroidentificação (IN 02/2020; GR 74/2023, 153 e 186/2024); política de comunicação (GR 102/2024); segurança da informação (GR 18/2024, 50/2025); Plano de Integridade (GR 284 e 285/2025) e Manual sobre Nepotismo (GR 207/2026); sigilo de documentos (GR 157/2025); fiscalização de contratos (GR 640/2021, PRA 91/2024); colação de grau e estágios (instruções normativas da PRG de 2021 a 2025); diárias e passagens (IN PRA 01/2014 e IN 01/2020); normas do CRAS (2025–2026).
+- **8 normas da fila** ganharam texto: Portarias GR 154/2020, 164/2019, 21/2025, 244/2022, 31/2026 e 323/2020 e Portarias PRPG 46/2017 e 65/2020.
+- **3 resoluções do CONSEPE com arquivo ruim no SIGRH** passaram a ter texto pelo boletim: 18/2019 e 15/2021 (sem texto) e 01/2021 (arquivo com outra norma) — D105.
+- **497 resoluções do CONSUNI e do CONSEPE** que já tinham texto foram conferidas com a publicação no boletim (o art. 1º coincide); a segunda publicação ficou anotada no campo `obs`. Em 9 casos o boletim traz, com o mesmo número, ato de outro assunto (D106); nada foi alterado.
 
 ## 4. Relações
 
-- **467 relações novas** (247 REMETE A, 191 FUNDAMENTA-SE EM, 21 REVOGA total, 8 ALTERA), tiradas pelo extrator das rodadas anteriores (`scripts/extrator.py`) e por uma extração complementar de revogação, retificação e alteração entre atos de unidade (D109).
-- **17 normas marcadas revogadas** pelos atos da rodada, entre elas a cadeia das medidas da covid-19 (GR 90 → 120 → 154 → 231 → 323/2020, esta revogada pela GR 243/2022), as regras de horário do prédio da Reitoria (GR 2238/2016 → 39/2017 → 137/2017 e 223/2019) e as instruções normativas de colação de grau da PRG.
-- **90 citações reidentificadas** (D108 e padrão D91 das instruções normativas federais: `BR-SGP-IN-19-2020`, `BR-SGP-IN-90-2021` etc.); 29 autocitações do cabeçalho descartadas.
+- **796 relações novas** (449 REMETE A, 281 FUNDAMENTA-SE EM, 42 REVOGA total, 2 REVOGA parcial, 21 ALTERA, 1 REGULAMENTA), tiradas pelo extrator das rodadas anteriores (`scripts/extrator.py`) e por uma extração complementar de revogação, retificação e alteração entre atos de unidade, inclusive listas ("Ficam revogadas a IN 04/2022 e a IN 07/2022") (D109).
+- **26 normas marcadas revogadas** pelos atos da rodada, entre elas a cadeia das medidas da covid-19 (GR 90 → 120 → 154 → 231 → 323/2020, esta revogada pela GR 243/2022), a do retorno presencial (GR 60/2021, revogada pela 124/2021; GR 125/2021 → 1061 → 1179/2021 → 244/2022), as regras de horário do prédio da Reitoria (GR 2238/2016 → 39/2017 → 137/2017 e 223/2019) e as instruções normativas de colação de grau da PRG (02 e 03/2021, 02, 04 e 07/2022, 01/2018).
+- **162 citações reidentificadas** (D108 e padrão D91 das instruções normativas federais, ex.: `BR-SGP-IN-90-2021`, `BR-MGI-IN-23-2023`); 64 autocitações do cabeçalho descartadas; 1 revogação de anexo corrigida de total para parcial (Res. CCP 06/2017).
 
 ## 5. Conferência por amostra
 
-Amostra aleatória de 20 das 83 normas com texto do boletim: número e ano do ID conferem com o cabeçalho do ato em todas; a data do ato nunca é posterior à da edição do boletim. Varredura do fecho ("entra em vigor", "publique-se"): 4 atos sem a fórmula; 3 terminam com local, data e assinatura (estão completos) e 1 — **Portaria GR 165/2019** — está incompleto porque a camada de texto do PDF do BS 23/2019 termina no art. 3º. O aviso foi registrado na ficha e no texto.
+Amostra aleatória de 25 das 163 normas com texto do boletim: número e ano do ID conferem com o cabeçalho do ato em todas; a data do ato nunca é posterior à da edição do boletim. Varredura do fecho ("entra em vigor", "publique-se", local e data, assinatura digital): só a **Portaria GR 165/2019** está incompleta, porque a camada de texto do PDF do BS 23/2019 termina no art. 3º; o aviso foi registrado na ficha e no texto. Varredura de textos curtos: 2 recortes incompletos (Res. LMCA 01/2023 e Res. CPT-CCTE 01/2025) foram retirados e ficam para nova leitura.
 
 ## 6. Fila e próximos passos
 
-- Baixar os 297 boletins pendentes (2014–2018 e 2023–2026) e rodar os mesmos scripts; os de 2023–2026 devem trazer as normas mais recentes da Reitoria e das pró-reitorias.
-- OCR das 2 edições sem camada de texto (BS 8/2017 e 6/2017).
-- Levar à SODS, junto com o pedido das resoluções não localizadas, as 4 divergências de numeração (D106) e a ausência das Res. CONSUNI 20 e 21/2018 no SIGRH (D107).
-- Índice completo dos 32 mil atos (inclusive os de pessoal) está no acervo local (`_texto_boletins` e `atos.jsonl`), fora do repositório, para consulta interna.
+- OCR das 2 edições sem camada de texto (BS 8/2017 e 6/2017) e nova leitura dos 2 recortes incompletos.
+- Levar à SODS, junto com o pedido das resoluções não localizadas, as 9 divergências de numeração (D106) e a ausência das Res. CONSUNI 20 e 21/2018 no SIGRH (D107).
+- Atualizar o SIGRH das resoluções de 2026 (o boletim mostrou CONSUNI 23 a 31/2026, ainda fora da última coleta).
+- Índice completo dos 43,8 mil atos (inclusive os de pessoal) está no acervo local (`originais_boletins\indice_atos_boletins.csv`), fora do repositório, para consulta interna.
 
 > O Farol orienta e não decide: não substitui parecer da Procuradoria Federal junto à UFPB nem a deliberação dos conselhos.

@@ -26,6 +26,8 @@ data_coleta: 2026-11-30
 
 **Fonte oficial:** https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=647 (arquivo: https://sig-arq.ufpb.br/arquivos/202313100918145109826706ab4157fc0/BS_12-2023.pdf)
 
+**Normas da UFPB que a citam (1):** UFPB-GR-PORT-102-2024
+
 **Fundamenta-se em:** BR-CF-1988, BR-LEI-12527-2011, UFPB-CONSUNI-RES-07-2002
 
 > Transcrição para consulta, recortada da edição do Boletim de Serviço. Não substitui a publicação oficial (link acima).

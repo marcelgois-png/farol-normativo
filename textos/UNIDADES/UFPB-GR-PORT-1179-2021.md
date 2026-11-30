@@ -31,6 +31,7 @@ data_coleta: 2026-11-30
 **Esta norma sobre outras:**
 
 - **REVOGA (total)** UFPB-GR-PORT-1061-2021 (norma inteira) — nesta norma: art. 1º
+- **REVOGA (total)** UFPB-GR-PORT-125-2021 (norma inteira) — nesta norma: art. 1º
 
 **Outras normas sobre esta:**
 

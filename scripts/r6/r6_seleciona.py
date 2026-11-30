@@ -19,6 +19,11 @@ def art_apos_revoga(t):
     return m.group(1) if m else ''
 
 
+FORTE_EXCLUI = re.compile(r'(instituir\s+(?:a|as)\s+equipes?|fica(?:m)?\s+(?:institu[íi]d[ao]s?|criad[ao]s?|constitu[íi]d[ao]s?)[^.]{0,80}?(?:comiss[ãa]o|grupo\s+de\s+trabalho|equipe)|'
+                          r'institu\w*\s+(?:o\s+)?grupo\s+de\s+trabalho|criar\s+o\s+grupo|^\W*(?:\d+\W*)?constituir|^\W*(?:\d+\W*)?nomear|'
+                          r'estabelec\w*\s+a\s+equival|as\s+atribui[çc][õo]es\s+do\(?a?\)?\s+gestor|esta\s+portaria\s+cria\s+a\s+comiss[ãa]o\s+(?!institucional\s+de\s+heteroid))', re.I)
+EMENTA_EXCLUI = re.compile(r'Disp[õo]e\s+sobre\s+(?:a\s+)?(?:nomea|designa|revoga[çc][ãa]o\s+da\s+portaria|altera[çc][ãa]o\s+da\s+portaria[^.]{0,120}?grupo\s+de\s+trabalho|composi)', re.I)
+
 rows = []
 for a in R:
     t = a['texto']
@@ -46,6 +51,8 @@ for a in R:
         dec, mot = 'excluir', 'ato de órgão federal (Procuradoria/ME), não da UFPB'
     elif a['nivel'] == 'N9':
         dec, mot = 'incluir', 'resolução de conselho de centro, departamento, colegiado ou PPG'
+    elif FORTE_EXCLUI.search(alvo) or EMENTA_EXCLUI.search(t[:400]):
+        dec, mot = 'excluir', 'comissão, grupo de trabalho, equipe, designação ou equivalência (' + re.sub(r'\s+', ' ', alvo[:60]) + ')'
     elif EXCLUI.search(alvo) and not INCLUI.search(alvo):
         dec, mot = 'excluir', 'ato de pessoal ou administrativo (' + re.sub(r'\s+', ' ', alvo[:60]) + ')'
     elif INCLUI.search(alvo) or re.search(r'\bDisp[õo]e sobre|\bEstabelece\b|\bRegulamenta\b|\bDisciplina\b|\bInstrui sobre', ementa_pre):

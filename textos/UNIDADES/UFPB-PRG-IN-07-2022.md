@@ -5,8 +5,8 @@ orgao: "PRG"
 numero: "07/2022"
 data: "2022-12-16"
 nivel: N10
-situacao: ""
-situacao_base: ""
+situacao: "revogada"
+situacao_base: "revogada por UFPB-PRG-IN-01-2023 (art. 24); texto lido na Rodada 6"
 ementa: "Estabelece os padrões administrativos relacionados ao pedido de colação de grau e de concessão do prêmio “Láurea Acadêmica Destaque da Graduação” referente aos cursos superiores (presenciais e a distância) da Universidade Federal da Paraíba"
 fonte_oficial: https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=634
 arquivo_local: "originais_boletins/bs_0634__BS_72-2022.pdf"
@@ -20,15 +20,23 @@ data_coleta: 2026-11-30
 
 **Ementa:** Estabelece os padrões administrativos relacionados ao pedido de colação de grau e de concessão do prêmio “Láurea Acadêmica Destaque da Graduação” referente aos cursos superiores (presenciais e a distância) da Universidade Federal da Paraíba
 
-**Situação no acervo:** sem alteração ou revogação registrada
+**Situação no acervo:** revogada — revogada por UFPB-PRG-IN-01-2023 (art. 24); texto lido na Rodada 6
 
 **Publicação:** Boletim de Serviço da UFPB nº 72/2022, de 29/12/2022
 
 **Fonte oficial:** https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=634 (arquivo: https://sig-arq.ufpb.br/arquivos/20222051655d644865394fac95f9dad0a/BS_72-2022.pdf)
 
+**Normas da UFPB que a citam (3):** UFPB-PRG-IN-01-2023, UFPB-PRG-IN-02-2025, UFPB-PRG-IN-03-2025
+
 **Esta norma sobre outras:**
 
 - **REVOGA (total)** UFPB-PRG-IN-02-2022 (norma inteira) — nesta norma: art. 27
+
+**Outras normas sobre esta:**
+
+- **REVOGA (total)** por UFPB-PRG-IN-01-2023 (texto (Boletim de Serviço))
+- **REVOGA (total)** por UFPB-PRG-IN-02-2025 (texto (Boletim de Serviço))
+- **REVOGA (total)** por UFPB-PRG-IN-03-2025 (texto (Boletim de Serviço))
 
 **Fundamenta-se em:** UFPB-CONSEPE-RES-29-2020, UFPB-CONSUNI-RES-07-2002, UFPB-CONSUNI-RES-20-2019, UFPB-CONSUNI-RES-257-1979, UFPB-REGIMENTO-GERAL
 

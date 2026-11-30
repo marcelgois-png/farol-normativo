@@ -12,7 +12,11 @@
   "UFPB-SSG-SINFRA-PORT-03-2019": "portaria conjunta SSG/SINFRA de caráter normativo (revisão manual)"
  },
  "excluir": {
-  "UFPB-CDSR-RES-02-2020": "recorte do boletim só trouxe o bloco de assinatura do SIPAC; texto do ato não identificado"
+  "UFPB-CDSR-RES-02-2020": "recorte do boletim só trouxe o bloco de assinatura do SIPAC; texto do ato não identificado",
+  "UFPB-CCHSA-PORT-10-2023": "grupo de trabalho voluntário do PPGCAG",
+  "UFPB-GR-PORT-85-2025": "constitui comissão",
+  "UFPB-LMCA-RES-01-2023": "recorte incompleto: o texto do ato termina no preâmbulo (separação da edição); fica para nova leitura",
+  "UFPB-CPT-CCTE-RES-01-2025": "recorte só trouxe o bloco de assinatura do SIPAC; texto do ato não identificado"
  },
  "pendentes": {
   "33/2017|ORDEM DE SERVIÇO N.º 03/2017/PF-UFPB/PGF/AGU": [
@@ -94,6 +98,236 @@
    "incluir",
    "UFPB-DECA-CT-RES-01-2021",
    "colegiado do Departamento de Engenharia Civil e Ambiental (CT)"
+  ],
+  "13/2023|RESOLUÇÃO Nº 01/2023 DO COMITÊ GESTOR": [
+   "incluir",
+   "UFPB-LMCA-RES-01-2023",
+   "Comitê Gestor do Laboratório Multiusuário de Caracterização e Análises"
+  ],
+  "18/2023|PORTARIA, 049 DE 27 DE ABRIL DE 2023": [
+   "incluir",
+   "UFPB-GR-PORT-49-2023",
+   "Reitoria: orientações à SSI para eventos"
+  ],
+  "20/2023|INSTRUÇÃO NORMATIVA Nº 01 , DE 10 DE MAIO DE 2023": [
+   "incluir",
+   "UFPB-SOF-IN-01-2023",
+   "Superintendência de Orçamento e Finanças"
+  ],
+  "28/2023|PORTARIA Nº 074, DE 27 DE JUNHO DE 2023": [
+   "incluir",
+   "UFPB-GR-PORT-74-2023",
+   "Reitoria (Vice-Reitora no exercício): heteroidentificação"
+  ],
+  "7/2024|RESOLUÇÃO Nº 385": [
+   "excluir",
+   "",
+   "trecho de edital; cabeçalho é citação"
+  ],
+  "8/2024|INSTRUÇÃO NORMATIVA n. 00001/2024/DEPJUR": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU), não da UFPB"
+  ],
+  "12/2024|RESOLUÇÃO N. 01/2024": [
+   "incluir",
+   "UFPB-COLEG-AGROECOLOGIA-RES-01-2024",
+   "colegiado do curso de Agroecologia (estágio)"
+  ],
+  "35/2024|PORTARIA Nº 38 / 2024 - CPT-SG": [
+   "excluir",
+   "",
+   "ato administrativo do CPT"
+  ],
+  "52/2024|RESOLUÇÃO CNE/CP nº 2": [
+   "excluir",
+   "",
+   "linha de bibliografia de PPC"
+  ],
+  "53/2024|RESOLUÇÃO nº 01/2024": [
+   "excluir",
+   "",
+   "recorte só com números de página"
+  ],
+  "58/2024|PORTARIA 03/2024/PRESIDÊNCIA/IPeFarM": [
+   "incluir",
+   "UFPB-IPEFARM-PORT-03-2024",
+   "comitê gestor e política de acesso do IPeFarM"
+  ],
+  "3/2025|PORTARIA n. 00001/2025/DEPJUR": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU)"
+  ],
+  "3/2025|PORTARIA NORMATIVA n. 00001/2025/DEPJUR": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU)"
+  ],
+  "13/2025|PORTARIA Nº 8 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-08-2025",
+   "Centro de Referência em Atenção à Saúde"
+  ],
+  "13/2025|PORTARIA Nº 8 / 2025 - CPT-SG": [
+   "excluir",
+   "",
+   "ato administrativo do CPT"
+  ],
+  "19/2025|PORTARIA Nº 9 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-09-2025",
+   "CRAS"
+  ],
+  "19/2025|RESOLUÇÃO CP-CAVN Nº 01, DE 18 DE MARÇO DE 2025": [
+   "incluir",
+   "UFPB-CP-CAVN-RES-01-2025",
+   "Conselho Pedagógico do CAVN"
+  ],
+  "23/2025|PORTARIA Nº 14 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-14-2025",
+   "CRAS"
+  ],
+  "28/2025|PORTARIA Nº 15 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-15-2025",
+   "CRAS"
+  ],
+  "29/2025|RESOLUÇÃO Nº 22/2025": [
+   "incluir",
+   "UFPB-CONSEPE-RES-22-2025",
+   "CONSEPE (Câmara de Graduação)"
+  ],
+  "30/2025|PORTARIA N. 00013/2025/GAB-PROCURADOR": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU)"
+  ],
+  "31/2025|PORTARIA Nº 16 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-16-2025",
+   "CRAS"
+  ],
+  "41/2025|PORTARIA Nº 20 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-20-2025",
+   "CRAS"
+  ],
+  "41/2025|PORTARIA Nº 3/2025 - ACE": [
+   "excluir",
+   "",
+   "grupo de trabalho"
+  ],
+  "42/2025|PORTARIA Nº 21 / 2025 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-21-2025",
+   "CRAS (programação de férias)"
+  ],
+  "63/2025|PORTARIA Nº 174, DE 15 DE DEZEMBRO DE 2025": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "63/2025|PORTARIA Nº 177, DE 17 DE DEZEMBRO DE 2025": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "1/2026|PORTARIA Nº 2/2026 - ACE": [
+   "excluir",
+   "",
+   "revoga comissão e dispensa membros"
+  ],
+  "3/2026|PORTARIA Nº 01/2026, DE 21": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "3/2026|PORTARIA Nº 06/2026": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "3/2026|PORTARIA Nº 08, DE 28 DE JANEIRO DE 2026": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "5/2026|INSTRUÇÃO NORMATIVA SEGES/ME": [
+   "excluir",
+   "",
+   "nota de rodapé citando norma federal"
+  ],
+  "5/2026|PORTARIA Nº 10, DE 05 DE FEVEREIRO DE 2026": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "5/2026|PORTARIA Nº 14, DE 5 DE FEVEREIRO DE 2026": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "7/2026|PORTARIA Nº 31": [
+   "incluir",
+   "UFPB-GR-PORT-31-2026",
+   "Reitoria: flexibilização da jornada dos TAE"
+  ],
+  "9/2026|PORTARIA Nº 19, DE 13 DE FEVEREIRO DE 2026": [
+   "excluir",
+   "",
+   "designação de equipe de planejamento de contratação"
+  ],
+  "9/2026|PORTARIA Nº 1 / 2026 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-01-2026",
+   "CRAS"
+  ],
+  "12/2026|RESOLUÇÃO Nº XXXX": [
+   "excluir",
+   "",
+   "minuta sem número publicada no boletim"
+  ],
+  "16/2026|PORTARIA Nº 29 / 2026 - SSG": [
+   "excluir",
+   "",
+   "grupo de trabalho"
+  ],
+  "18/2026|PORTARIA Nº XX": [
+   "excluir",
+   "",
+   "minuta sem número; grupo de trabalho"
+  ],
+  "19/2026|PORTARIA Nº 5 / 2026 - CRAS": [
+   "incluir",
+   "UFPB-CRAS-PORT-05-2026",
+   "CRAS"
+  ],
+  "22/2026|RESOLUÇÃO CBIOMED/CCS nº. 001/2025": [
+   "incluir",
+   "UFPB-CBIOMED-CCS-RES-01-2025",
+   "colegiado do curso de Biomedicina (CCS)"
+  ],
+  "24/2026|PORTARIA Nº 4 / 2026 - IDEP": [
+   "incluir",
+   "UFPB-IDEP-PORT-04-2026",
+   "IDEP: diretrizes de associação de laboratórios"
+  ],
+  "43/2026|PORTARIA Nº 90 / 2026 - CPT-SG": [
+   "excluir",
+   "",
+   "ato administrativo do CPT"
+  ],
+  "49/2026|PORTARIA Nº 18/2026 - IPeFarM": [
+   "incluir",
+   "UFPB-IPEFARM-PORT-18-2026",
+   "comitê gestor da UTT do IPeFarM"
+  ],
+  "14/2014|PORTARIA PF/UFPB Nº 01/ 2014": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU)"
   ]
  },
  "renomear": {
@@ -254,6 +488,122 @@
   "BR-MEC-PORT-4-2018": [
    "BR-?-PORT-4-2018",
    "Portaria Normativa nº 4/2018 do Ministério do Planejamento (citada assim); ID já existente na base"
+  ],
+  "BR-SGP-PORT-4-2018": [
+   "BR-?-PORT-4-2018",
+   "Portaria Normativa SGP/MPDG 4/2018; ID já existente na base"
+  ],
+  "UFPB-GR-PORT-13623-2019": [
+   "BR-ME-PORT-13623-2019",
+   "Portaria ME/SEDGG nº 13.623/2019 (Plano de Centralização de Contratações)"
+  ],
+  "BR-LEI-8666-?": [
+   "BR-LEI-8666-1993",
+   "Lei 8.666/1993"
+  ],
+  "BR-LEI-14133-?": [
+   "BR-LEI-14133-2021",
+   "Lei 14.133/2021"
+  ],
+  "BR-IN-?-23-2023": [
+   "BR-MGI-IN-23-2023",
+   "citada como IN MGI nº 23/2023"
+  ],
+  "BR-IN-?-1-2020|UFPB-GR-PORT-18-2024": [
+   "BR-GSI-IN-1-2020",
+   "IN GSI/PR nº 1/2020 (segurança da informação)"
+  ],
+  "BR-IN-?-1-2020|UFPB-GR-PORT-50-2025": [
+   "BR-GSI-IN-1-2020",
+   "IN GSI/PR nº 1/2020 (segurança da informação)"
+  ],
+  "BR-IN-?-1-2020|UFPB-PRG-IN-03-2025": [
+   "BR-SESU-IN-1-2020",
+   "citada como IN SESU nº 1/2020"
+  ],
+  "BR-IN-?-2-2023|UFPB-GR-PORT-102-2024": [
+   "UFPB-GR-IN-02-2023",
+   "IN conjunta ASCOM/SCS 02/2023 da Reitoria"
+  ],
+  "UFPB-UNID-RES-01-2015|UFPB-LMCA-RES-01-2023": [
+   "UFPB-LMCA-RES-01-2015",
+   "resolução anterior do mesmo Comitê Gestor"
+  ],
+  "BR-UNID-RES-2-2011|UFPB-CCA-COC-RES-02-2023": [
+   "UFPB-CCA-COC-RES-02-2011",
+   "resolução do Conselho do CCA"
+  ],
+  "BR-?-PORT-1-2018|UFPB-COLEG-AGROECOLOGIA-RES-01-2024": [
+   "UFPB-COLEG-AGROECOLOGIA-PORT-01-2018",
+   "ato do próprio colegiado"
+  ],
+  "BR-?-PORT-204-2022": [
+   "BR-MJSP-PORT-204-2022",
+   "citada como Portaria MJSP"
+  ],
+  "UFPB-UNID-RES-16-2015|UFPB-IPEFARM-PORT-03-2024": [
+   "UFPB-CONSUNI-RES-16-2015",
+   "resolução do CONSUNI (ID existente)"
+  ],
+  "BR-?-PORT-94-2023|UFPB-GR-PORT-31-2025": [
+   "UFPB-GR-PORT-94-2023",
+   "portaria da Reitoria"
+  ],
+  "BR-?-PORT-8-2025": [
+   "UFPB-CRAS-PORT-08-2025",
+   "portaria do CRAS"
+  ],
+  "BR-?-PORT-9-2025": [
+   "UFPB-CRAS-PORT-09-2025",
+   "portaria do CRAS"
+  ],
+  "BR-?-PORT-11-2025": [
+   "UFPB-CRAS-PORT-11-2025",
+   "portaria do CRAS"
+  ],
+  "UFPB-GR-PORT-854-2024": [
+   "UFPB-PROGEP-PORT-854-2024",
+   "portaria SCRF/PROGEP"
+  ],
+  "OUTRO-CTENF-RES-1-2025": [
+   "UFPB-CTENF-RES-01-2025",
+   "resolução do CTENF (Rodada 6)"
+  ],
+  "UFPB-UNID-RES-38-2018": [
+   "UFPB-CONSUNI-RES-38-2018",
+   "resolução do CONSUNI (ID existente)"
+  ],
+  "BR-?-PORT-28-2023|UFPB-CCHLA-PORT-44-2025": [
+   "UFPB-CCHLA-PORT-28-2023",
+   "portaria do próprio CCHLA"
+  ],
+  "BR-?-PORT-164-2019": [
+   "UFPB-GR-PORT-164-2019",
+   "portaria da Reitoria"
+  ],
+  "BR-?-PORT-170-2019": [
+   "UFPB-GR-PORT-170-2019",
+   "portaria da Reitoria"
+  ],
+  "BR-?-PORT-31-2026": [
+   "UFPB-GR-PORT-31-2026",
+   "portaria da Reitoria"
+  ],
+  "UFPB-GR-PORT-04-2021|UFPB-IDEP-PORT-04-2026": [
+   "UFPB-IDEP-PORT-04-2021",
+   "portaria do IDEP"
+  ],
+  "BR-ON-MPOG-2-2016": [
+   "BR-SEGRT-MP-ON-2-2016",
+   "ON SEGRT/MPDG 2/2016 (ID existente)"
+  ],
+  "BR-IN-SEGES-5-2017": [
+   "BR-SEGES-IN-5-2017",
+   "padrão D91 (ID existente)"
+  ],
+  "BR-IN-SEGES-98-2022": [
+   "BR-SEGES-IN-98-2022",
+   "padrão D91"
   ]
  },
  "municipais": {
@@ -262,5 +612,9 @@
  },
  "avisos": {
   "UFPB-GR-PORT-165-2019": "a camada de texto do PDF do Boletim de Serviço nº 23/2019 termina no art. 3º desta portaria (fim do arquivo); texto incompleto — conferir as páginas no PDF ou outra publicação"
+ },
+ "autorreferencias": {
+  "UFPB-GR-PORT-36-2023|UFPB-CCA-PORT-36-2023": "cabeçalho do próprio ato",
+  "UFPB-GR-PORT-04-2026|UFPB-IDEP-PORT-04-2026": "cabeçalho do próprio ato"
  }
 }

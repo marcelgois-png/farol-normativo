@@ -5,8 +5,8 @@ orgao: "PRG"
 numero: "01/2022"
 data: "2022-03-10"
 nivel: N10
-situacao: ""
-situacao_base: ""
+situacao: "revogada"
+situacao_base: "revogada por UFPB-PRG-IN-02-2025 (art. 23); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Estabelecer, com base na Resolução CONSEPE nº 29/2020, na Portaria MEC nº 1.095/2018, na Portaria MEC Nº 330/2018 e suas alterações, na Instrução Normativa SESU nº 1/2020 e suas alterações, as orientações para o requerimento da emissão de diploma digital de graduação na Universidade Federal da Paraíba."
 fonte_oficial: https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=579
 arquivo_local: "originais_boletins/bs_0579__BS_17-2022.pdf"
@@ -20,13 +20,18 @@ data_coleta: 2026-11-30
 
 **Ementa:** [descrição extraída do dispositivo] Estabelecer, com base na Resolução CONSEPE nº 29/2020, na Portaria MEC nº 1.095/2018, na Portaria MEC Nº 330/2018 e suas alterações, na Instrução Normativa SESU nº 1/2020 e suas alterações, as orientações para o requerimento da emissão de diploma digital de graduação na Universidade Federal da Paraíba.
 
-**Situação no acervo:** sem alteração ou revogação registrada
+**Situação no acervo:** revogada — revogada por UFPB-PRG-IN-02-2025 (art. 23); texto lido na Rodada 6
 
 **Publicação:** Boletim de Serviço da UFPB nº 17/2022, de 10/03/2022
 
 **Fonte oficial:** https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=579 (arquivo: https://sig-arq.ufpb.br/arquivos/20221410693fa739823239b01b2ba70e6/BS_17-2022.pdf)
 
-**Normas da UFPB que a citam (2):** UFPB-PRG-IN-02-2022, UFPB-PRG-IN-07-2022
+**Normas da UFPB que a citam (5):** UFPB-PRG-IN-01-2023, UFPB-PRG-IN-02-2022, UFPB-PRG-IN-02-2025, UFPB-PRG-IN-03-2025, UFPB-PRG-IN-07-2022
+
+**Outras normas sobre esta:**
+
+- **REVOGA (total)** por UFPB-PRG-IN-02-2025 (texto (Boletim de Serviço))
+- **REVOGA (total)** por UFPB-PRG-IN-03-2025 (texto (Boletim de Serviço))
 
 **Fundamenta-se em:** BR-MEC-PORT-3198-2002, UFPB-CONSUNI-RES-07-2002, UFPB-CONSUNI-RES-20-2019, UFPB-CONSUNI-RES-257-1979, UFPB-REGIMENTO-GERAL
 

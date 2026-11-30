@@ -96,7 +96,7 @@ def data_ato(cab, texto, ano):
 DESTINOS = AJ.get("destinos", {})
 SIGLA_ORG = [("GR", r"\bGR\b|REITORIA|R/GR"), ("PRG", r"\bPRG\b"), ("PRPG", r"\bPRPG\b"), ("PROGEP", r"\bPROGEP\b"), ("PRAPE", r"\bPRAPE\b"),
              ("PROPLAN", r"\bPROPLAN\b"), ("PROPESQ", r"\bPROPESQ\b"), ("PROEX", r"\bPROEX\b|\bPRAC\b"), ("CCHSA", r"\bCCHSA\b|\bGD\b"), ("CI", r"\bCI\b")]
-REL_RE = re.compile(r"(?:(Revog\w*|Retific\w*|Alter\w*)\s+(?:a|as|o)?\s*|(?:Fica|Ficam)\s+(revogad\w+)\s+(?:a|as)\s+)"
+REL_RE = re.compile(r"(?:(Revog\w*|Retific\w*|Alter\w*)\s+(?:a|as|o)?\s*|(?:Fica|Ficam)\s+(revogad\w+)\s+(?:a|as)\s+|(Revoga(?:m)?-se)\s+(?:a|as)\s+)"
                     r"(Portaria|Instru[çc][ãa]o\s+Normativa)s?\s*(?:[A-Z]{2,6}(?:/[A-Z])?\s*)?(?:n\s*[º°o.]*\s*)?(?:Portaria\s+n\s*[º°o.]*\s*)?(\d{1,4})\s*((?:/\s*[A-Za-z]+\s*)*(?:/\s*\d{4})?[^,;\n]{0,40}?)"
                     r"(?:,?\s*(?:de|em)\s+\d{1,2}[º°]?\s+de\s+\w+\s+de\s+(\d{4}))?", re.I)
 
@@ -110,11 +110,17 @@ def remapeia(origem, destino):
     for k in (f"{destino}|{origem}", destino):
         if k in DESTINOS:
             return DESTINOS[k][0], DESTINOS[k][1]
+    m = re.match(r"BR-IN-PRG-(\d+)-(\d{4})$", destino)
+    if m:
+        return f"UFPB-PRG-IN-{int(m.group(1)):02d}-{m.group(2)}", "instrução normativa da PRG"
+    m = re.match(r"BR-IN-([A-Z]+)-(\d+)-(\d{4})$", destino)
+    if m:
+        return f"BR-{m.group(1)}-IN-{m.group(2)}-{m.group(3)}", "padrão de ID das instruções normativas (D91)"
     return destino, ""
 
 
 def autorreferencia(origem, destino):
-    if destino == origem: return True
+    if destino == origem or f"{destino}|{origem}" in AJ.get("autorreferencias", {}): return True
     no, ao = num_ano(origem); nd, ad = num_ano(destino)
     if no is None or nd is None or no != nd or ao != ad: return False
     fam = lambda i: "RES" if "-RES-" in i else "IN" if "-IN-" in i else "PORT" if "-PORT-" in i else ""
@@ -126,11 +132,11 @@ def complementares(i, org, texto):
     out = []
     ano_o = i[-4:]
     for m in REL_RE.finditer(texto):
-        verbo = (m.group(1) or m.group(2) or "").lower()
+        verbo = (m.group(1) or m.group(2) or m.group(3) or "").lower()
         if re.search(r"Onde\s+se\s+l[êe]|Leia-se|passa(?:m)?\s+a\s+vigorar|nova\s+reda[çc][ãa]o", texto[max(0, m.start() - 600):m.start()], re.I):
             continue  # texto transcrito de outro ato (retificação ou nova redação)
-        tipo_n = "IN" if m.group(3).lower().startswith("instru") else "PORT"
-        num, suf, ano_d = int(m.group(4)), m.group(5) or "", m.group(6)
+        tipo_n = "IN" if m.group(4).lower().startswith("instru") else "PORT"
+        num, suf, ano_d = int(m.group(5)), m.group(6) or "", m.group(7)
         ma = re.search(r"/\s*(\d{4})", suf)
         ano = ma.group(1) if ma else ano_d
         if not ano: continue
@@ -144,7 +150,18 @@ def complementares(i, org, texto):
         ma2 = re.match(r"\nArt(?:igo)?\.?\s*(\d+)", texto[ls:ls + 20]) if ls >= 0 else None
         disp = f"art. {ma2.group(1)}º" if ma2 else "norma inteira"
         frase = re.sub(r"\s+", " ", texto[max(0, m.start() - 20):m.end() + 160])
-        out.append(dict(destino=d, tipo=tp, disp_origem=disp, disp_destino="norma inteira", natureza="", confianca="média", parte="dispositivo",
+        extras = []
+        if tp.startswith("REVOGA"):
+            frase_toda = texto[m.end():m.end() + 400].split(".\n")[0]
+            for m2 in re.finditer(r"(?:,|\be)\s+(?:a|as)\s+(Portaria|Instru[çc][ãa]o\s+Normativa)\s*(?:[A-Z]{2,6}(?:/[A-Z])?\s*)?(?:n\s*[º°o.]*\s*)?(\d{1,4})\s*((?:/\s*[A-Za-z]+\s*)*(?:/\s*\d{4})?)(?:,?\s*(?:de|em)\s+\d{1,2}[º°]?\s+de\s+\w+\s+de\s+(\d{4}))?", frase_toda, re.I):
+                ma3 = re.search(r"/\s*(\d{4})", m2.group(3) or ""); ano3 = ma3.group(1) if ma3 else m2.group(4)
+                if not ano3: continue
+                t3 = "IN" if m2.group(1).lower().startswith("instru") else "PORT"
+                o3 = next((k for k, p in SIGLA_ORG if re.search(p, m2.group(3) or "")), org if org not in ("CONSEPE", "CONSUNI", "CURADOR") else "GR")
+                extras.append(f"UFPB-{o3}-{t3}-{int(m2.group(2)):02d}-{ano3}")
+        for d_ in [d] + extras:
+          if d_ != i and not autorreferencia(i, d_):
+            out.append(dict(destino=d_, tipo=tp, disp_origem=disp, disp_destino="norma inteira", natureza="", confianca="média", parte="dispositivo",
                         citacao=re.sub(r"\s+", " ", m.group(0)[len(m.group(1) or "") if m.group(1) else 0:]).strip()[:120], trecho=frase[:600],
                         obs="extração complementar da Rodada 6 (revogação, retificação ou alteração entre atos de unidade)"))
     return out
@@ -247,6 +264,8 @@ for i, a in sel.items():
         elif not any(r["destino"] == c["destino"] and r["tipo"] == c["tipo"] for r in rr2):
             rr2.append(c); CTRL["relações complementares novas"] += 1
     for r in rr2:
+        if r["tipo"] == "REVOGA (total)" and re.search(r"revogad[oa]s?\s+(?:o|a|os|as)\s+(?:Anexo|art|§|inciso|par[áa]grafo|al[íi]nea|cap[íi]tulo)", r.get("trecho") or "", re.I):
+            r["tipo"] = "REVOGA (parcial)"; r["obs"] = (r.get("obs", "") + " revogação de anexo ou dispositivo, não da norma inteira").strip(); CTRL["revogações totais corrigidas para parciais"] += 1
         if r["tipo"] in ("ALTERA", "REVOGA (total)", "REVOGA (parcial)") and not r["destino"].startswith("UFPB-"):
             r["tipo"] = "REMETE A"; r["obs"] = (r.get("obs", "") + " bloqueio hierárquico: ato da UFPB não altera norma externa").strip()
         nd, no = nivel_de(r["destino"]), N[i]["nivel"]

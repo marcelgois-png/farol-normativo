@@ -26,7 +26,7 @@ data_coleta: 2026-11-30
 
 **Fonte oficial:** https://sipac.ufpb.br/public/baixarBoletim.do?publico=true&idBoletim=317 (arquivo: https://sig-arq.ufpb.br/arquivos/201908917342811389831b0ed9d44ea58/BS_23-2019.pdf)
 
-**Normas da UFPB que a citam (1):** UFPB-CONSUNI-RES-01-2026
+**Normas da UFPB que a citam (3):** UFPB-CONSUNI-RES-01-2026, UFPB-GR-PORT-31-2026, UFPB-GR-PORT-63-2026
 
 **Fundamenta-se em:** BR-DEC-1590-1995, BR-DEC-4836-2003, BR-LEI-8112-1990, BR-MPOG-SRH-PORT-1100-2006, BR-SEGEP-IN-2-2018
 

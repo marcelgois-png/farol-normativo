@@ -31,6 +31,7 @@ data_coleta: 2026-11-30
 **Esta norma sobre outras:**
 
 - **REVOGA (total)** UFPB-GR-PORT-1179-2021 (norma inteira) — nesta norma: art. 1º
+- **REVOGA (total)** UFPB-GR-PORT-323-2020 (norma inteira) — nesta norma: art. 1º
 
 **Fundamenta-se em:** BR-LEI-9784-1999, BR-MS-PORT-188-2020, BR-SGP-IN-36-2022
 
