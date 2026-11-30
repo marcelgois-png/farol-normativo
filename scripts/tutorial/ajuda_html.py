@@ -34,7 +34,9 @@ def expediente(valores):
 
 
 # revisões publicadas no Ajuda: código -> (data da revisão, número da revisão)
-REVISOES = {'FAROL00': ('30/11/2026', '01')}  # R01: hierarquia N1–N13 (D111)
+REVISOES = {'FAROL00': ('30/11/2026', '01'),  # R01: hierarquia N1–N13 (D111)
+            'FAROL04': ('30/11/2026', '01'), 'FAROL05': ('30/11/2026', '01'),  # R01: texto consolidado (D112), anotações em linha,
+            'FAROL06': ('30/11/2026', '01'), 'FAROL07': ('30/11/2026', '01')}  # formas por situação e controles da Teia
 
 
 def exped(codigo):

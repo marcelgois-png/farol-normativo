@@ -27,11 +27,11 @@ O texto integral fica no fim da ficha de cada norma que tem texto no acervo, abe
 
 **1.** Na ficha, clique em **Ir ao texto integral**. Nas normas alteradas, o texto abre no **texto consolidado**, que é a norma válida, e as abas no alto do texto trocam entre ele e o **Texto original publicado**. O consolidado vem da **SODS** (Estatuto, Regimento Geral, Regimento da Reitoria e Regimento dos Órgãos Deliberativos), do **planalto** (leis e decretos compilados) ou da **compilação do Farol**, para as demais resoluções: neste caso a aba se chama *Texto compilado* e um aviso laranja diz que a compilação é automática e **não oficial**, quantas alterações foram aplicadas e quantas ficaram pendentes. A frase "Transcrição para consulta; não substitui a publicação oficial" acompanha todos os textos.
 
-{{IMG:farol04-01-barra|Barra e avisos do texto integral do Regimento Geral}}
+{{IMG:farol04-01-barra|Abas e aviso do texto consolidado do Estatuto}}
 
 **2.** As anotações de vigência seguem o estilo dos textos compilados do planalto: ficam **no fim do próprio dispositivo** alcançado (artigo, parágrafo, inciso ou alínea), entre parênteses, como *(Revogado pela Res. CONSUNI 16/2025, em 30/07/2025)*, *(Alterado pela …)* ou *(Superado pela …)*. O nome da norma é link para o texto dela; o **ⓘ** mostra o tipo de relação, o dispositivo de origem, a fonte, a confiança e o trecho literal registrados na base. Dispositivo revogado aparece **tachado**, com tudo o que está abaixo dele (incisos e alíneas de um artigo revogado, por exemplo).
 
-{{IMG:farol04-02-anotacao|Inciso VI do art. 25 do Estatuto, tachado, com a anotação da revogação pela Res. CONSUNI 16/2025}}
+{{IMG:farol04-02-anotacao|Inciso VI do art. 25 do Estatuto consolidado, tachado, com a nota da revogação pela Res. CONSUNI 16/2025}}
 
 **3.** No consolidado, a redação substituída aparece tachada e a nova vem logo em seguida, com *(Redação dada pela …)*; dispositivos acrescentados trazem *(Incluído pela …)*. Na aba **Texto original publicado**, o que aparece é a redação publicada: a anotação *(Alterado pela …)* indica a norma que mudou o dispositivo, e a redação nova está no texto dessa norma, aberto pelo link. Quando a base só diz "parte do art. N" ou o dispositivo não é achado no texto, a anotação vai para o caput do artigo, com o nome da unidade; artigos incluídos depois (como *Art. 7º-A*) aparecem logo após o artigo-base, com borda tracejada.
 

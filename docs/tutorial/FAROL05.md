@@ -43,7 +43,7 @@ A Teia fica em [https://marcelgois-png.github.io/farol-normativo/teia/](https://
 
 **5.** Em **Vizinhança**, a **Direção** escolhe o que aparece: *Normas que ela cita* (as normas que a norma de partida cita: em que se funda, o que regulamenta, altera ou revoga; as setas saem dela), *Normas que a citam* (as normas que citam a norma de partida: as que se fundam nela, a regulamentam, alteram ou revogam; as setas chegam a ela) ou *Ambas*. Abaixo dos botões, uma linha lembra o que está sendo mostrado. A **Profundidade** vai de *1 salto* (só a vizinhança direta) a *3* saltos (a cadeia mais longa, como resolução → Estatuto → LDB). O ? ao lado de cada grupo explica as opções.
 
-{{IMG:farol05-05-vizinhanca|Vizinhança da Res. CONSEPE 29/2020 na direção Normas que ela cita}}
+{{IMG:farol05-05-vizinhanca|Vizinhança da Res. CONSEPE 29/2020 na direção Normas que a citam}}
 
 **6.** Em **Mapas de exemplo** (recolhido no início: clique no título para abrir) há oito mapas prontos, com a partida, a direção e os filtros já ajustados: Estatuto da UFPB, Regimento Geral, Regimento dos Órgãos Deliberativos, Regimento da Reitoria, Regulamento da Graduação, DCN de Engenharia revogada, LDB e Minuta do novo Estatuto. Clique num deles para abrir o mapa.
 
