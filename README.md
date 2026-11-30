@@ -13,7 +13,7 @@ O repositório guarda a **base** (normas e relações, com trecho e fonte de cad
 
 Identidade visual conforme o Manual de Identidade Visual da UFPB (paleta oficial, IBM Plex, brasão e marca "UFPB" na aplicação preferencial).
 
-Base atual: Rodada 4 (02/11/2026), com 6.401 normas, 3.437 textos integrais e 24.855 relações; 17 dos 34 regimentos de unidades já têm texto (anexos de resoluções do CONSUNI); atos do MEC e da CAPES publicados no DOU desde 2013 e leis da Paraíba (SAPL/ALPB) em `textos/FEDERAL` e `textos/PB`.
+Base atual: Rodada 6 (30/11/2026), com 7.979 normas, 3.894 textos integrais e 30.999 relações. Inclui as resoluções dos conselhos superiores (SIGRH), as leis e decretos citados (planalto.gov.br e Câmara), atos do CNE, do MEC e da CAPES (gov.br e DOU), leis da Paraíba (SAPL/ALPB), 17 dos 34 regimentos de unidades e, desde a Rodada 6, as portarias, instruções normativas e resoluções de unidades publicadas nos 702 Boletins de Serviço da UFPB (2014–2026).
 
 ## Como gerar o site
 
