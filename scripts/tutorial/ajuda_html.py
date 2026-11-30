@@ -33,8 +33,13 @@ def expediente(valores):
     return f'<table style="width: 100%;" border="1"><tbody>{tr}</tbody></table>'
 
 
+# revisões publicadas no Ajuda: código -> (data da revisão, número da revisão)
+REVISOES = {'FAROL00': ('30/11/2026', '01')}  # R01: hierarquia N1–N13 (D111)
+
+
 def exped(codigo):
-    return ['Direção do Centro de Tecnologia/UFPB', '03/11/2026', '—', codigo, '00', 'Direção de Centro', 'Marcel Gois',
+    data_rev, num_rev = REVISOES.get(codigo, ('—', '00'))
+    return ['Direção do Centro de Tecnologia/UFPB', '03/11/2026', data_rev, codigo, num_rev, 'Direção de Centro', 'Marcel Gois',
             '8h30min às 17h30min', 'https://atendimento.ct.ufpb.br/index.php?category=52&a=add', '(83) 3216-7378']
 
 
