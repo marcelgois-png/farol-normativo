@@ -41,7 +41,7 @@ Entrega: API pequena (Python) na frente do mesmo site, com banco de dados, índi
 
 ### Estágio 3 · Consolidação e institucionalização
 
-- Texto compilado (redação vigente de cada artigo, com histórico), começando pelo Estatuto e pelos três regimentos comuns, que a SODS já consolida à mão.
+- Texto compilado (redação vigente de cada artigo, com histórico), começando pelo Estatuto e pelos três regimentos comuns, que a SODS já consolida à mão. **Antecipado em 30/11/2026 (D112):** o consolidado é o texto principal de cada norma; a SODS para Estatuto, Regimento Geral, Regimento da Reitoria e Res. 279/78; a compilação automática do Farol (não oficial) para as demais resoluções alteradas. Falta: conferência humana das compilações, anexos inteiros (estruturas curriculares) e histórico por artigo.
 - Domínio e hospedagem da UFPB, curadoria formal da SODS, integração com o SIGRH como fonte primária e papel definido para a Procuradoria.
 - Quadro comparativo Estatuto vigente × minuta, artigo a artigo (produto previsto no projeto).
 

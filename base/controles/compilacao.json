@@ -1,0 +1,4335 @@
+{
+ "data": "2026-11-30",
+ "normas": {
+  "UFPB-CONSEPE-RES-01-2010": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-03-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 5º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-01-2018": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-51-2024",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Parágrafo único do Artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-02-1996": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-74-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§ 2º do artigo 10",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2024",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§6º, do art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2024",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§6º, do art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2024",
+     "disp_origem": "art. 3º",
+     "disp_destino": "§3º, do art. 10º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-02-2015": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 12",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 50",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 42",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Regulamento (aprovado pela norma): inciso V do art. 44",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 7º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 46",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 10",
+     "disp_destino": "Regulamento (aprovado pela norma): parágrafo único",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 14",
+     "disp_destino": "Regulamento (aprovado pela norma): parágrafo 3º do art. 50",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 15",
+     "disp_destino": "Regulamento (aprovado pela norma): alíneas c e d do inciso II do art. 52",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 16",
+     "disp_destino": "Regulamento (aprovado pela norma): alínea c do parágrafo único do art. 55",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 17",
+     "disp_destino": "Regulamento (aprovado pela norma): incisos I e II do art. 56",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): alínea c do inciso I e a alínea d do inciso II do art. 22",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Regulamento (aprovado pela norma): caput e o parágrafo 2° do art. 27",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 27",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 35",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 9º",
+     "disp_destino": "Regulamento (aprovado pela norma): parágrafo 3º do art. 46",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-49-2018",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-55-2024",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo único do artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-55-2024",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 11",
+     "disp_destino": "Regulamento (aprovado pela norma): arts. 48 e 49",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 13",
+     "disp_destino": "Regulamento (aprovado pela norma): parágrafo 2º do art. 50",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2015",
+     "disp_origem": "art. 8º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 46",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    }
+   ]
+  },
+  "UFPB-CONSEPE-RES-02-2017": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Art. 3º e o Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-04-2005": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-40-2005",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 5º e 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-40-2005",
+     "disp_origem": "art. 2º",
+     "disp_destino": "anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-04-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 3º do anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 18 do anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-04-2023": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2026",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-05-1996": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-30-1996",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-05-2008": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2013",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-05-2015": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-05-2016": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-66-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-66-2016",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-06-2001": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2025",
+     "disp_origem": "art. 4º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-06-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2009",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-06-2019": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 55",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-07-2004": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-44-2004",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§ 5º do artigo 13",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-44-2004",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 13",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2005",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 17",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2005",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 18",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-07-2013": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-21-2017",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-21-2017",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§4º do art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-07-2016": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-50-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-50-2016",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-50-2016",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-07-2018": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2019",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 8º e do art. 9º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-08-2001": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2001",
+     "disp_origem": "art. 3º",
+     "disp_destino": "caput do artigo 3º do Anexo I",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2001",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 5º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2001",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2001",
+     "disp_origem": "art. 4º",
+     "disp_destino": "parágrafo único do artigo 17 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-09-1999": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-14-1999",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-09-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2012",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-09-2017": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-24-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "anexos I, II e III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-09-2021": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo único do artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 2
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2022",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2022",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "Anexo II",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2026",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-11-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-79-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexos II e III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-11-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2013",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 14 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2013",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 18 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-12-2005": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-72-2006",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 10",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 2
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-30-2007",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Arts. 1º e 12",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2008",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 3º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2008",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Artigo 5º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2008",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexos II e III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-13-1996": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-11-1999",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-11-1999",
+     "disp_origem": "art. 2º",
+     "disp_destino": "alínea “a” do art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-11-1999",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-13-2024": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-29-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-15-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-16-2002": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2002",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 4º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2002",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 2º do Anexo",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-12-2003",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-16-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2008",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 3º e 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2008",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexos II e III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-16-2017": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "anexos I e II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-17-1999": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-66-1999",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-17-2002": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2002",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 2º do Anexo",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2003",
+     "disp_origem": "art. 2º",
+     "disp_destino": "artigo 2º do Anexo",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2002",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 4º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-17-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-21-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I, art. 2º",
+     "disp_destino": "Art. 3",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I, art. 4º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I, art. 5º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-17-2020": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 11 do Anexo I",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-17-2024": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2024",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2024",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2026",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-18-2016": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-18-2017",
+     "disp_origem": "ementa",
+     "disp_destino": "Regulamento (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-19-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-46-2007",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-46-2007",
+     "disp_origem": "art. 2º",
+     "disp_destino": "anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-19-2009": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 5º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 3
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-19-2020": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§ 4º do artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§3º do artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-19-2024": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-20-2019": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-43-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art.4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-20-2021": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2023",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2023",
+     "disp_origem": "art. 2º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2023",
+     "disp_origem": "art. 3º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-21-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I, art. 4º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2011",
+     "disp_origem": "Anexo I, art. 5º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-22-2018": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-49-2019",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-23-2000": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2001",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-24-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-67-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-67-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2012",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-1999": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-1999",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 7
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-1999",
+     "disp_origem": "art. 2º",
+     "disp_destino": "caput do art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-54-1999",
+     "disp_origem": "art. 3º",
+     "disp_destino": "inciso III do art. 9º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2004": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 8º",
+     "disp_destino": "artigos 27",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 6º",
+     "disp_destino": "artigos 15",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2005": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-08-2017",
+     "disp_origem": "art. 1º",
+     "disp_destino": "composição curricular (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4°",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2009",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2009",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2015": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-32-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2019": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2022": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-25-2024": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-28-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-26-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-60-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-26-2023": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-07-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-07-2026",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-27-2001": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-52-2002",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Seção VI do anexo I",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-27-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-46-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 15",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-46-2010",
+     "disp_origem": "art. 3º",
+     "disp_destino": "inciso II do Art. 21",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 7º",
+     "disp_destino": "inciso II do Artigo 9º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-55-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 15",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-55-2012",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 21",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-27-2020": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-07-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 24",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-07-2025",
+     "disp_origem": "ementa",
+     "disp_destino": "Regulamento (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-27-2021": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-46-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 10",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-28-2007": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-30-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 4º, 5º e 9º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-28-2009": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-47-2010",
+     "disp_origem": "art. 3º",
+     "disp_destino": "inciso II do Art. 18",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2012",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 18",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 3
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-47-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 16",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 16",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 6º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 8º",
+     "disp_destino": "dispositivos indicados no trecho",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-28-2017": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2019",
+     "disp_origem": "ementa",
+     "disp_destino": "Regulamento (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-29-2020": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2021",
+     "disp_origem": "art. 3º",
+     "disp_destino": "inciso IV do Art. 65",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2021",
+     "disp_origem": "art. 5º",
+     "disp_destino": "caput do artigo 183",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2021",
+     "disp_origem": "art. 8º",
+     "disp_destino": "artigo 184",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 31, §1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Art. 102",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Art. 114",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 3
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Art. 160, §1º, II",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Art. 160, §2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 7º",
+     "disp_destino": "Art. 173, II",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 8º",
+     "disp_destino": "Art. 173",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2021",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§6º do Art. 30",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-37-2021",
+     "disp_origem": "art. 7º",
+     "disp_destino": "art. 184",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-05-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigos 31, 102, 114, 160 e 173",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    }
+   ]
+  },
+  "UFPB-CONSEPE-RES-30-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 6º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 8º",
+     "disp_destino": "dispositivos indicados no trecho",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-30-2014": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 56",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2016",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-30-2023": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-27-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-30-2024": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-06-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-06-2026",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-31-2002": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-49-2003",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-27-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): artigos 2º, 4º, 29 e 51",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-31-2003": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-01-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-31-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-66-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-33-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-31-2011",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-34-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-73-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-34-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-34-2024": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Artigo 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-35-2020": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-12-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-35-2024": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 3
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Artigo 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Artigo 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 7º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2025",
+     "disp_origem": "art. 8º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-36-2002": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-43-2005",
+     "disp_origem": "ementa",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-36-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-68-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-68-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4°",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-36-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-36-2011",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-36-2020": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2021",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-1999": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-03-2000",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo 7º no artigo 6º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-06-2001",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-66-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-58-2010",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-2016": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-21-2020",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-2020": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-18-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-37-2022": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-24-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-24-2025",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo IV",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-38-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-61-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4°",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-61-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-61-2009",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-39-1996": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-1999",
+     "disp_origem": "ementa",
+     "disp_destino": "estrutura curricular (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-39-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-67-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-67-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-41-2003": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-76-2006",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do Art.4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-76-2006",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Art.6º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-76-2006",
+     "disp_origem": "art. 2º",
+     "disp_destino": "caput do Art.5º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-76-2006",
+     "disp_origem": "art. 4º",
+     "disp_destino": "ANEXO II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-76-2006",
+     "disp_origem": "art. 5º",
+     "disp_destino": "ANEXO III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 3",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-43-2003": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-42-2005",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-43-2004": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-47-2004",
+     "disp_origem": "ementa",
+     "disp_destino": "arts. 2º, 6º e 45 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-43-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 3°",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 4°",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2010",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2010",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-43-2021": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-47-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 5º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-44-2008": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 7º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-44-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-98-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-98-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 9º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-44-2014": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-50-2014",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§ 2º do Art. 2º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-50-2014",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 2º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-44-2025": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-43-2026",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo VI",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-45-2007": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-45-2012": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2013",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 5º do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2013",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art.15 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-45-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2013",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art.18 do Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-45-2017": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-46-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-81-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-81-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-47-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-69-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-69-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-48A-2010": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2012",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 15",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 3
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-05-2011",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-16-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 2º, 5º, 8º, 11 e 13",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 13",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-49-2007": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-52-2008",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-52-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 13",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-49-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-62-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-49-2012": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-27-2014",
+     "disp_origem": "art. 1º",
+     "disp_destino": "inciso VII do Artigo 14",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-50-2013": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2015",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 5º do Anexo I",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2015",
+     "disp_origem": "art. 3º",
+     "disp_destino": "§1ºdo art. 23 do Anexo I",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-48-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-51-2007": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-54-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-52-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-03-2010",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 6º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-25-2012",
+     "disp_origem": "art. 8º",
+     "disp_destino": "dispositivos indicados no trecho",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-52-2014": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-53-2012": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2021",
+     "disp_origem": "art. 2º",
+     "disp_destino": "anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2021",
+     "disp_origem": "art. 3º",
+     "disp_destino": "anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-54-2006": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Inciso I do art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 2º",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-14-2008",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 13",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "alínea “a” do art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-54-2016": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2024",
+     "disp_origem": "ementa",
+     "disp_destino": "artigos 19 e 34",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 7º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-56-2021",
+     "disp_origem": "art. 8º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-54-2024": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): art. 59",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-55-2011": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2013",
+     "disp_origem": "art. 4º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2013",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2013",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-55-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-29-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-55-2014": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-05-2017",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): §4º do art. 31",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-06-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-56-1996": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-09-2000",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-56-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-57-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-56-2011": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-77-2013",
+     "disp_origem": "art. 2º",
+     "disp_destino": "art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-77-2013",
+     "disp_origem": "art. 4º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-77-2013",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-57-2007": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-64-2011",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-57-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-07-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-57-2015": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2017",
+     "disp_origem": "Anexo II, art. 5º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2017",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): incisos I e II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-02-2017",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo único do Art.1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§2º o Art. 1º do anexo I",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Art. 15º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-23-2021",
+     "disp_origem": "art. 4º",
+     "disp_destino": "anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-62-2011": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-19-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-19-2019",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-64-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-13-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-64-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-40-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4°",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-40-2009",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-40-2009",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2026",
+     "disp_origem": "art. 4º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2026",
+     "disp_origem": "art. 5º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-15-2026",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-64-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-65-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-66-2009",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-65-2007": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2021",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Art. 7°",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-53-2012",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-65-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2010",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "artigo de origem não localizado no texto da alteradora"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2010",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-78-2010",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-66-2013": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSEPE-RES-04-2014",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-68-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-68-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-33-2012",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-68-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-42-2014",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 32",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-42-2014",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 32",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-42-2014",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 32",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-72-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-65-2012",
+     "disp_origem": "art. 1º",
+     "disp_destino": "art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-74-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-69-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Seção III, do Anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-75-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-59-2008",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 3º e 4º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-59-2008",
+     "disp_origem": "art. 2º",
+     "disp_destino": "anexos II e III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-75-2011": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 3º e 4º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2015",
+     "disp_origem": "art. 3º",
+     "disp_destino": "anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-10-2015",
+     "disp_origem": "art. 4º",
+     "disp_destino": "anexo III",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-76-2006": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-38-2012",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSEPE-RES-78-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSEPE-RES-35-2011",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-01-2004": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-17-2008",
+     "disp_origem": "art. 12",
+     "disp_destino": "dispositivos indicados no trecho",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-01-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-23-2008",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2008",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-26-2014",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regimento (aprovado pela norma): alínea “a” do inciso I do art. 11",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-03-2001": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-01-2002",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 10",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-26-2011",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-04-1999": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-13-2000",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-04-2009": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-50-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Inciso II do Art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-50-2011",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Inciso II do Art. 4º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-06-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "inciso II, art. 3º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-04-2019": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-09-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§ 2º, do Artigo 4º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-04-2020": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-16-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Anexo II",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-05-1999": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-07-2004",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-19-2008",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-05-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "alínea b, do art. 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-15-2022",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo único no art. 3º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-08-2003": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-05-2004",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 2º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-09-1995": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-19-1996",
+     "disp_origem": "ementa",
+     "disp_destino": "anexo",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-11-1997",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-09-1996": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-12-1996",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-09-1998": {
+   "aplicadas": [],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-10-2018": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-23-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "inciso IV no art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 4
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-23-2020",
+     "disp_origem": "art. 2º",
+     "disp_destino": "incisos X e XI no art. 15",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 3
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-08-2023",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-11-2024": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-05-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-05-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Artigo 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-12-2014": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-03-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "incisos I, II e VI constante no Art. 4º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 3
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-03-2016",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Art. 24",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-03-2016",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Art. 10",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-14-2000": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-73-2011",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Estrutura Acadêmica (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-14-2021": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-13-2023",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§2º no art. 5º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§ 9º do Art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2025",
+     "disp_origem": "art. 3º",
+     "disp_destino": "§ 10º do Art. 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2025",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Art. 2º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-13-2023",
+     "disp_origem": "art. 1º",
+     "disp_destino": "parágrafo único do Art. 5º",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    }
+   ]
+  },
+  "UFPB-CONSUNI-RES-15-2006": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-08-2014",
+     "disp_origem": "art. 27",
+     "disp_destino": "incisos I e II do artigo 1º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 2
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-08-2014",
+     "disp_origem": "art. 28",
+     "disp_destino": "Parágrafo Único do artigo 1º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-16-2004": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-03-2010",
+     "disp_origem": "art. 1º",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-18-2017": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-02-2019",
+     "disp_origem": "art. 21",
+     "disp_destino": "§ 1º do art. 6º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-19-2006": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regimento (aprovado pela norma): Art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2016",
+     "disp_origem": "art. 3º",
+     "disp_destino": "Regimento (aprovado pela norma): Caput do Art. 14",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2016",
+     "disp_origem": "art. 4º",
+     "disp_destino": "Regimento (aprovado pela norma): Caput do Art. 21",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-11-2008",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2016",
+     "disp_origem": "art. 2º",
+     "disp_destino": "Regimento (aprovado pela norma): incisos VIII e XII do Art. 7º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-19-2017": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-02-2026",
+     "disp_origem": "ementa; art. 1º",
+     "disp_destino": "Regimento Interno do CCAE (norma inteira)",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-19-2020": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-04-2021",
+     "disp_origem": "art. 2º",
+     "disp_destino": "parágrafo único, no art. 5º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-04-2021",
+     "disp_origem": "art. 1º",
+     "disp_destino": "inciso V, do §4º, do art. 2º",
+     "tipo": "ALTERA",
+     "motivo": "artigo existe na resolução e no regulamento anexo; a base não diz qual"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-20-1996": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-08-2000",
+     "disp_origem": "ementa",
+     "disp_destino": "artigo 26",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-21-2007": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2007",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "acréscimo/nova redação",
+     "dispositivos": 3
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-22-2015": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-24-2026",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-24-1997": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-19-2016",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Regulamento (aprovado pela norma): alínea a do artigo 4º, o caput do artigo 6º e o § 1º do artigo 9º",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-26-2011": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-06-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigos 2º ao 22",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-26-2013": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-32-2025",
+     "disp_origem": "art. 2º",
+     "disp_destino": "§8° art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-28-2008": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-28-2026",
+     "disp_origem": "art. 6º",
+     "disp_destino": "norma inteira",
+     "tipo": "REVOGA (total)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    },
+    {
+     "origem": "UFPB-CONSUNI-RES-28-2026",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-28-2011": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSEPE-RES-26-2021",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-29-2014": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-18-2015",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Regimento (aprovado pela norma)",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-29-2018": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-01-2019",
+     "disp_origem": "art. 1º",
+     "disp_destino": "paragrafo único do art. 22",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-31-2011": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-15-2014",
+     "disp_origem": "art. 6º",
+     "disp_destino": "Art. 2º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-34-2010": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-13-2011",
+     "disp_origem": "ementa",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-37-2013": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-19-2014",
+     "disp_origem": "art. 3º",
+     "disp_destino": "art. 1º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-37-2018": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CONSUNI-RES-01-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "inciso VI do art. 3º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [],
+   "cobertas": []
+  },
+  "UFPB-CONSUNI-RES-42-2018": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CONSUNI-RES-07-2019",
+     "disp_origem": "ementa",
+     "disp_destino": "anexo único",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CURADOR-RES-01-2023": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CURADOR-RES-01-2024",
+     "disp_origem": "art. 1º",
+     "disp_destino": "ANEXO I",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CURADOR-RES-02-2015": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CURADOR-RES-01-2023",
+     "disp_origem": "norma inteira",
+     "disp_destino": "Tabela I do anexo único",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CURADOR-RES-01-2025",
+     "disp_origem": "art. 1º",
+     "disp_destino": "Tabela I do anexo único",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CURADOR-RES-05-2005": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-CURADOR-RES-01-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "§4º e §5º do Art. 1º",
+     "tipo": "REVOGA (parcial)",
+     "operacao": "revogação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-CURADOR-RES-02-2006",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CURADOR-RES-02-2006",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "dispositivo da nova redação não casa com o texto"
+    },
+    {
+     "origem": "UFPB-CURADOR-RES-02-2015",
+     "disp_origem": "art. 1º",
+     "disp_destino": "anexo único",
+     "tipo": "ALTERA",
+     "motivo": "altera ou substitui anexo inteiro (não compilado automaticamente)"
+    },
+    {
+     "origem": "UFPB-CURADOR-RES-02-2015",
+     "disp_origem": "art. 3º",
+     "disp_destino": "TABELA I e II",
+     "tipo": "REVOGA (parcial)",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-CURADOR-RES-10-2005": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-CURADOR-RES-01-2006",
+     "disp_origem": "art. 1º",
+     "disp_destino": "artigo 1º",
+     "tipo": "ALTERA",
+     "motivo": "a alteradora não traz nova redação"
+    },
+    {
+     "origem": "UFPB-CURADOR-RES-01-2006",
+     "disp_origem": "norma inteira",
+     "disp_destino": "art. 1º",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-GR-PORT-31-2026": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-GR-PORT-63-2026",
+     "disp_origem": "preâmbulo",
+     "disp_destino": "norma inteira",
+     "tipo": "ALTERA",
+     "motivo": "a base não identifica o dispositivo alterado"
+    }
+   ],
+   "cobertas": []
+  },
+  "UFPB-PPGQ-RES-01-2017": {
+   "aplicadas": [
+    {
+     "origem": "UFPB-PPGQ-RES-01-2020",
+     "disp_origem": "art. 1º",
+     "disp_destino": "caput do art. 4º",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    },
+    {
+     "origem": "UFPB-PPGQ-RES-01-2020",
+     "disp_origem": "art. 4º",
+     "disp_destino": "incisos I e II do art. 9",
+     "tipo": "ALTERA",
+     "operacao": "nova redação",
+     "dispositivos": 1
+    }
+   ],
+   "pendentes": [
+    {
+     "origem": "UFPB-PPGQ-RES-01-2020",
+     "disp_origem": "art. 3º",
+     "disp_destino": "incisos I e II e parágrafo único do art. 8º",
+     "tipo": "ALTERA",
+     "motivo": "nova redação não reconhecida com segurança (texto fragmentado ou título)"
+    }
+   ],
+   "cobertas": [
+    {
+     "origem": "UFPB-PPGQ-RES-01-2020",
+     "disp_origem": "art. 2º",
+     "disp_destino": "inciso III do art. 6º",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    },
+    {
+     "origem": "UFPB-PPGQ-RES-01-2020",
+     "disp_origem": "art. 5º",
+     "disp_destino": "art. 10",
+     "tipo": "ALTERA",
+     "motivo": "artigo-resumo; as novas redações vêm nos artigos seguintes da mesma alteradora"
+    }
+   ]
+  },
+  "UFPB-PRPG-PORT-08-2021": {
+   "aplicadas": [],
+   "pendentes": [
+    {
+     "origem": "UFPB-PRPG-PORT-09-2021",
+     "disp_origem": "norma inteira",
+     "disp_destino": "§ 4º do art. 6-A da Portaria 06/2021 (retificação)",
+     "tipo": "ALTERA",
+     "motivo": "artigo da alteradora que dá a ordem não identificado"
+    }
+   ],
+   "cobertas": []
+  }
+ },
+ "resumo": {
+  "normas_candidatas": 191,
+  "compilacoes_escritas": 62,
+  "alteracoes_aplicadas": 105,
+  "alteracoes_pendentes": 322
+ }
+}

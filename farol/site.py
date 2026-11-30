@@ -233,12 +233,34 @@ class Gerador:
             texto_html = ""
             n_links = n_arts = n_notas = 0
             versao = ""
+            cons = None  # texto consolidado (oficial da SODS ou compilação do Farol), mostrado como principal
             if n.texto_path is not None and (limite_textos is None or feitos_texto < limite_textos):
                 try:
                     t = mod_texto.ler(n.texto_path)
                     lig = mod_texto.Ligador(grafo.citacoes_para_links(b, n), prefixo="../../norma/")
                     marcas = grafo.notas_por_dispositivo(b, n.id)
-                    texto_html, indice = mod_texto.render_html(t, lig, marcas=marcas, marcador=self._marcador(n, marcas))
+                    mc = self._marcador(n, marcas)
+                    if n.consolidado_path is not None:
+                        tc = mod_texto.ler(n.consolidado_path)
+                        oficial = n.consolidado_path.parent.name == "CONSOLIDADOS"
+                        if oficial:  # só o que a SODS não poderia ter incluído: superação por lei e atos posteriores à página
+                            corte = str(tc.cabecalho.get("atualizacao_pagina") or "")
+                            ok = lambda r: r.tipo == "SUPERA" or (grafo._data_norm(r.inicio_efeito) or "") > corte
+                        else:
+                            feitas = {(a.get("origem"), a.get("disp_origem")) for a in (tc.cabecalho.get("aplicadas") or []) + (tc.cabecalho.get("cobertas") or [])}
+                            ok = lambda r: (r.origem, r.disp_origem) not in feitas
+                        mcons = {a: [r for r in rs if ok(r)] for a, rs in marcas.items()}
+                        mcons = {a: rs for a, rs in mcons.items() if rs}
+                        mcc = self._marcador(n, mcons)
+                        lig_c = mod_texto.Ligador(grafo.citacoes_para_links(b, n), prefixo="../../norma/")
+                        html_c, ind_c = mod_texto.render_html(tc, lig_c, marcas=mcons, marcador=lambda a, u: (mcc(a, u)[0], False))
+                        cab = tc.cabecalho
+                        cons = {"html": html_c, "oficial": oficial, "versao": str(cab.get("versao") or ""),
+                                "fonte": cab.get("fonte_oficial") or "", "atualizacao": cab.get("atualizacao_pagina") or "",
+                                "aplicadas": len(cab.get("aplicadas") or []), "pendentes": len(cab.get("pendentes") or []),
+                                "n_arts": len(ind_c), "n_marcas": sum(1 for a in mcons if a[0] in ind_c), "links": lig_c.contagem}
+                        self.contadores["textos_consolidados_oficiais" if oficial else "textos_compilados_farol"] += 1
+                    texto_html, indice = mod_texto.render_html(t, lig, marcas=marcas, marcador=mc, prefixo="orig-" if cons else "")
                     n_links, n_arts = lig.contagem, len(indice)
                     n_notas = sum(1 for a in marcas if a[0] in indice)
                     versao = str(t.cabecalho.get("versao") or "")
@@ -259,7 +281,7 @@ class Gerador:
                 "norma.html", f"norma/{slug(n.id)}/index.html", "../../",
                 secao="norma", n=n, entrada=entrada, saida=saida,
                 dispositivos=grafo.por_dispositivo(b, n.id), irmas=irmas, paralelas=paralelas,
-                decisao=decisoes.get(n.id), texto_html=texto_html, n_links=n_links, n_arts=n_arts, n_notas=n_notas, versao=versao,
+                decisao=decisoes.get(n.id), texto_html=texto_html, cons=cons, n_links=n_links, n_arts=n_arts, n_notas=n_notas, versao=versao,
                 descricao=(n.ementa or n.ementa_sigrh)[:160],
             )
             self.contadores["paginas_norma"] += 1
@@ -544,5 +566,11 @@ class Gerador:
                 self._raiz_rel = "../"
                 self._escrever(rel, self.env.get_template("painel.html").render(raiz="../", meta=self.meta, secao="sobre", titulo=titulo, lead="", resumo=None, blocos=[{"id": "doc", "titulo": "", "html": '<div class="card md">' + htm + "</div>"}]))
                 rodadas.append({"arquivo": f"{p.stem}.html", "titulo": titulo})
-        self._render("sobre.html", "sobre/index.html", "../", secao="sobre", niveis=niveis, rodadas=rodadas, situacoes=situacoes, relacoes=relacoes, n_sug=n_sug,
+        try:
+            _r = json.loads((self.base.raiz / "base" / "controles" / "compilacao.json").read_text(encoding="utf-8"))["resumo"]
+        except (OSError, ValueError, KeyError):
+            _r = {}
+        comp = {"oficiais": len(list((self.base.raiz / "textos" / "CONSOLIDADOS").glob("*.md"))) + 1,  # + Regimento Geral (textos/SODS)
+                "escritas": _r.get("compilacoes_escritas", 0), "aplicadas": _r.get("alteracoes_aplicadas", 0), "pendentes": _r.get("alteracoes_pendentes", 0)}
+        self._render("sobre.html", "sobre/index.html", "../", secao="sobre", comp=comp, niveis=niveis, rodadas=rodadas, situacoes=situacoes, relacoes=relacoes, n_sug=n_sug,
                      categorias=categorias, gravidades=gravidades, total_div=total_div, resumo=b.resumo())

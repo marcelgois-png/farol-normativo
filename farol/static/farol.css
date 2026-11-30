@@ -297,3 +297,7 @@ footer .legal{color:rgba(255,255,255,.7);font-size:12.5px}
   .brand{flex:1 1 auto}.tema{order:2;margin-left:auto}
   .tabela{max-height:70vh}.hero .flor{height:78%;top:auto;bottom:-4%;right:-8%;opacity:.14}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* abas do texto integral: consolidado (principal) × original publicado */
+.abas-texto{display:inline-flex;gap:1px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--line)}
+.abas-texto button{padding:6px 12px;border:0;background:var(--panel2);color:var(--fg);cursor:pointer;font:500 14px var(--body)}
+.abas-texto button[aria-pressed="true"]{background:var(--ufpb-azul);color:#fff}

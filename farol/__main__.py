@@ -1,4 +1,4 @@
-"""Linha de comando: python -m farol validar | gerar [--limite-textos N] [--saida DIR] | sods"""
+"""Linha de comando: python -m farol validar | gerar [--limite-textos N] [--saida DIR] | sods | compilar"""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from pathlib import Path
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="farol", description="Gerador do Farol Normativo UFPB")
-    ap.add_argument("comando", choices=["validar", "gerar", "sods"])
+    ap.add_argument("comando", choices=["validar", "gerar", "sods", "compilar"])
     ap.add_argument("--raiz", default=".", help="pasta do repositório (padrão: atual)")
     ap.add_argument("--saida", default=None, help="pasta de saída do site (padrão: <raiz>/site)")
     ap.add_argument("--limite-textos", type=int, default=None, help="renderiza só os N primeiros textos (para testes)")
@@ -30,6 +30,12 @@ def main(argv=None) -> int:
         graves = [p for p in b.problemas if p.startswith(("ID duplicado", "aresta com", "tipo de relação", "nível desconhecido", "situação desconhecida"))]
         print(f"{len(b.problemas)} aviso(s), {len(graves)} grave(s), {time.time() - t0:.1f}s")
         return 1 if graves else 0
+
+    if args.comando == "compilar":
+        from .compila import gerar as gerar_comp
+
+        print(json.dumps(gerar_comp(Path(args.raiz)), ensure_ascii=False, indent=1))
+        return 0
 
     if args.comando == "sods":
         from .sods import gerar as gerar_sods

@@ -184,6 +184,33 @@ def gerar(raiz: Path) -> list[Path]:
              f"**Fonte oficial:** [{p['url']}]({p['url']}) — página atualizada pela SODS em {p['atualizacao_pagina']}.",
              "**Observações:** NORMA EM TRAMITAÇÃO — sem força normativa. A numeração de incisos e alíneas vem das listas HTML da página (estilo romano/alfabético). Os demais blocos da página (notícia da retomada em 30/07/2025, relatório da Comissão Geral Estatuinte e calendário das reuniões extraordinárias do CONSUNI em 2025) estão ao final, como contexto."],
             contexto)
+
+    # 4. Consolidações oficiais da SODS de normas que já têm o texto original no acervo -------
+    # Vão para textos/CONSOLIDADOS/<ID>.md: a página da norma mostra o consolidado como texto
+    # principal e o original (SIGRH) numa aba ao lado.
+    cons = raiz / "textos" / "CONSOLIDADOS"
+    cons.mkdir(parents=True, exist_ok=True)
+
+    def consolidado(id_: str, url: str, corpo: str, titulo: str, obs: str) -> None:
+        p = pag[url]
+        cab = {"id": id_, "versao": "consolidado pela SODS (redação vigente, com a revogada tachada e as notas de alteração da própria SODS)",
+               "consolidado_por": "SODS", **comum(p, id_), "data_coleta": p.get("data_coleta", meta["data_coleta"])}
+        md = _cabecalho(cab) + f"\n# {titulo}\n\n**Fonte oficial:** [{url}]({url}) — página atualizada pela SODS em {p['atualizacao_pagina']}.\n\n"
+        md += f"**Observações:** {obs}\n\n> **Aviso sobre o texto:** {AVISO}\n\n## Texto integral\n" + corpo
+        out = cons / f"{id_}.md"
+        out.write_text(md, encoding="utf-8", newline="\n")
+        escritos.append(out)
+
+    p, t = carrega("https://www.ufpb.br/sods/estatuto/")
+    consolidado("UFPB-CONSUNI-RES-07-2002", p["url"], _sem_rodape(t), "Estatuto da UFPB (texto consolidado da SODS)",
+                "Texto consolidado publicado pela SODS. As notas entre parênteses (Redação dada/Incluído/Revogado pela Res. …) são da SODS.")
+    p, t = carrega("https://www.ufpb.br/sods/regimento-da-reitoria/")
+    consolidado("UFPB-CONSUNI-RES-257-1979", p["url"], _sem_rodape(t), "Regimento da Reitoria (texto consolidado da SODS)",
+                "Texto consolidado publicado pela SODS, com as notas de alteração e revogação da própria SODS. A vigência do Regimento da Reitoria tem conflito registrado (D47): o consolidado é a leitura da SODS.")
+    p, t = carrega("https://www.ufpb.br/sods/regimento-da-sods/")
+    r279 = _recorta(_sem_rodape(t), "SERVIÇO PÚBLICO FEDERAL", marca + "147/87")
+    consolidado("UFPB-CONSUNI-RES-279-1978", p["url"], r279, "Regimento dos Órgãos Deliberativos da Administração Superior — Res. CONSUNI 279/78 (texto consolidado da SODS)",
+                "Texto consolidado publicado pela SODS na página do Regimento dos Órgãos Deliberativos; as resoluções anexas (147/87 e 82/90) têm texto próprio.")
     return escritos
 
 

@@ -14,7 +14,9 @@
       "html_sha256": "02467f65f5c1f4ee29d2a7243e1df1efde5eca309c51924c31e774cfd90ccadb",
       "html_bytes": 357688,
       "html_arquivo_local": "originais/SODS/sods_regimento-geral_2026-11-02.html",
-      "normas": ["UFPB-REGIMENTO-GERAL"]
+      "normas": [
+        "UFPB-REGIMENTO-GERAL"
+      ]
     },
     {
       "arquivo": "extracoes/regimento-da-sods.txt",
@@ -27,8 +29,12 @@
       "html_sha256": "98a09cfd0d6e7a5ac7a08f0e6dd41d3803747bb6ae3122a3aef55118c524ee45",
       "html_bytes": 224146,
       "html_arquivo_local": "originais/SODS/sods_regimento-da-sods_2026-11-02.html",
-      "normas": ["UFPB-CONSUNI-RES-279-1978", "UFPB-CONSUNI-RES-147-1987", "UFPB-CONSUNI-RES-82-1990"],
-      "obs": "A Res. 279/78 consolidada desta página não substitui o texto já coletado do SIGRH (textos/CONSUNI/1978/); só as duas resoluções anexas geram texto em textos/SODS/."
+      "normas": [
+        "UFPB-CONSUNI-RES-279-1978",
+        "UFPB-CONSUNI-RES-147-1987",
+        "UFPB-CONSUNI-RES-82-1990"
+      ],
+      "obs": "A Res. 279/78 consolidada desta página vira o texto consolidado da norma (textos/CONSOLIDADOS/, desde 30/11/2026); o texto do SIGRH continua como original em textos/CONSUNI/1978/. As duas resoluções anexas geram texto em textos/SODS/."
     },
     {
       "arquivo": "extracoes/estatuinte.txt",
@@ -41,8 +47,44 @@
       "html_sha256": "672b6ee8cb74ce198bfe9c89aac245433ffb4861c362cdc6a954adda048af941",
       "html_bytes": 292125,
       "html_arquivo_local": "originais/SODS/sods_estatuinte_2026-11-02.html",
-      "normas": ["UFPB-NT-MINUTA-ESTATUTO-2019"],
+      "normas": [
+        "UFPB-NT-MINUTA-ESTATUTO-2019"
+      ],
       "obs": "A página tem quatro blocos recolhíveis (details): notícia da retomada (30/07/2025), minuta, relatório da Comissão Geral Estatuinte (link para o Drive) e calendário das reuniões extraordinárias do CONSUNI em 2025. Só a minuta é texto normativo (em tramitação); o resto entra como contexto."
+    },
+    {
+      "arquivo": "extracoes/estatuto.txt",
+      "links": "extracoes/estatuto.links.txt",
+      "url": "https://www.ufpb.br/sods/estatuto/",
+      "titulo_pagina": "Estatuto",
+      "atualizacao_pagina": "2026-03-10",
+      "sha256": "0be71069425f338a05ef7bc99755a9928dc414a3abab4d81f409112265437f4a",
+      "bytes": 65335,
+      "html_sha256": "6a9bd9f3d8ac5644346de9bdd70c54cf71a23578d0e8988cb889864fcfb6bf3b",
+      "html_bytes": 261625,
+      "html_arquivo_local": "originais/SODS/sods_estatuto_2026-11-30.html",
+      "data_coleta": "2026-11-30",
+      "normas": [
+        "UFPB-CONSUNI-RES-07-2002"
+      ],
+      "obs": "Estatuto consolidado pela SODS (redação vigente, com a revogada tachada e notas \"Redação dada/Incluído/Revogado pela Res. …\"). Vira o texto consolidado da norma em textos/CONSOLIDADOS/; o texto original (OCR do PDF do SIGRH) continua em textos/CONSUNI/2002/. Links da página extraídos do HTML salvo."
+    },
+    {
+      "arquivo": "extracoes/regimento-da-reitoria.txt",
+      "links": "extracoes/regimento-da-reitoria.links.txt",
+      "url": "https://www.ufpb.br/sods/regimento-da-reitoria/",
+      "titulo_pagina": "Regimento da Reitoria",
+      "atualizacao_pagina": "2025-12-16",
+      "sha256": "f801ff393063f2ed75afe28adaa19f07daa4ed1fdd63c5d8f3f16f142d8fb67c",
+      "bytes": 164158,
+      "html_sha256": "f8ec3385c47ed3af64c56366dbf6f9b5d7a5f17d1ceaf1f593789367d371f2fa",
+      "html_bytes": 384828,
+      "html_arquivo_local": "originais/SODS/sods_regimento-da-reitoria_2026-11-30.html",
+      "data_coleta": "2026-11-30",
+      "normas": [
+        "UFPB-CONSUNI-RES-257-1979"
+      ],
+      "obs": "Regimento da Reitoria (Res. CONSUNI 257/79) consolidado pela SODS, com notas \"Alterado/Revogado pela Resolução …\". Vira o texto consolidado da norma; o original continua em textos/CONSUNI/1979/. A situação continua \"conflito de vigência\" (D47): o consolidado é a leitura da SODS, não decisão do Farol."
     }
   ]
 }

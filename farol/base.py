@@ -47,6 +47,7 @@ class Norma:
     fantasma: bool = False
     ano: str = ""
     texto_path: Path | None = None
+    consolidado_path: Path | None = None  # consolidação oficial (textos/CONSOLIDADOS) ou compilação do Farol (textos/COMPILADOS)
 
     @property
     def federal(self) -> bool:
@@ -143,6 +144,10 @@ class Base:
                     n.situacao_chave = "nao_localizada"
                 n.ano = n.data[:4] if n.data[:4].isdigit() else ano_do_id(n.id)
                 n.texto_path = b._localizar_texto(n)
+                for pasta in ("CONSOLIDADOS", "COMPILADOS"):
+                    c = b.raiz / "textos" / pasta / f"{n.id}.md"
+                    if n.consolidado_path is None and c.exists():
+                        n.consolidado_path = c
                 if n.id in b.normas:
                     b.problemas.append(f"ID duplicado em nos.csv: {n.id}")
                 b.normas[n.id] = n
@@ -183,6 +188,8 @@ class Base:
             pasta = self.raiz / "textos"
             if pasta.exists():
                 for p in pasta.rglob("*.md"):
+                    if p.parent.name in ("CONSOLIDADOS", "COMPILADOS"):
+                        continue
                     idx.setdefault(p.stem, p)
             self._idx_textos = idx
         return self._idx_textos

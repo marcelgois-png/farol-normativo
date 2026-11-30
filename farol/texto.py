@@ -137,9 +137,36 @@ def _classe(p: str) -> str:
     return "p"
 
 
+_RE_NOTA = re.compile(r"\{\{nota:([A-Z])\|([^|}]+)\|([^}]+)\}\}")
+
+
+def _nota_html(m: re.Match) -> str:
+    """Nota de compilação do Farol ({{nota:R|ID|Revogado pela …}}) → marca em linha com link."""
+    chave, id_, txt = m.group(1), m.group(2), m.group(3)
+    alvo = html.unescape(txt)
+    rot = re.search(r"\b(?:pela|pelo)\s+(.+?)(?:,\s+em\s+[\d/]+)?$", alvo)
+    if rot:
+        r = html.escape(rot.group(1), quote=False)
+        txt = txt.replace(r, f'<a href="../../norma/{slug(id_)}/" target="_blank" rel="noopener">{r}</a>', 1)
+    return f'<span class="marca {chave}">({txt})</span>'
+
+
+# notas de alteração já escritas pela fonte (SODS, planalto): "(Redação dada pela Lei nº …)"
+_RE_NOTA_FONTE = re.compile(
+    r"\((?:\s*Nova\s+)?(?:Reda[çc][ãa]o\s+dada|Inclu[íi]d[oa]|Acrescid[oa]|Acrescentad[oa]|Revogad[oa]|Alterad[oa]|Modificad[oa]|Renumerad[oa]"
+    r"|Vide|Vig[êe]ncia|Toda\s+Se[çc][ãa]o\s+Revogada|dispositivo\s+revogado)\b[^()]{0,200}\)", re.I)
+
+
+def _nota_fonte(m: re.Match) -> str:
+    k = "R" if re.search(r"revogad", m.group(0), re.I) else "A"
+    return f'<span class="marca fonte {k}">{m.group(0)}</span>'
+
+
 def _escapar(p: str) -> str:
     s = html.escape(p, quote=False)
     s = _RE_TACHADO.sub(r"<s>\1</s>", s)
+    s = _RE_NOTA_FONTE.sub(_nota_fonte, s)
+    s = _RE_NOTA.sub(_nota_html, s)
     return s
 
 
@@ -233,7 +260,7 @@ def nome_unidade(alvo: tuple[str, str, str, str]) -> str:
 
 
 def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] | None = None,
-                marcas: dict | None = None, marcador=None) -> tuple[str, dict]:
+                marcas: dict | None = None, marcador=None, prefixo: str = "") -> tuple[str, dict]:
     """HTML do texto e um índice de artigos (número → âncora).
 
     ``notas`` mapeia o artigo ("12", "7-A") a um bloco HTML já pronto, inserido
@@ -279,10 +306,10 @@ def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] 
                 outros = [marca(al, nome_unidade(al))[0] for al in sorted(por_art[a]) if al[1:] != ("", "", "")]
                 num, _, suf = a.partition("-")
                 rot = f"Art. {num}{'º' if int(num) < 10 else ''}-{suf}."
-                partes.append(f'<p class="art incl" id="art-{a}"><span class="rotincl">{rot}</span> '
+                partes.append(f'<p class="art incl" id="{prefixo}art-{a}"><span class="rotincl">{rot}</span> '
                               f'<span class="hint">dispositivo incluído depois da publicação; a redação está na norma que o incluiu.</span> '
                               + " ".join(ms + outros) + "</p>")
-                indice.setdefault(a, f"art-{a}")
+                indice.setdefault(a, f"{prefixo}art-{a}")
 
     for p in t.paragrafos:
         cl = _classe(p)
@@ -343,7 +370,7 @@ def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] 
         elif cl == "art":
             num = _chave_artigo(p)
             vistos[num] = vistos.get(num, 0) + 1
-            anc = f"art-{num}" if vistos[num] == 1 else f"art-{num}-{vistos[num]}"
+            anc = f"{prefixo}art-{num}" if vistos[num] == 1 else f"{prefixo}art-{num}-{vistos[num]}"
             indice.setdefault(num, anc)
             partes.append(f'<p class="art{classe_t}" id="{anc}"><a class="anc" href="#{anc}" aria-label="Link para o artigo {num}">¶</a><span class="tx">{s}</span>{extra}</p>')
             if vistos[num] == 1:

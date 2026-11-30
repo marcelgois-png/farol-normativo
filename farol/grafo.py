@@ -201,6 +201,7 @@ _RE_PARAGRAFOS = re.compile(r"(?:§§?|par[áa]grafos?)\s*((?:\d+\s*[ºo°]?\s*(
 _RE_INCISOS = re.compile(r"\bincisos?\s+((?:[IVXLC]+\b\s*(?:,|e|a)?\s*)+)")
 _RE_ALINEAS = re.compile(r"\bal[íi]neas?\s+[\"“]?((?:[a-z]\b[\"”]?\s*(?:,|e)?\s*[\"“]?)+)", re.I)
 _RE_CAPUT = re.compile(r"\bcaput\b", re.I)
+_RE_INC_SOLTO = re.compile(r"(?:\bart(?:igo)?\.?\s*\d+\s*[ºo°]?|§\s*\d+\s*[ºo°]?\.?|\bcaput)\s*,\s*([IVXLC]+(?:-[A-Z])?)\b(?=\s*(?:,|;|$|da\b|do\b|e\b))", re.I)
 _RE_SUBUNIDADE = re.compile(r"§|par[áa]grafo|\bincisos?\b|al[íi]neas?|\bcaput\b", re.I)
 _RE_DIVIDE = re.compile(r",?\s+e\s+(?:o|a|os|as)\s+(?=inc|§|par|al[íi]|cap|art)|,\s+(?=(?:o|a|os|as)\s+(?:inc|§|par|al[íi]))", re.I)
 
@@ -245,6 +246,9 @@ def alvos_do_dispositivo(disp: str) -> list[tuple[str, str, str, str]]:
                 pars = _lista(m.group(1), r"\d+")
         mi = _RE_INCISOS.search(seg)
         incs = _lista(mi.group(1), r"[IVXLC]+") if mi else []
+        if not incs:  # "Art. 160, §1º, II" / "Art. 173, II": inciso sem a palavra
+            ms = _RE_INC_SOLTO.search(seg)
+            incs = [ms.group(1)] if ms else []
         ma = _RE_ALINEAS.search(seg)
         alis = [x.lower() for x in _lista(ma.group(1), r"\b[a-z]\b")] if ma else []
         if len(pars) > 1:

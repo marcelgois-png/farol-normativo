@@ -65,9 +65,42 @@
 <section class="texto" id="texto">
   <div class="texto-bar">
     <h2 style="margin:0">Texto integral</h2>
-    <span class="hint">{{ (n.metodo_texto or 'texto do acervo')|abbr_ocr }}{% if versao %} · {{ versao }}{% endif %}</span>
+    {% if cons %}<div class="seg abas-texto" role="tablist" aria-label="Versão do texto">
+      <button role="tab" data-aba="cons" aria-selected="true" aria-pressed="true">{% if cons.oficial %}Texto consolidado{% else %}Texto compilado{% endif %}</button>
+      <button role="tab" data-aba="orig" aria-selected="false" aria-pressed="false">Texto original publicado</button>
+    </div>{% endif %}
     <label class="hint" style="margin-left:auto">Ir ao art. <input type="number" id="irArt" min="1" aria-label="Número do artigo"></label>
   </div>
+  {% if cons %}
+  <div class="aba-texto" data-aba="cons">
+    {% if cons.oficial %}
+    <div class="aviso"><b>Texto consolidado pela SODS</b>{% if cons.atualizacao %} (página atualizada em {{ cons.atualizacao|data_br }}){% endif %}: a redação em vigor, com a redação revogada ou substituída tachada e as notas da própria SODS ("Redação dada pela…", "Incluído pela…", "Revogado pela…"). <a href="{{ cons.fonte }}" target="_blank" rel="noopener">Página oficial ↗</a>{% if cons.n_marcas %} As {{ cons.n_marcas }} anotação(ões) com ⓘ são do Farol: superação por norma superior ou ato posterior à atualização da página.{% endif %}</div>
+    {% else %}
+    <div class="aviso cf"><b>Compilação do Farol, não oficial.</b> O sistema aplicou ao texto originalmente publicado {{ cons.aplicadas }} alteração(ões) lida(s) nas normas alteradoras, no estilo dos textos compilados do planalto: a redação substituída fica tachada e a nova vem em seguida, com "(Redação dada pela …)" e link. {% if cons.pendentes %}{{ cons.pendentes }} alteração(ões) registrada(s) na base não puderam ser aplicadas com segurança (anexo inteiro, dispositivo não identificado ou texto mal separado){% if cons.n_marcas %}; as que alcançam um dispositivo aparecem como anotação com ⓘ{% endif %}. {% endif %}Nada foi digitado: as palavras vêm dos textos oficiais. Em caso de dúvida, confira o texto original (na aba ao lado) e o da norma alteradora; prevalece a publicação oficial de cada norma.</div>
+    {% endif %}
+    {% if n.situacao_chave == 'revogada' %}<div class="aviso rev"><b>Norma revogada.</b> {{ n.situacao_base|ids_para_links }}</div>{% endif %}
+    {% if n.situacao_chave == 'conflito' %}<div class="aviso cf"><b>Conflito de vigência registrado.</b> {{ n.situacao_base|ids_para_links }} O consolidado mostra a leitura da fonte; o Farol não resolve o conflito.</div>{% endif %}
+    <div class="legenda-texto" aria-label="Legenda das anotações"><span class="ex"><span class="marca A">(Redação dada / Alterado pela …)</span></span><span class="ex"><span class="marca A">(Incluído pela …)</span></span><span class="ex"><span class="marca R">(Revogado pela …)</span></span><span class="ex"><span class="marca S">(Superado pela …)</span></span><span class="ex"><span style="text-decoration:line-through;text-decoration-thickness:1.5px;text-decoration-color:var(--eR);color:var(--muted)">redação revogada ou substituída</span></span></div>
+    <p class="hint">Transcrição para consulta; não substitui a publicação oficial. {{ cons.links }} citação(ões) ligada(s) à norma citada; {{ cons.n_arts }} artigo(s) com âncora.</p>
+    <div class="corpo">
+    {{ cons.html|safe }}
+    </div>
+  </div>
+  <div class="aba-texto" data-aba="orig" hidden>
+    <p class="hint">{{ (n.metodo_texto or 'texto do acervo')|abbr_ocr }}{% if versao %} · {{ versao }}{% endif %}</p>
+  {% if n.aviso_texto %}<div class="aviso">{{ n.aviso_texto|abbr_ocr }}</div>{% endif %}
+    {% if n.situacao_chave == 'revogada' %}<div class="aviso rev"><b>Norma revogada.</b> {{ n.situacao_base|ids_para_links }} O texto abaixo é a redação publicada, mantida para consulta histórica.</div>
+    {% elif n_notas %}<div class="aviso"><b>{{ n_notas }} dispositivo(s) com anotação de vigência.</b> Como nos textos compilados do planalto, a anotação fica no fim do próprio dispositivo (artigo, parágrafo, inciso ou alínea), entre parênteses, com link para a norma que o alcança; o ⓘ mostra a fonte e o trecho registrados. Dispositivo revogado aparece <span style="text-decoration:line-through;text-decoration-color:var(--eR)">tachado</span>.
+      {% if 'compilad' in versao or 'consolidad' in versao %}Este texto já vem consolidado da fonte oficial: a redação substituída aparece tachada e a vigente, em seguida.{% else %}Este texto é a redação originalmente publicada: quando o dispositivo foi alterado, a redação nova está na norma alteradora, não aqui.{% endif %}</div>
+    <div class="legenda-texto" aria-label="Legenda das anotações"><span class="ex"><span class="marca A">(Alterado pela …)</span></span><span class="ex"><span class="marca R">(Revogado pela …)</span></span><span class="ex"><span class="marca S">(Superado pela …)</span></span><span class="ex"><span style="text-decoration:line-through;text-decoration-thickness:1.5px;text-decoration-color:var(--eR);color:var(--muted)">dispositivo revogado</span></span></div>
+    {% endif %}
+    <p class="hint">Transcrição para consulta; não substitui a publicação oficial. {{ n_links }} citação(ões) ligada(s) à norma citada; {{ n_arts }} artigo(s) com âncora{% if n_notas %}; {{ n_notas }} dispositivo(s) com anotação de vigência{% endif %}.</p>
+    <div class="corpo">
+    {{ texto_html|safe }}
+    </div>
+  </div>
+  {% else %}
+  <p class="hint">{{ (n.metodo_texto or 'texto do acervo')|abbr_ocr }}{% if versao %} · {{ versao }}{% endif %}</p>
   {% if n.aviso_texto %}<div class="aviso">{{ n.aviso_texto|abbr_ocr }}</div>{% endif %}
   {% if n.situacao_chave == 'revogada' %}<div class="aviso rev"><b>Norma revogada.</b> {{ n.situacao_base|ids_para_links }} O texto abaixo é a redação publicada, mantida para consulta histórica.</div>
   {% elif n_notas %}<div class="aviso"><b>{{ n_notas }} dispositivo(s) com anotação de vigência.</b> Como nos textos compilados do planalto, a anotação fica no fim do próprio dispositivo (artigo, parágrafo, inciso ou alínea), entre parênteses, com link para a norma que o alcança; o ⓘ mostra a fonte e o trecho registrados. Dispositivo revogado aparece <span style="text-decoration:line-through;text-decoration-color:var(--eR)">tachado</span>.
@@ -78,6 +111,7 @@
   <div class="corpo">
   {{ texto_html|safe }}
   </div>
+  {% endif %}
 </section>
 {% elif not n.fantasma %}
 <p class="hint">Texto integral ainda não disponível nesta versão do site.</p>
@@ -85,6 +119,11 @@
 {% endblock %}
 {% block scripts %}
 <script>
-(function(){var i=document.getElementById('irArt');if(!i)return;i.addEventListener('change',function(){var el=document.getElementById('art-'+i.value);if(el){el.scrollIntoView({block:'start'});location.hash='art-'+i.value;}});})();
+(function(){
+var abas=document.querySelectorAll('.abas-texto button');
+function mostra(a){abas.forEach(function(b){var on=b.dataset.aba===a;b.setAttribute('aria-selected',on);b.setAttribute('aria-pressed',on);});document.querySelectorAll('.aba-texto').forEach(function(d){d.hidden=d.dataset.aba!==a;});}
+abas.forEach(function(b){b.addEventListener('click',function(){mostra(b.dataset.aba);});});
+if(/^#orig-/.test(location.hash))mostra('orig');
+var i=document.getElementById('irArt');if(!i)return;i.addEventListener('change',function(){var ab=document.querySelector('.aba-texto:not([hidden])');var pre=ab&&ab.dataset.aba==='orig'?'orig-':'';var el=document.getElementById(pre+'art-'+i.value);if(el){el.scrollIntoView({block:'start'});location.hash=pre+'art-'+i.value;}});})();
 </script>
 {% endblock %}
