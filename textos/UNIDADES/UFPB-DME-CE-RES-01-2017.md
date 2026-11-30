@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "DME-CE"
 numero: "01/2017"
 data: "2017-08-02"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Regulamentar as atividades coletivas de Estágio Supervisionado de Ensino ofertadas pelo Departamento de Metodologia da Educação aos cursos presenciais de licenciatura do Campus I da Universidade Federal da Paraíba."

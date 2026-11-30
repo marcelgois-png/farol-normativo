@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CE-COC"
 numero: "10/2019"
 data: "2019-11-04"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece o Regimento do Laboratório de Estudos e Práticas Pedagógicas Interdisciplinares do Centro de Educação e dá outras providências"

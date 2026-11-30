@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "15/2025"
 data: "2025-06-02"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre medidas para reduzir o absenteísmo e otimizar a disponibilidade de vagas para consultas e/ou procedimentos odontológicos e bucomaxilofaciais no CRAS/UFPB."

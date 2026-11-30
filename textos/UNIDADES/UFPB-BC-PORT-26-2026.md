@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "BC"
 numero: "26/2026"
 data: "2026"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Instituir e regulamentar o Depósito Legal das publicações da Editora Universitária da UFPB junto à Biblioteca Central, por meio da Divisão de Desenvolvimento de Coleções (DDC)."

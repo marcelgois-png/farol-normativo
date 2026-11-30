@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "236/2019"
 data: "2019-08-16"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Subdelegar ao Pró-Reitor de Gestão de Pessoas a competência para contratação de Professores Substitutos, Visitantes e Visitantes Estrangeiros."

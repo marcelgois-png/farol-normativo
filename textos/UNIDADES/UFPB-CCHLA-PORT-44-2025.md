@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHLA"
 numero: "44/2025"
 data: "2025-12-10"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Esta Portaria tem por objeto estabelecer as normas e os procedimentos para a solicitação, análise e utilização das salas e demais espaços de reserva do CCHLA."

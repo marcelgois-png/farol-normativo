@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "GR"
 numero: "01/2023"
 data: "2023-02-07"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer instrução normativa para rateio proporcional das despesas de manutenção, conservação e vigilância de áreas condominiais entre os terceiros ocupantes das áreas internas e adjacentes dos prédios da UFPB, de forma a dar pleno cumprimento ao inciso VII, art.13, do Decreto 3.725/2001."

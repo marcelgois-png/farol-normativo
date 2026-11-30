@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "18/2024"
 data: "2024-02-20"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui o Comitê de Segurança da Informação, da Universidade Federal da Paraíba (CSI/UFPB) e suas atribuições."

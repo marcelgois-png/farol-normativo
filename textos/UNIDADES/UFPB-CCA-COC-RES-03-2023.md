@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCA-COC"
 numero: "03/2023"
 data: "2023-05-25"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta e estabelece a Metodologia para elaboração do novo Estatuto do CCA-UFPB"

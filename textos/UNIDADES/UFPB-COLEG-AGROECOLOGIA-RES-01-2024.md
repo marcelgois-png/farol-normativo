@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "COLEG-AGROECOLOGIA"
 numero: "01/2024"
 data: "2024-03-01"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta e Estabelece disposições sobre as atividades de Estágio Supervisionado do Curso de Bacharelado em Agroecologia no âmbito da Universidade Federal da Paraíba e dá outrasprovidências. SEÇÃO I - DAS DISPOSIÇÕES PRELIMINARES"

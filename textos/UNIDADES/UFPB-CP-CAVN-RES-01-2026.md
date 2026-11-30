@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CP-CAVN"
 numero: "01/2026"
 data: "2026-03-05"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: ""

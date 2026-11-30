@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "151/2024"
 data: "2024-10-31"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-267-2025 (art. 23); texto lido na Rodada 6"
 ementa: "Estabelece diretrizes e atribuições das Unidades Administravas de Serviços Gerais - UASGs ativas no âmbito da Universidade Federal da Paraíba, no que concerne às compras e contratações de bens e serviços e estabelece diretrizes para a realização e elaboração de calendário anual de compras compartilhadas."

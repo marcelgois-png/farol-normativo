@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "610/2016"
 data: "2016-05-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Delegar competência ao Prefeito Universitário, Engenheiro JANDIR DE SANTANA, e ao seu substituto eventual, para no âmbito da Prefeitura Universitária, assinar o Contrato UFPB/PU Nº 020/2015, decorrente do processo nº 23074.019456/2015-70, no âmbito da Prefeitura Universitária, Unidade Gestora 153066."

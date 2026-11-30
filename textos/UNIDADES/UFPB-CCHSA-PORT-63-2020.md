@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHSA"
 numero: "63/2020"
 data: "2020-04-03"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Instituir a implantação da Política de Sustentabilidade nas aquisições e contratos firmados pelo CCHSA/CAVN/UFPB nas contratações feitas a partir de 2020, com o propósito de promover melhoria da gestão dos processos e redução do impacto ambiental."

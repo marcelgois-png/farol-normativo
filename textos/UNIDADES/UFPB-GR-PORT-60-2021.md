@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "60/2021"
 data: "2021-02-08"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-124-2021 (preâmbulo); texto lido na Rodada 6"
 ementa: "Dispõe sobre o retorno gradual e seguro ao trabalho presencial para os Técnico-Administrativos em Educação da Universidade Federal da Paraíba durante a emergência de saúde pública internacional decorrente do novo Coronavírus (SARS-CoV-2)."

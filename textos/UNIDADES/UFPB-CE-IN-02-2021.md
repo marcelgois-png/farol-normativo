@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "CE"
 numero: "02/2021"
 data: "2021-08-27"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Instrui sobre a forma de realização dos Estágios Curriculares Supervisionados (obrigatórios e não obrigatórios), nos cursos de licenciatura e bacharelado do Centro de Educação -CE, para os períodos 2021.1 Suplementar e 2021.2 Educação a Distância - EAD."

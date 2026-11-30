@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "307/2022"
 data: "2022-08-09"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer normas para que a equipe do Cerimonial da Reitoria seja acionada apenas nos eventos promovidos pela UFPB e nos quais o Reitor (ou seu representante direto) estiver presidindo a solenidade."

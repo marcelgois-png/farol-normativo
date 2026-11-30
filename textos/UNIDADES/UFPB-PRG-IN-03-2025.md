@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "03/2025"
 data: "2025-05-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece os procedimentos administrativos relacionados ao protocolo das solicitações de emissão de diploma digital de graduação no âmbito da Universidade Federal da Paraíba."

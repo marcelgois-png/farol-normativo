@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "74/2023"
 data: "2023-06-27"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] 0 Em situações de emergência, a CHI/UFPB definirá se o procedimento de heteroidentificação será promovido sob a forma presencial ou, excepcionalmente, e por decisão motivada, de forma tele presencial, mediante utilização de recursos de tecnologia de comunicação."

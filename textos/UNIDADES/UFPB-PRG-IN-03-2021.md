@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "03/2021"
 data: "2021-11-18"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRG-IN-02-2022 (art. 19); texto lido na Rodada 6"
 ementa: "Estabelece os padrões administrativos relacionados à colação de grau referente ao Período Suplementar 2021.1 (cursos presenciais) e para o Período Regular 2021.2 (cursos de educação a distância) da Universidade Federal da Paraíba."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "IDEP"
 numero: "01/2021"
 data: "2021-02-24"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer as diretrizes a serem observadas para a associação de laboratórios ao Instituto UFPB de Desenvolvimento da Paraíba (IDEP/UFPB)."

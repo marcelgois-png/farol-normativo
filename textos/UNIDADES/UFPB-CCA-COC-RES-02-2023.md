@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCA-COC"
 numero: "02/2023"
 data: "2023-05-25"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Regulame nta a consulta à Comunidade Universitária do Centro de Ciências Agrárias da Universidade Federal da Paraíba, para escolha de Coordenador e Vice- Coordenador dos Cursos de Graduação e revoga a Resolução de no 02/2011 deste Conselho, e demais disposições em contrário."

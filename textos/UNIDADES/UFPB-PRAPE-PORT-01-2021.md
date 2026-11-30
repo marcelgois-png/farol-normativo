@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRAPE"
 numero: "01/2021"
 data: "2021-11-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta o retorno gradual ao trabalho presencial na PRAPE/COAPE durante o período previsto no art. 7º da Portaria nº 1.061/2021, com a redação dada pela Portaria nº 1.133/2021."

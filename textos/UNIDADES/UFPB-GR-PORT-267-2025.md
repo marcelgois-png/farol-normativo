@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "267/2025"
 data: "2025-10-24"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece diretrizes e atribuições das Unidades Administravas de Serviços Gerais - UASGs ativas no âmbito da Universidade Federal da Paraíba, no que concerne às compras e contratações de bens e serviços e estabelece diretrizes para a realização e elaboração de calendário anual de compras compartilhadas."

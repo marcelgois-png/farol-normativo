@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "05/2022"
 data: "2022-09-05"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer as orientações, os critérios e os procedimentos gerais a serem observados pelas Coordenações de Cursos de Graduação da Universidade Federal da Paraíba acerca da mudança de turno de que tratam os arts."

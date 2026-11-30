@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRA"
 numero: "01/2014"
 data: "2014-02-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] A concessão de diárias e passagens referentes a deslocamento no território nacional e no exterior, no âmbito da Universidade Federal da Paraíba, reger-se-á pelo disposto no Decreto nº 5.992, de 19 de dezembro de 2006, Portaria MEC 403 de 23 de abril de 2009, demais legislações em vigor e por esta Instrução Normativa de abril de 2009, demais legislações em vigor e por esta Instrução Normativa."

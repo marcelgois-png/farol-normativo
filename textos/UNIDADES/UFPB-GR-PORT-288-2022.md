@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "288/2022"
 data: "2022-06-22"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Aprova decisões do Comitê de Governança, Controle Interno e Gestão de Riscos da UFPB."

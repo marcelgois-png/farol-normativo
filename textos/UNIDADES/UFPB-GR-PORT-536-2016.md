@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "536/2016"
 data: "2016-05-05"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Delegar competência ao Prefeito Universitário, Engenheiro JANDIR DE SANTANA, e ao seu substituto eventual, para no âmbito da Prefeitura Universitária: i) autorizar a realização de despesas, dentro dos limites orçamentários da Unidade Gestora - 153066;"

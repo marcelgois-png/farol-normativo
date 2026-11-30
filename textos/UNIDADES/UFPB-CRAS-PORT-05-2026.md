@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "05/2026"
 data: "2026-04-27"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre o preenchimento e validade do mapa de atendimento no CRAS/UFPB."

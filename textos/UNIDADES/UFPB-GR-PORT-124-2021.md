@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "124/2021"
 data: "2021-03-08"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] REVOGAR a Portaria nº Portaria nº 060, de 8 de fevereiro de 2021, que dispõe sobre o retorno gradual e seguro ao trabalho presencial para os Técnico-Administrativos em Educação da Universidade Federal da Paraíba durante a emergência de saúde pública internacional decorrente do novo Coronavírus (SARS-CoV-2)."

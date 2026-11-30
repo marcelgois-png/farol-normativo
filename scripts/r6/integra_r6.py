@@ -6,6 +6,7 @@ Aplica diretamente em base/ e textos/ do repositório (git mostra a diferença).
 """
 import csv, io, json, os, re, sys, collections, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 from extrator import extrai
 csv.field_size_limit(10**9)
 
@@ -45,8 +46,9 @@ def nivel_de(i):
     if i.startswith("BR-") or i.startswith("PB-"): return "N4"
     if re.match(r"UFPB-(CONSEPE|CONSUNI|CURADOR)-RES-", i): return "N7"
     if i.startswith("UFPB-REGIMENTO-"): return "N8"
-    if re.match(r"UFPB-[A-Z-]+-(PORT|IN)-", i): return "N10"
-    if i.startswith("UFPB-"): return "N9"
+    if i.startswith("UFPB-"):
+        from farol.rotulos import nivel_ufpb  # D111
+        return nivel_ufpb(i, "N12")
     return "?"
 
 

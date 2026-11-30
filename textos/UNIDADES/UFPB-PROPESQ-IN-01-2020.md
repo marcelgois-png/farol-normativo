@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PROPESQ"
 numero: "01/2020"
 data: "2020-06-01"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre orientações e sugestões de ações e atividades a serem realizadas pelos docentes e discentes participantes dos programas de Iniciação Científica da Universidade Federal da Paraíba, durante o período de distanciamento social ocasionado pela pandemia da COVID-19."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "347/2020"
 data: "2020-11-05"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] RETIFICAR a Portaria nº 323/GR/REITORIA/UFPB, de 16 de outubro de 2020, que dispõe sobre as medidas de prevenção e adequação do funcionamento da Universidade Federal da Paraíba às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19): Onde se lê: ―Todos os transportes para atividades de extensão, externas à UFPB, e viagens estão suspensos‖."

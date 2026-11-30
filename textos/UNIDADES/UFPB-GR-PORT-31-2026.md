@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "31/2026"
 data: "2026"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Dispõe sobre a regulamentação da flexibilização da jornada de trabalho das pessoas servidoras ocupantes de cargo da carreira de Técnico-Administrativos em Educação, em exercício na Universidade Federal da Paraíba."

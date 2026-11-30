@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CP-CAVN"
 numero: "01/2025"
 data: "2025-03-18"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta o uso de aparelhos eletrônicos portáteis pessoais no Colégio Agrícola Vidal de Negreiros (CAVN)."

@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "01/2023"
 data: "2023-06-16"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRG-IN-02-2025 (art. 23); texto lido na Rodada 6"
 ementa: "Estabelece os padrões administrativos relacionados à concessão do Prêmio “Láurea Acadêmica Destaque da Graduação”, à autorização de colação de grau referente aos períodos regulares (cursos presenciais e cursos a distância) dos cursos superiores da Universidade Federal da Paraíba, bem como à emissão dos respectivos certificados de conclusão de curso e diplomas."

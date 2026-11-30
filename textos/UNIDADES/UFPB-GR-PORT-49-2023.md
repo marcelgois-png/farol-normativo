@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "49/2023"
 data: "2023-04-27"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações à Superintendência de Segurança Institucional – SSI para realização de eventos nas dependências da UFPB."

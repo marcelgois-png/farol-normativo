@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "63/2020"
 data: "2020-09-01"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Altera a Portaria nº 54/2020/PRPG/UFPB, para dispor sobre o retorno gradual e seguro das atividades de laboratório, na conformidade com os protocolos permitidos por diretrizes de biossegurança vigentes em razão da pandemia e sobre os planos de cotutela na modalidade remota."

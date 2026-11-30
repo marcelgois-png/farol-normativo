@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "IPEFARM"
 numero: "18/2026"
 data: "2026-11-13"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Criar o Comitê Gestor da Unidade de Transferência de Tecnologia da Diretoria de Pesquisa Tecnológica do Instituto de Pesquisa em Fármacos e Medicamentos da UFPB (UTT-IPEFARM)."

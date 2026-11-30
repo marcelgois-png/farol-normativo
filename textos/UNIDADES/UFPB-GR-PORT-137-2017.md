@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "137/2017"
 data: "2017-04-25"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Disciplina o horário de funcionamento e acesso de servidores, terceirizados e público em geral ao Prédio da Reitoria."

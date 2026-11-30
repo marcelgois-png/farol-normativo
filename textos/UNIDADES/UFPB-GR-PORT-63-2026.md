@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "63/2026"
 data: "2026-03-23"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Altera a Portaria nº 31, de 13 de fevereiro de 2026, para corrigir erros materiais e promover ajustes de redação e estrutura, sem alteração de mérito."

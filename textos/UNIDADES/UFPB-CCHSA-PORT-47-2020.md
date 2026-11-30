@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHSA"
 numero: "47/2020"
 data: "2020-03-10"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Institui a Agenda Ambiental na Administração Pública A3P, do CCHSA, em parceria com o Ministério do Meio Ambiente, conforme Processo: Nº 02000.012567/2019-72, e dispõe sobre a sua Comissão Gestora."

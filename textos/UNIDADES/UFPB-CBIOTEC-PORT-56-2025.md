@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CBIOTEC"
 numero: "56/2025"
 data: "2025-10-09"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer as normas e procedimentos para reserva e utilização dos Ambientes de Reunião do Centro de Biotecnologia."

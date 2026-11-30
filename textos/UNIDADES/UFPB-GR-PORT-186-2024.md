@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "186/2024"
 data: "2024-12-20"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a criação da Comissão Institucional de Heteroidentificação e regulamenta os procedimentos complementares à autodeclaração dos candidatos negros, para fins de preenchimento das vagas reservadas nos concursos públicos federais e no âmbito dos processos seletivos para ingresso aos cursos técnicos, cursos de graduação e cursos de pós-graduação, processos seletivos de bolsas de estágio, ensino, pesquisa e extensão e bolsas assistenciais da UFPB."

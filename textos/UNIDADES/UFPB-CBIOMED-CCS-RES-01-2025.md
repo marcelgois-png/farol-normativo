@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CBIOMED-CCS"
 numero: "01/2025"
 data: "2025"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta os Componentes Curriculares Flexíveis, fixados no Projeto Político-Pedagógico do Curso de Biomedicina e dá outras providências:"

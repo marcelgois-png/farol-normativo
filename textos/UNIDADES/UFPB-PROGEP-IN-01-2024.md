@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PROGEP"
 numero: "01/2024"
 data: "2024-03-07"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações e procedimentos a serem observados pelos servidores nas situações de paralisação decorrentes do exercício do direito de greve, para o desconto da remuneração correspondente aos dias de paralisação e para a elaboração do respectivo Termo de Acordo para compensação de horas não trabalhadas."

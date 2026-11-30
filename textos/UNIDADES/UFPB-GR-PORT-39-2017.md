@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "39/2017"
 data: "2017-02-01"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-137-2017 (art. 1º); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Disciplinar o horário de funcionamento e acesso de servidores, terceirizados e público em geral ao Prédio da Reitoria."

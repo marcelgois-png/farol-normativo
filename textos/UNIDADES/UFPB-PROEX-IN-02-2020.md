@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PROEX"
 numero: "02/2020"
 data: "2020-06-10"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre normas, procedimentos e prazos para a gestão e realização de Atividades de Extensão enquanto vigorarem as recomendações de isolamento social no enfrentamento à Pandemia de Coronavírus (Covid-19)."

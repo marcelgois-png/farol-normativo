@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "GR"
 numero: "02/2023"
 data: "2023"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer normas para organização e execução das tarefas e ações de comunicação no âmbito da UFPB."

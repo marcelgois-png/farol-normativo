@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "09/2025"
 data: "2025-04-11"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Estabelecer critérios para a manutenção das vagas destinadas às consultas com acompanhamento continuado nos setores de psicologia e psiquiatria do CRAS/UFPB."

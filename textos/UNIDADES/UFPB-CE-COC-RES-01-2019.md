@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CE-COC"
 numero: "01/2019"
 data: "2019-06-28"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece as diretrizes e aprova o Regimento da Brinquedoteca do Centro de Educação e dá outras providências."

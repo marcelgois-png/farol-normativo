@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "147/2024"
 data: "2024-10-25"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece normas e orientações para a tramitação de denúncias da Ouvidoria nos Centros da UFPB, a proteção da identidade de denunciantes e a restrição ao acesso de terceiros a informações sensíveis existentes nas manifestações."

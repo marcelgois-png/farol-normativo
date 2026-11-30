@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "IPEFARM"
 numero: "03/2024"
 data: "2024-11-26"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] O Comitê Gestor tem a função de estabelecer a política de acesso à infraestrutura e o seu modelo gestão, bem como atuar no suporte de projetos para atender as demandas nas diversas áreas temáticas do IPeFarM/UFPB, sendo constituído por um conjunto de pesquisadores."

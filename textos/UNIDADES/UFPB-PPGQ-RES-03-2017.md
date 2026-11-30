@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "PPGQ"
 numero: "03/2017"
 data: "2017-12-04"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta, no âmbito do PPGQ, a lista de instituições aceitas como emissoras de documentos de comprovação de Proficiência em Língua Estrangeira, bem como a pontuação mínima exigida nos exames."

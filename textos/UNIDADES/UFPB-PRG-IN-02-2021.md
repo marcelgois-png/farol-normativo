@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "02/2021"
 data: "2021-07-29"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRG-IN-03-2021 (art. 26); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] O Prêmio de “LÁUREA ACADÊMICA DESTAQUE DA GRADUAÇÃO”, será concedido aos(as) discentes (formandos) que apresentarem melhor desempenho acadêmico em cada curso de Graduação."

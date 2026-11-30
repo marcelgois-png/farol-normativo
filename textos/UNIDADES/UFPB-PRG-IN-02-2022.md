@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "02/2022"
 data: "2022-04-08"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRG-IN-07-2022 (art. 27); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Estabelecer, com base na Resolução CONSEPE nº 29/2020 e nas excepcionalidades do contexto pandêmico regidas pela Resolução CONSEPE nº 27/2021, as orientações para a realização das cerimônias de colação de grau dos cursos superiores da UFPB."

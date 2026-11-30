@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "DCR-CE"
 numero: "01/2021"
 data: "2021-06-15"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece critérios para distribuição de carga horária, em conformidade com as atividades acadêmicas docentes, com vistas à elaboração dos PIDs e RIDs, no âmbito do Departamento de Ciências das Religiões."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCA"
 numero: "36/2023"
 data: "2023"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Disciplina, no âmbito do Centro de Ciências Agrárias da UFPB a celebração de negócios jurídicos do tipo convênio, acordo, termo de cooperação, protocolo e instrumentos assemelhados junto a entidades de direito público e privado."

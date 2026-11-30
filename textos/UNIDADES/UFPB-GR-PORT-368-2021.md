@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "368/2021"
 data: "2021-05-19"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-307-2022 (art. 1º); texto lido na Rodada 6"
 ementa: "Estabelece normas paras olicitação do cerimonial da reitoria."

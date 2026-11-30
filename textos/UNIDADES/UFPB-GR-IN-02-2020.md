@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "GR"
 numero: "02/2020"
 data: "2020-09-15"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece procedimentos referentes ao processo de heteroidentificação de candidatos autodeclarados negros (pretos e pardos), em casos de denúncia de suspeita de fraude no uso de cotas em processos seletivos para ingresso no Quadro Discente da UFPB."

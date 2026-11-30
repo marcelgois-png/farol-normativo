@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "GR"
 numero: "01/2020"
 data: "2020"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta a solicitação, autorização, concessão, pagamento, ressarcimento e prestação de contas de diárias e passagens em viagens nacionais e internacionais, a serviço, no âmbito da"

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "21/2025"
 data: "2025-08-25"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: ""

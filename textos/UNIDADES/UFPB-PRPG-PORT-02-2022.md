@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "02/2022"
 data: "2022-05-24"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Revoga a Portaria nº 06/2021-PRPG/UFPB, alterada pela Portaria nº 08/2021-PRPG/UFPB, que estabelece diretrizes para o retorno gradual das atividades presenciais da Pós-Graduação."

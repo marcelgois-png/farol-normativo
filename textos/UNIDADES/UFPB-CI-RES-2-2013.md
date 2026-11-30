@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CI (Conselho de Centro)"
 numero: "02/2013"
 data: "2013-11-28"
-nivel: N9
+nivel: N10
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Regulamenta a consulta para a escolha de Coordenadores e Vice-Coordenadores dos Cursos de Graduação e de Pós-Graduação do Centro de Informática da UFPB."

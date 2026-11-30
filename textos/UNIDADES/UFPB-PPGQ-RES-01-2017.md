@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "PPGQ"
 numero: "01/2017"
 data: "2017-10-30"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece Critérios para concessão de bolsas para alunos regularmente matriculados no curso de mestrado ou doutorado do PPGQ."

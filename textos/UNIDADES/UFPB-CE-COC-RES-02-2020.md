@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CE-COC"
 numero: "02/2020"
 data: "2020-06-03"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece as atribuições da Assessoria de Extensão do Centro de Educação e dá outras providências."

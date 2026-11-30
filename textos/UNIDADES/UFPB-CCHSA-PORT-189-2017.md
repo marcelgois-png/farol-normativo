@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHSA"
 numero: "189/2017"
 data: "2017-10-10"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] No que se refere ao programa de Coleta Seletiva Solidária, estabelecer parâmetros a serem respeitados, de acordo com as seguintes disposições: a) Os procedimentos afetos à coleta de resíduos recicláveis descartados são coordenados pela Comissão para a Coleta Seletiva Solidária, sob supervisão da Comissão de Meio Ambiente;"

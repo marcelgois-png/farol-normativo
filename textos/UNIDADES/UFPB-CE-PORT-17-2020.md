@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CE"
 numero: "17/2020"
 data: "2020-03-18"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Institui o Plano de Trabalho Remoto no âmbito do Centro de Educação da Universidade Federal da Paraíba face às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19)."

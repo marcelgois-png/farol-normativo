@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CE-COC"
 numero: "01/2021"
 data: "2021-10-08"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta a criação, composição e atribuições do Setor de Apoio Pedagógico do Centro de Educação e dá outras providências."

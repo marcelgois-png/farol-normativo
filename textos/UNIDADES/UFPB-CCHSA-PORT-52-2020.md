@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHSA"
 numero: "52/2020"
 data: "2020-03-18"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre as medidas de prevenção e adequação do funcionamento do Centro de Ciências Humanas Sociais e Agrárias às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19)."

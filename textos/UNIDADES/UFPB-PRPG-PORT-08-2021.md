@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "08/2021"
 data: "2021-12-13"
-nivel: N10
+nivel: N9
 situacao: "alterada"
 situacao_base: "alterada por UFPB-PRPG-PORT-09-2021 (norma inteira); texto lido na Rodada 3"
 ementa: "Altera a Portaria 06/2021/PRPG (acrescenta o art. 6-A: defesas e prazos em caráter excepcional em decorrência da pandemia)."

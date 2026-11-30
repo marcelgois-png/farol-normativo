@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PROGEP"
 numero: "1166/2019"
 data: "2019-05-30"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Aprovar o Regimento Interno da Comissão Interna de Saúde do Servidor Público (CISST) da Universidade Federal da Paraíba."

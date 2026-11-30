@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "06/2023"
 data: "2023-01-19"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece a ordem de substituição do(a) Reitor(a)."

@@ -92,8 +92,11 @@
               <li><b>N6</b> Regimentos comuns do art. 107 do Estatuto: Regimento Geral, Regimento dos Órgãos Deliberativos (Res. 279/78) e Regimento da Reitoria (Res. 257/79).</li>
               <li><b>N7</b> Resoluções do CONSUNI, do CONSEPE e do Conselho Curador.</li>
               <li><b>N8</b> Regimentos de centros, pró-reitorias, superintendências e órgãos suplementares.</li>
-              <li><b>N9</b> Normas de conselhos de centro, departamentos, colegiados de curso e PPGs.</li>
-              <li><b>N10</b> Portarias e atos da Reitoria e das pró-reitorias.</li>
+              <li><b>N9</b> Portarias e instruções normativas da Reitoria, das pró-reitorias e dos órgãos subordinados a elas (administração superior).</li>
+              <li><b>N10</b> Resoluções dos Conselhos de Centro (administração setorial).</li>
+              <li><b>N11</b> Portarias e instruções normativas das Direções de Centro.</li>
+              <li><b>N12</b> Resoluções dos colegiados departamentais, de curso e de programa de pós-graduação.</li>
+              <li><b>N13</b> Portarias das chefias de departamento e das coordenações de curso e de programa.</li>
               <li><b>NT</b> Em tramitação, sem força normativa (minuta do novo Estatuto).</li>
               <li><b>?</b> Órgão emissor ainda não identificado na citação.</li>
             </ul>
@@ -198,8 +201,8 @@ fetch('../dados/teia.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);
 const NODES=new Map(D.nodes.map(n=>[n.id,n]));
 const KIND={F:'FUNDAMENTA-SE EM',G:'REGULAMENTA',A:'ALTERA',R:'REVOGA (total)',P:'REVOGA (parcial)',S:'SUPERA',M:'REMETE A',X:'PROPÕE SUBSTITUIR',D:'DELEGA COMPETÊNCIA'};
 const SIT={vigente:'vigente',alterada:'alterada',revogada:'revogada',nao_localizada:'não localizada',tramitacao:'em tramitação',conflito:'conflito de vigência',verificar:'a verificar',desconhecida:'situação não registrada'};
-const LEVELS=['N1','N2','N3','N4','N5','N6','N7','N8','N9','N10','NT','?'];
-const LVLNAME={N1:'Constituição',N2:'Leis',N3:'Decretos',N4:'MEC e órgãos federais',N5:'Estatuto',N6:'Regimentos comuns',N7:'Conselhos superiores',N8:'Regimentos de unidades',N9:'Conselhos de centro e colegiados',N10:'Reitoria e pró-reitorias',NT:'Em tramitação','?':'Nível não identificado'};
+const LEVELS=['N1','N2','N3','N4','N5','N6','N7','N8','N9','N10','N11','N12','N13','NT','?'];
+const LVLNAME={N1:'Constituição',N2:'Leis',N3:'Decretos',N4:'MEC e órgãos federais',N5:'Estatuto',N6:'Regimentos comuns',N7:'Conselhos superiores',N8:'Regimentos de unidades',N9:'Reitoria e pró-reitorias',N10:'Conselhos de centro',N11:'Direções de centro',N12:'Colegiados de departamento, curso e PPG',N13:'Chefias e coordenações',NT:'Em tramitação','?':'Nível não identificado'};
 // arestas: estruturais + citações
 const EDGES=D.edges.map((e,i)=>Object.assign({i,cit:0},e));
 D.cit.forEach((c,j)=>EDGES.push({i:'c'+j,s:c[0],t:c[1],k:'M',n:c[2],cit:1,do:'',dd:'',ef:'',ff:'',rs:'',b:'texto',c:'',q:'',sg:0,nt:''}));
@@ -249,7 +252,7 @@ function setAll(container,set,keys,on,attr){set.clear();if(on)keys.forEach(k=>se
 $('limpar').onclick=()=>{setAll($('fNivel'),S.fN,LEVELS,true,'l');setAll($('fSit'),S.fS,Object.keys(SIT),true,'s');setOnlyVig(false);MS.tema.reset();MS.orgao.reset();S.cit=false;$('incCit').checked=false;S.sug=false;$('incSug').checked=false;render(true);};
 $('nivTodos').onclick=()=>{setAll($('fNivel'),S.fN,LEVELS,true,'l');render();};
 $('nivNenhum').onclick=()=>{setAll($('fNivel'),S.fN,LEVELS,false,'l');render();};
-$('nivUfpb').onclick=()=>{setAll($('fNivel'),S.fN,['N5','N6','N7','N8','N9','N10','NT'],true,'l');render();};
+$('nivUfpb').onclick=()=>{setAll($('fNivel'),S.fN,['N5','N6','N7','N8','N9','N10','N11','N12','N13','NT'],true,'l');render();};
 $('sitTodos').onclick=()=>{setAll($('fSit'),S.fS,Object.keys(SIT),true,'s');render();};
 $('sitNenhum').onclick=()=>{setAll($('fSit'),S.fS,Object.keys(SIT),false,'s');render();};
 $('tipTodos').onclick=()=>{setOnlyVig(false);render(true);};
@@ -429,7 +432,7 @@ function render(relayout){if(!S.seed){return;}
   if(S.view==='force'){
     sim=d3.forceSimulation(g.nodes).force('link',d3.forceLink(g.links).id(d=>d.id).distance(d=>d.e.cit?70:95).strength(d=>d.e.cit?.3:.7))
       .force('charge',d3.forceManyBody().strength(-260)).force('collide',d3.forceCollide(d=>radius(d.n)+(showAll?26:8)))
-      .force('center',d3.forceCenter(w/2,h/2)).force('y',d3.forceY(d=>h/2+(LEVELS.indexOf(d.n.nv)-6)*22).strength(.08));
+      .force('center',d3.forceCenter(w/2,h/2)).force('y',d3.forceY(d=>h/2+(LEVELS.indexOf(d.n.nv)-7)*20).strength(.08));
     sim.on('tick',()=>{lkA.attr('d',arc);ndA.attr('transform',d=>`translate(${d.x},${d.y})`);});
     sim.on('end',()=>{if(relayout!==false)fit();});
     if(relayout)sim.alpha(1).restart();else sim.alpha(.6).restart();

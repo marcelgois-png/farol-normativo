@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "08/2025"
 data: "2025-03-17"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-CRAS-PORT-09-2025 (art. 1º); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Estabelecer critérios para manutenção das vagas destinadas a atendimentos psiquiátricos e/ou psicológicos no CRAS/UFPB."

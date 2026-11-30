@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "116/2026"
 data: "2026-05-08"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a criação do Programa “Talentos que Transformam”."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CI"
 numero: "02/2019"
 data: "2019-06-12"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] 1 – Esta Portaria entra em vigor, a partir desta data, e substitui a PORTARIA 023/2017, de 18 de outubro de 2017."

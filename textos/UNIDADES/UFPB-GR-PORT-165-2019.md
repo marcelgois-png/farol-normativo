@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "165/2019"
 data: "2019-06-06"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regula a jornada de trabalho dos Servidores técnico-administrativos em educação na Universidade Federal da Paraíba."

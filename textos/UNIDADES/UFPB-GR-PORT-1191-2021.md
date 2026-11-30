@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "1191/2021"
 data: "2021-11-25"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Retificar a Portaria Nº 1179, de 17 de novembro de 2021, publicada no Boletim de Serviço nº 56, de 17/11/2021, página 6, que dispõe sobre o retorno seguro ao trabalho presencial para servidores da Universidade Federal da Paraíba durante a pandemia decorrente do novo Coronavírus (SARS-CoV-2 – Covid-19), para: Onde se lê: “Art."

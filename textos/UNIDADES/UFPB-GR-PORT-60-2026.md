@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "60/2026"
 data: "2026-03-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações, critérios e procedimentos gerais sobre a jornada de trabalho e controle de frequência dos servidores Técnico-administrativos em educação na UFPB."

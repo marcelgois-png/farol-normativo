@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "GR"
 numero: "01/2016"
 data: "2016"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] A contratação de estagiários para atuação na UFPB obedecerá à legislação vigente, Lei n."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "256/2022"
 data: "2022-05-24"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece o retorno da cobrança aos Cessionários pelo uso de espaços na UFPB."

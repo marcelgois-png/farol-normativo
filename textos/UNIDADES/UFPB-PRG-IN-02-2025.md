@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "02/2025"
 data: "2025-05-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece os padrões administrativos relacionados à concessão do Prêmio “Láurea Acadêmica Destaque da Graduação”, à autorização de colação de grau referente aos períodos regulares (cursos presenciais e cursos a distância) dos cursos superiores da Universidade Federal da Paraíba, bem como à emissão dos respectivos certificados de conclusão de curso e diplomas."

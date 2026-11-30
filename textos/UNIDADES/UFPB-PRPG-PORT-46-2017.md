@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "46/2017"
 data: "2017"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Instituir um modelo de Edital, aqui nomeado EDITAL DE REFERÊNCIA PARA OS PROCESSOS SELETIVOS DE INGRESSO NOS PROGRAMAS DE PÓS-GRADUAÇÃO STRICTO SENSU da UFPB, depois de discutido no Fórum de Coordenadores dos PPGs da Instituição, devidamente aprovado junto à Procuradoria Federal da UFPB (Parecer n.00072/2017/DEPJUR/PFUFPB/PGF/AGU."

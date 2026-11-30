@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "284/2025"
 data: "2025-11-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a aprovação do Plano de Integridade da Universidade Federal da Paraíba 2025-2028."

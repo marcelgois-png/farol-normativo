@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCA-COC"
 numero: "01/2025"
 data: "2025-04-04"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta a entrega de trabalhos de conclusão de curso de graduação do Centro de Ciências Agrárias na Biblioteca Setorial."

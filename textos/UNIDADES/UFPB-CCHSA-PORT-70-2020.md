@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCHSA"
 numero: "70/2020"
 data: "2020-05-12"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Obrigar o uso de máscaras nas dependências do CCHSA/CAVN enquanto durar a Pandemia."

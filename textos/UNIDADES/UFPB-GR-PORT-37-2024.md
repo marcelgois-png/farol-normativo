@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "37/2024"
 data: "2024-03-15"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece normas e orientações para o aperfeiçoamento da estrutura organizacional da Universidade Federal da Paraíba."

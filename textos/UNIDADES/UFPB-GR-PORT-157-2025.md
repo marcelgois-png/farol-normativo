@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "157/2025"
 data: "2025-07-08"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta o uso do grau de sigilo 'reservado' em documentos no âmbito da Universidade Federal da Paraíba (UFPB)."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "132/2024"
 data: "2024-09-23"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece critérios e implementa ações educacionais para a transmissão de informações e conhecimentos durante a sucessão de gestores na área de contratações no âmbito da Universidade Federal da Paraíba"

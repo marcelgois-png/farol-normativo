@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCS-COC"
 numero: "01/2026"
 data: "2026-07-15"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Aprova o Regimento Interno da Assessoria de Cultura e Eventos(ACE) do Centro de Ciências da Saúde da Universidade Federal da Paraíba – CCS/UFPB."

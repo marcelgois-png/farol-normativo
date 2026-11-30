@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CE-COC"
 numero: "01/2024"
 data: "2024-05-21"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Aprova o Regimento Interno do Conselho do Centro de Educação."

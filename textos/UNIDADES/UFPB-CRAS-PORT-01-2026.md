@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "01/2026"
 data: "2026-02-11"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui o Programa de Acolhimento e Atenção Integral à Saúde de Estudantes Estrangeiros em Situação de Vulnerabilidade no âmbito do Centro de Referência em Atenção à Saúde - CRAS/UFPB."

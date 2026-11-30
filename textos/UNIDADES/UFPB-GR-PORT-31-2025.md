@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "31/2025"
 data: "2025"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a delegação de competência para designar agentes públicos para o desempenho das funções essenciais à execução da Lei de licitações e contratos."

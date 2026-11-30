@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "02/2021"
 data: "2021-05-05"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRPG-PORT-06-2021 (art. 17); texto lido na Rodada 3"
 ementa: "Dispõe sobre a regulamentação, em caráter excepcional e temporário, das atividades da Pós-Graduação no período de isolamento social imposto pela pandemia de Coronavírus (Sars-CoV-2)."

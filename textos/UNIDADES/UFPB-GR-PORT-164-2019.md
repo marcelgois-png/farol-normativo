@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "164/2019"
 data: "2019-06-06"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece as diretrizes sobre a jornada de trabalho e controle de frequência dos servidores TécnicoAdministrativos em educação na UFPB e revoga disposições em contrário."

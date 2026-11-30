@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRA"
 numero: "91/2024"
 data: "2024-09-23"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] As atividades de gestão e fiscalização da execução contratual, no âmbito da Pró-Reitoria de Administração da Universidade Federal da Paraíba (PRA/UFPB), obedecerão ao disposto nesta Portaria."

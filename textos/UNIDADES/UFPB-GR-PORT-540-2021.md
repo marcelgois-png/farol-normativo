@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "540/2021"
 data: "2021-07-06"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece normas para circulação de veículos, oficiais e particulares, a partir da garagem central da UFPB."

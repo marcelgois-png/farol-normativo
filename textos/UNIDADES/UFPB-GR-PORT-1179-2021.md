@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "1179/2021"
 data: "2021-11-17"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-244-2022 (art. 1º); texto lido na Rodada 6"
 ementa: "Dispõe sobre o retorno seguro ao trabalho presencial para servidores da Universidade Federal da Paraíba durante a pandemia decorrente do novo Coronavírus (SARS-CoV-2 – Covid-19)."

@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CTENF"
 numero: "01/2025"
 data: "2025-03-06"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta o processo de transição curricular do Curso Técnico em Enfermagem, do Centro Profissional e Tecnológico – Escola Técnica de Saúde, Campus I, da Universidade Federal da Paraíba."

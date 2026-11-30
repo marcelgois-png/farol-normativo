@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CADM-CCSA"
 numero: "01/2021"
 data: "2021"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece normas para revalidação de diplomas de Cursos de Graduação em Administração, expedidos por estabelecimentos estrangeiros de ensino superior, no âmbito da Universidade Federal da Paraíba – UFPB, Campus I – João Pessoa."

@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "DECA-CT"
 numero: "01/2021"
 data: "2021-08-31"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece normas e procedimentos específicos para submissão de projetos de pesquisa no âmbito do Departamento de Engenharia Civil e Ambiental do Centro de Tecnologia da UFPB."

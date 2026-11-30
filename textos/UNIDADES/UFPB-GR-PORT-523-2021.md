@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "523/2021"
 data: "2021-06-29"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a lotação dos servidores ocupantes dos cargos de Arquivista e Técnico em Arquivo no âmbito da UFPB."

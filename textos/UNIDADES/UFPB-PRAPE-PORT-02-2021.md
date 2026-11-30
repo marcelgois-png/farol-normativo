@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRAPE"
 numero: "02/2021"
 data: "2021-10-22"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Cria o Conselho de Acompanhamento da Assistência Estudantil (CAAE) no âmbito da Pró-Reitoria de Assistência e Promoção ao Estudante."

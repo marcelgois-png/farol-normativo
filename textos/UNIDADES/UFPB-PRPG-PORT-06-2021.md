@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "06/2021"
 data: "2021-12-02"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRPG-PORT-02-2022 (art. 1º); texto lido na Rodada 3; também alterada por UFPB-PRPG-PORT-08-2021 (preâmbulo; texto lido na Rodada 3)"
 ementa: "Estabelece diretrizes para o retorno gradual das atividades presenciais da Pós-Graduação Stricto e Lato Sensu da Universidade Federal da Paraíba."

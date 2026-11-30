@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "223/2019"
 data: "2019-07-30"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Disciplina o horário de funcionamento do prédio da Reitoria e dá outras providências."

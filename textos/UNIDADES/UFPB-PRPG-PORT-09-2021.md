@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "09/2021"
 data: "2021-12-16"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Retifica a Portaria nº 08/2021/PRPG/UFPB (§ 4º: prazo máximo de curso finalizado até fevereiro de 2020, onde se lia dezembro de 2021)."

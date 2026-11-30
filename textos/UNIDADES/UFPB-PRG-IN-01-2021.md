@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "01/2021"
 data: "2021-04-29"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Instrui sobre a forma de dispensa dos Estágios Curriculares Supervisionados nos cursos de licenciatura, em função da realização de atividades no Programa de Residência Pedagógica, e revoga a Instrução Normativa PRG/G n º 01/2018."

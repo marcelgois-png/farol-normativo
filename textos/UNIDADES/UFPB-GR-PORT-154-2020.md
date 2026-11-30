@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "154/2020"
 data: "2020"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Dispõe sobre as medidas de prevenção e adequação do funcionamento da Universidade Federal da Paraíba às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19)."

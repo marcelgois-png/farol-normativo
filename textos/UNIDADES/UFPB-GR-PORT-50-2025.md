@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "50/2025"
 data: "2025-02-18"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui o Comitê de Segurança da Informação e Proteção de Dados da Universidade Federal da Paraíba (CSIPD-UFPB) e suas atribuições."

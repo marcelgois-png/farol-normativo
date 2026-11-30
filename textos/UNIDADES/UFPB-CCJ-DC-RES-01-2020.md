@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCJ-DC"
 numero: "01/2020"
 data: "2020-10-14"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Nº do Protocolo: 23074.089258/2020-69 João Pessoa-PB, 27 de Outubro de 2020 Regulamenta a Consulta Prévia junto à Comunidade Universitária do Centro de Ciências Jurídicas, visando a subsidiar a escolha da Direção e Vice-Direção do CCJ para o quadriênio 2021/2024."

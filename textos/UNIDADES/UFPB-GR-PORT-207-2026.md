@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "207/2026"
 data: "2026-08-06"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a aprovação do MANUAL INTERNO SOBRE NEPOTISMO, prevista no Plano de Integridade da UFPB 2025-2028."

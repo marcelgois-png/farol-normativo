@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 
-NIVEIS = ["N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N9", "N10", "NT", "MA", "?"]
+NIVEIS = ["N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "N9", "N10", "N11", "N12", "N13", "NT", "MA", "?"]
 
 NOME_NIVEL = {
     "N1": "Constituição Federal",
@@ -20,8 +20,11 @@ NOME_NIVEL = {
     "N6": "Regimentos comuns",
     "N7": "Conselhos superiores",
     "N8": "Regimentos de unidades",
-    "N9": "Conselhos de centro e colegiados",
-    "N10": "Reitoria e pró-reitorias",
+    "N9": "Reitoria e pró-reitorias",
+    "N10": "Conselhos de centro",
+    "N11": "Direções de centro",
+    "N12": "Colegiados de departamento, curso e PPG",
+    "N13": "Chefias e coordenações",
     "NT": "Em tramitação",
     "MA": "Material de apoio",
     "?": "Nível não identificado",
@@ -155,3 +158,40 @@ def slug(id_: str) -> str:
 def ano_do_id(id_: str) -> str:
     m = re.search(r"-(\d{4})$", id_)
     return m.group(1) if m else ""
+
+
+# ---------------------------------------------------------------------------
+# Níveis da administração superior e setorial (D111, decisão da coordenação de
+# 30/11/2026, com base no Estatuto, arts. 11, 12, 18, 21, 45 e 48 a 65).
+# Administração superior: N7 conselhos superiores, N8 regimentos aprovados pelo
+# CONSUNI, N9 Reitoria, pró-reitorias e órgãos a elas subordinados.
+# Administração setorial (Centros): N10 Conselho de Centro, N11 Direção de
+# Centro, N12 colegiados departamentais, de curso e de PPG, N13 chefias e
+# coordenações.
+
+# siglas de Centros e de escolas vinculadas a Centros (atos da direção = N11)
+CENTROS = {"CCEN", "CCHLA", "CCJ", "CCS", "CCSA", "CE", "CT", "CCA", "CCHSA", "CFT", "CCAE", "CCM", "CCTA", "CEAR",
+           "CBIOTEC", "CI", "CTDR", "CPT", "ETS", "CAVN"}
+# colegiados de curso/PPG, departamentos e conselhos pedagógicos (resoluções = N12; portarias = N13)
+_COLEGIADO = re.compile(r"^(PPG|COLEG|CP-|C[A-Z]{2,}-[A-Z]+$|CBCMD|CCD|CCP|CTENF|DANCA|D[A-Z]{1,5}-|CADM|CBIOMED|CCGB|CSEB|CCCA|UNID|CAVN)")
+
+
+def nivel_ufpb(id_norma: str, nivel_atual: str = "") -> str:
+    """Nível de uma norma de unidade da UFPB pelo órgão do ID (D111). Para N1–N8, NT e MA devolve o nível atual."""
+    if nivel_atual in ("N1", "N2", "N3", "N4", "N5", "N6", "N7", "N8", "NT", "MA", "?") or not id_norma.startswith("UFPB-"):
+        return nivel_atual
+    m = re.match(r"UFPB-(.+?)-(RES|PORT|IN|ON)-", id_norma)
+    if not m:
+        return nivel_atual
+    org, tipo = m.group(1), m.group(2)
+    base = org.split("-")[0]
+    ato_normativo_executivo = tipo in ("PORT", "IN", "ON")
+    if org.endswith("-COC") or org in ("CCJ-DC", "DC") or (tipo == "RES" and base in CENTROS - {"CAVN", "ETS", "CPT"} and "-" not in org):
+        return "N10"
+    if ato_normativo_executivo and org in CENTROS:
+        return "N11"
+    if _COLEGIADO.match(org) or org in ("CAVN",):
+        return "N13" if ato_normativo_executivo else "N12"
+    if ato_normativo_executivo:
+        return "N9"   # Reitoria, pró-reitorias, superintendências, órgãos suplementares e institutos
+    return "N12" if tipo == "RES" else nivel_atual

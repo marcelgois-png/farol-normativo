@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCS-COC"
 numero: "02/2026"
 data: "2026"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre o Regimento Interno da Secretaria Integrada de Atendimento aos Programas de Residências (SIAR/CCS)."

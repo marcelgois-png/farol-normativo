@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PROPLAN"
 numero: "01/2021"
 data: "2021-06-24"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre os procedimentos a serem adotados pelas unidades que gerenciam e executam o orçamento da Universidade Federal da Paraíba no que se refere às solicitações de movimentação de crédito orçamentário."

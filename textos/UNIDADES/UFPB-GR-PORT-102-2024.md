@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "102/2024"
 data: "2024-08-01"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui a política de comunicação da UFPB."

@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "SOF"
 numero: "01/2023"
 data: "2023-05-10"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre os critérios e procedimentos para a emissão de atestados de capacidade técnica no âmbito da Superintendência de Orçamento e Finanças da Universidade Federal da Paraíba – SOF/UFPB – UASG 153066"

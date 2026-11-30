@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "303/2020"
 data: "2020-09-23"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui o Auxílio Acesso Digital da Universidade Federal da Paraíba."

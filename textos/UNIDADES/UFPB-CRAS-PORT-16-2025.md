@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "16/2025"
 data: "2025-06-30"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta o fluxo para cadastro, análise, emissão de parecer consubstanciado e acompanhamento de projetos de pesquisa e/ou extensão no âmbito do Centro de Referência em Atenção à Saúde (CRAS) da Universidade Federal da Paraíba (UFPB)."

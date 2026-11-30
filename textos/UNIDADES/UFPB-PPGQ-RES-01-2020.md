@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "PPGQ"
 numero: "01/2020"
 data: "2020-07-20"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Altera os critérios para concessão de bolsas para alunos regularmente matriculados no curso de mestrado ou doutorado do Programa de Pós-Graduação em Química, aprovados pela Resolução nº 01/2017 do PPGQ."

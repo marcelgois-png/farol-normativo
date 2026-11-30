@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "179/2026"
 data: "2026-07-02"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Institui a Cátedra da Primeira Infância Miguel Otávio Santana da Silva no âmbito da Universidade Federal da Paraíba."

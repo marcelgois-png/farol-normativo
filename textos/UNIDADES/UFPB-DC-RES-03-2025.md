@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "DC"
 numero: "03/2025"
 data: "2025-07-31"
-nivel: N9
+nivel: N10
 situacao: ""
 situacao_base: ""
 ementa: "Nº do Protocolo: 23074.077500/2025-39 Bananeiras-PB, 05 de Agosto de 2025 Regulamenta a utilização das quadras esportivas do CAVN."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "285/2025"
 data: "2025-11-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a aprovação do Plano de Capacitação e Sensibilização em Integridade da Universidade Federal da Paraíba 2025-2026."

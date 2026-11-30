@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "640/2021"
 data: "2021-07-15"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre os procedimentos a serem adotados no acompanhamento e fiscalização de execução dos contratos de serviços, obras e aquisições em geral firmados no âmbito da UFPB por intermédio da Superintendência de Orçamento e Finanças (SOF)."

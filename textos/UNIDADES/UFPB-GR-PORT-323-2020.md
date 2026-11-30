@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "323/2020"
 data: "2020-10-16"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-60-2021 (art. 1º); texto lido na Rodada 6"
 ementa: "Dispõe sobre as medidas de prevenção e adequação do funcionamento da Universidade Federal da Paraíba às determinações oficiais referentes à emergência de saúde pública decorrente do Coronavírus (COVID-19)."

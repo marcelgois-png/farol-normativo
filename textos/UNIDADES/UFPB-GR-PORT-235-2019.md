@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "235/2019"
 data: "2019-08-16"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Delegar competência ao Pró-Reitor de Gestão de Pessoas para a homologação da avaliação especial de desempenho de estágio probatório dos servidores pertencentes à Carreira do Magistério Federal, nos termos da Emenda Constitucional nº 19, de 1998 e de acordo com a Lei nº 12.772, de 28 de dezembro de 2012, e suas alterações posteriores."

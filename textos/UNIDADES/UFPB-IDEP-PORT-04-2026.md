@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "IDEP"
 numero: "04/2026"
 data: "2026-06-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Fica revogada a Portaria Nº 4/2021 - IDEP/UFPB, de 08 de março de 2021, que estabelecia as diretrizes para associação de laboratórios ao Instituto UFPB de Desenvolvimento da Paraíba."

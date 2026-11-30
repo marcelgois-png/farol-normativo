@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "230/2019"
 data: "2019-08-02"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-236-2019 (art. 1º); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Subdelegar ao Pró-Reitor de Gestão de Pessoas da UFPB a competência para designações de funções gratificadas e funções de coordenação de curso."

@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "SOF"
 numero: "70/2024"
 data: "2024-08-01"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre os valores a serem cobrados aos cessionários referentes às despesas com energia elétrica, nos casos em que não há medidores individuais, no período de greve e recesso escolar, nos casos previstos no §2º do art.7º da Resolução CONSUNI 19/2019."

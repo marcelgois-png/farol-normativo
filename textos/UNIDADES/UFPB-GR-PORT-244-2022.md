@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "244/2022"
 data: "2022-05-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre o retorno ao trabalho presencial para servidores da UFPB."

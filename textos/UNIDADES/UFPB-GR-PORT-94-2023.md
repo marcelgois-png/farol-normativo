@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "94/2023"
 data: "2023-08-18"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-GR-PORT-31-2025 (art. 1º); texto lido na Rodada 6"
 ementa: "Dispõe sobre a delegação de competência para designar agentes públicos para o desempenho das funções essenciais à execução da Lei de licitações e contratos."

@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "06/2022"
 data: "2022-09-05"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações, critérios e procedimentos gerais acerca da mudança de polo de que tratam os arts. 168 a 171 da Resolução CONSEPE nº 29/2020, a serem observados pelas Coordenações de Cursos de Graduação da Universidade Federal da Paraíba."

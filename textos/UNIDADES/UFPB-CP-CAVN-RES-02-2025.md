@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CP-CAVN"
 numero: "02/2025"
 data: "2025-05-29"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: ""

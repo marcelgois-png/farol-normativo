@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PROGEP"
 numero: "1313/2019"
 data: "2019-06-11"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Aprovar o Regimento Interno da Brigada de Emergência da Universidade Federal da Paraíba."

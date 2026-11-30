@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRAPE"
 numero: "09/2019"
 data: "2019-06-18"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "Apresenta as formas e estabelece os requisitos para o recebimento de apoio da PRAPE à participação de estudantes de graduação em eventos acadêmicos (auxílio passagens, inscrição em eventos e transporte)."

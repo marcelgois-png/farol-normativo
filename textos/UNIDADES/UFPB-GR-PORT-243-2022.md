@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "243/2022"
 data: "2022-05-17"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece retorno a cobrança aos cessionários pelo uso de espaços na UFPB."

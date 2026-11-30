@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "PPGQ"
 numero: "02/2017"
 data: "2017-10-30"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta, no âmbito do PPGQ, a disciplina “Seminário Geral”."

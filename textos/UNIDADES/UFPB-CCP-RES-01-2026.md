@@ -4,7 +4,7 @@ tipo: "Resolução"
 orgao: "CCP"
 numero: "01/2026"
 data: "2026-06-01"
-nivel: N9
+nivel: N12
 situacao: ""
 situacao_base: ""
 ementa: "Altera dispositivos da Resolução CCP nº 006, de 22 de novembro de 2017, que aprova o Regulamento do Trabalho de Conclusão de Curso – TCC I e II do Curso de Pedagogia, modalidade presencial, do Centro de Educação da Universidade Federal da Paraíba."

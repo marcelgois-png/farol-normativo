@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PROGEP"
 numero: "01/2021"
 data: "2021-06-29"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações para realização de processos seletivos simplificados para contratação de professor substituto durante o período de pandemia causada pela Covid-19 no âmbito da UFPB."

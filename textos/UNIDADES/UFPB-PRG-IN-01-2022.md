@@ -4,7 +4,7 @@ tipo: "Instrução Normativa"
 orgao: "PRG"
 numero: "01/2022"
 data: "2022-03-10"
-nivel: N10
+nivel: N9
 situacao: "revogada"
 situacao_base: "revogada por UFPB-PRG-IN-02-2025 (art. 23); texto lido na Rodada 6"
 ementa: "[descrição extraída do dispositivo] Estabelecer, com base na Resolução CONSEPE nº 29/2020, na Portaria MEC nº 1.095/2018, na Portaria MEC Nº 330/2018 e suas alterações, na Instrução Normativa SESU nº 1/2020 e suas alterações, as orientações para o requerimento da emissão de diploma digital de graduação na Universidade Federal da Paraíba."

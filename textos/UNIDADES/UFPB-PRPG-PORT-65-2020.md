@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRPG"
 numero: "65/2020"
 data: "2020"
-nivel: N10
+nivel: N9
 situacao: "sem alteração ou revogação registrada"
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Esta Portaria estabelece normas para tramitação dos processos de solicitação de diploma decorrente da conclusão dos cursos de mestrado e doutorado no âmbito da UFPB."

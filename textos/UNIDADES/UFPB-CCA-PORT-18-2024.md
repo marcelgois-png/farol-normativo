@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CCA"
 numero: "18/2024"
 data: "2024-04-08"
-nivel: N10
+nivel: N11
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece procedimentos para o controle e a fiscalização de produtos químicos e define os produtos químicos sujeitos a controle pela Polícia Federal no âmbito do Centro de Ciências Agrárias da UFPB."

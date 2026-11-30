@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PRA"
 numero: "68/2023"
 data: "2023-06-12"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Dispõe sobre a incorporação de bens móveis permanentes oriundos de projetos de estímulo à ciência, à tecnologia e à inovação."

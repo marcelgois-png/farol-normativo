@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "247/2026"
 data: "2026-09-18"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Regulamenta no âmbito Universidade Federal da Paraíba a Adesão ao Programa de Gestão e Desempenho (PGD) na Modalidade Teletrabalho Integral no Exterior."

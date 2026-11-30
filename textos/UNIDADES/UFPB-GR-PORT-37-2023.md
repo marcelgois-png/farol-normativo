@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "GR"
 numero: "37/2023"
 data: "2023-03-27"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "Estabelece orientações e procedimentos para prevenção ao nepotismo no âmbito da Universidade Federal da Paraíba."

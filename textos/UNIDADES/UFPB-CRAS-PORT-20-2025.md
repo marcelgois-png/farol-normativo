@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "CRAS"
 numero: "20/2025"
 data: "2025-08-19"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Fica estabelecido que o número de servidores técnico-administrativos lotados no CRAS/UFPB que poderão ser simultaneamente afastados para cursos de qualificação stricto sensu (mestrado e doutorado) será limitado a até 10% do total de servidores em exercício no Centro."

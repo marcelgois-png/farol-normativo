@@ -4,7 +4,7 @@ tipo: "Portaria"
 orgao: "PU"
 numero: "105/2018"
 data: "2018-11-01"
-nivel: N10
+nivel: N9
 situacao: ""
 situacao_base: ""
 ementa: "[descrição extraída do dispositivo] Instituir os parâmetros das Tarifas de Água e Esgotos para os campi da Universidade Federal da Paraíba a ser praticada na cobrança aos permissionários, de acordo com o art."
