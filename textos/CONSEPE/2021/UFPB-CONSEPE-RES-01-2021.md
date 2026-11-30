@@ -1,132 +1,122 @@
 ---
 id: UFPB-CONSEPE-RES-01-2021
-tipo: Resolução
-orgao: CONSEPE
+tipo: "Resolução"
+orgao: "CONSEPE"
 numero: "01/2021"
-data_assinatura: "2021"
-data_sessao: ""
+data: "2021"
 nivel: N7
 situacao: "a verificar (arquivo do SIGRH com texto de outra norma)"
 situacao_base: ""
-temas: "graduação"
-ementa_sigrh: "Autoriza a criação de Componentes Curriculares Optativos para o Curso de Medicina Veterinária, do Centro de Ciências Agrárias/CCA, Campus II, desta Universidade."
-ementa_acervo: "Autoriza a criação de Componentes Curriculares Optativos para o Curso de Medicina Veterinária, do Centro de Ciências Agrárias/CCA, Campus II, desta Universidade."
-observacoes_sigrh: ""
-fonte_sigrh: https://sigrh.ufpb.br/sigrh/downloadArquivo?idArquivo=2807606&key=4d77c82bbfa4e31471d343fd381181f2
-pdf_oficial: https://sig-arq.ufpb.br/arquivos/2021093183b9ba2807606b53b6fb14d18/Res._01.2021_Consuni..pdf
-arquivo_local: "originais/CONSEPE/2021/UFPB-CONSEPE-RES-01-2021__2807606.pdf"
-sha256: 627415508779f41f70d784501d2a9c66632a61da0b26be2b0866d56ab1811471
-bytes: 99221
-metodo_texto: "camada de texto do PDF oficial (pdftotext)"
-aviso_texto: "ATENÇÃO: o arquivo vinculado a esta resolução no SIGRH é o texto de UFPB-CONSUNI-RES-01-2021 (texto idêntico). O texto abaixo NÃO é o desta norma; as relações dele não foram atribuídas a ela. Recoletar o documento correto."
-outros_registros_sigrh: ""
-versao: original (texto publicado no SIGRH; alterações posteriores não incorporadas)
-data_coleta: 2026-10-18
+ementa: "Autoriza a criação de Componentes Curriculares Optativos para o Curso de Medicina Veterinária, do Centro de Ciências Agrárias/CCA, Campus II, desta Universidade."
+fonte_oficial: https://sigrh.ufpb.br/sigrh/downloadArquivo?idArquivo=2807606&key=4d77c82bbfa4e31471d343fd381181f2
+arquivo_local: "originais_boletins/bs_0500__BS_12-2021.pdf"
+sha256: a9c38836715cce28f6e0f0420296f6ad90430a437c309c9205f68ee278794337
+metodo_texto: "camada de texto do PDF oficial do Boletim de Serviço (pdftotext); recorte do ato dentro da edição"
+versao: "publicação no Boletim de Serviço da UFPB nº 12/2021, de 09/03/2021 (recorte do ato dentro da edição)"
+data_coleta: 2026-11-30
 ---
 
-# Resolução CONSEPE nº 01/2021
+# RESOLUÇÃO Nº 01/2021
 
-**Ementa (SIGRH):** Autoriza a criação de Componentes Curriculares Optativos para o Curso de Medicina Veterinária, do Centro de Ciências Agrárias/CCA, Campus II, desta Universidade.
+**Ementa:** Autoriza a criação de Componentes Curriculares Optativos para o Curso de Medicina Veterinária, do Centro de Ciências Agrárias/CCA, Campus II, desta Universidade.
 
 **Situação no acervo:** a verificar (arquivo do SIGRH com texto de outra norma)
 
-**Fonte oficial:** [SIGRH › Colegiados](https://sigrh.ufpb.br/sigrh/downloadArquivo?idArquivo=2807606&key=4d77c82bbfa4e31471d343fd381181f2) · [arquivo em sig-arq](https://sig-arq.ufpb.br/arquivos/2021093183b9ba2807606b53b6fb14d18/Res._01.2021_Consuni..pdf)
+**Aviso sobre o texto:** ATENÇÃO: o arquivo vinculado a esta resolução no SIGRH é o texto de UFPB-CONSUNI-RES-01-2021 (texto idêntico). O texto abaixo NÃO é o desta norma; as relações dele não foram atribuídas a ela. Recoletar o documento correto.
 
-> **Aviso sobre o texto:** ATENÇÃO: o arquivo vinculado a esta resolução no SIGRH é o texto de UFPB-CONSUNI-RES-01-2021 (texto idêntico). O texto abaixo NÃO é o desta norma; as relações dele não foram atribuídas a ela. Recoletar o documento correto.
+**Publicação:** Boletim de Serviço da UFPB nº 12/2021, de 09/03/2021
 
-## Relações registradas no mapa
+**Fonte oficial:** https://sigrh.ufpb.br/sigrh/downloadArquivo?idArquivo=2807606&key=4d77c82bbfa4e31471d343fd381181f2 (arquivo: https://sig-arq.ufpb.br/arquivos/2021088162c6f32845780317f9f1b6a80/BS_12-2021.pdf)
 
-**Esta norma sobre outras:**
+**Normas da UFPB que a citam (3):** UFPB-CONSEPE-RES-22-2023, UFPB-CONSEPE-RES-48-2026, UFPB-CONSEPE-RES-59-2025
 
-- nenhuma relação estrutural
-
-**Outras normas sobre esta:**
-
-- nenhuma registrada
-
-> Transcrição para consulta. Não substitui a publicação oficial (link acima). Relações extraídas automaticamente do texto e das observações do SIGRH; ver a base do Oraculovski para trecho e confiança de cada relação.
+> Transcrição para consulta, recortada da edição do Boletim de Serviço. Não substitui a publicação oficial (link acima).
 
 ---
 
 ## Texto integral
 
-SERVIÇO PÚBLICO FEDERAL
-UNIVERSIDADE FEDERAL DA PARAÍBA
-CONSELHO UNIVERSITÁRIO
-
 RESOLUÇÃO Nº 01/2021
-Aprova a concessão do Título de “Doutor
-Honoris Causa” da Universidade Federal
-da Paraíba, a Marcelo Barros de Souza.
-O Conselho Universitário da Universidade Federal da Paraíba – CONSUNI, no
-uso de suas atribuições, com base nos artigos 124, inciso III, do Regimento Geral da
-UFPB, inciso XVI, do seu Estatuto, e
-CONSIDERANDO os relevantes serviços prestados como escritor, educador e
-teólogo, com preciosos estudos para a área de Ciências das Religiões, além da militância
-social e eclesial dedicando sua vida na defesa dos Direitos Humanos, na organização e
-assessoria dos movimentos sociais e eclesiais, mas, sobretudo luta pela inclusão social
-dos pobres e marginalizados, foco da UFPB e das demais universidade públicas;
-CONSIDERANDO sua enorme contribuição enquanto diretor da educação
-básica imprimindo um espírito diferente direcionado para a educação libertadora e cidadã,
-princípios fundamentais seguidos pela UFPB;
-CONSIDERANDO a atuação imprescindível para fomentar a formação como
-professor convidado em centros de serviços à evangelização e outros organismos sociais,
-pastorais, ecumênicos e inter-religiosos, com forte compromisso com a Liberdade e a
-Diversidade Religiosas, no Brasil, na América Latia e em outros continentes;
-CONSIDERANDO seu compromisso de escritor, com publicações nacionais e
-internacionais, que tem como pressuposto a dimensão sócio-libertadora e a
-ecumenicidade que trata do apoio a causa dos trabalhadores sem-terra e dos povos
-originários (indígenas, ribeirinhos, comunidades remanescentes de quilombos); assim
-como sua voz profética na defesa da Água, como bem comum da humanidade, direito
-universal de todo ser vivo; bem como sua dedicação no campo da Ecoteologia, com
-vários publicações sobre o cuidado com o ambiente e a necessidade de uma
-espiritualidade ecológica;
-CONSIDERANDO ser a opção da UFPB abrir suas portas ao mundo para
-reconhecer na sabedoria, que está para além dos centros acadêmicos, Marcelo Barros de
-Souza, incansavelmente, foi e continua semeando paz, esperanças e se colocando a
-serviço das pessoas, especialmente dos pequeninos;
 
-
-
-CONSIDERANDO que o trabalho de Marcelo Barros de Souza é essencialmente
-inter e transdisciplinar, metodologicamente muito sério e profundo, dialogando com as
-correntes mais atuais e dinâmicas da Academia, mas ao mesmo tempo com profunda
-liberdade de inserção no meio dos grupos de militância social e junto com as pessoas que
-se propõem a transformar esse mundo fraternalmente para melhor;
-CONSIDERANDO, por fim, a aprovação na reunião extraordinária do
-CONSUNI nº 08/2020, realizada no dia 09 de novembro de 2020 (Processo nº
-23074.085486/2020-63),
-
+Autoriza a criação de Componentes Curriculares Optativos
+para o Curso de Medicina Veterinária, do Centro de Ciências
+Agrárias/CCA, Campus II, desta Universidade.
+O Conselho de Ensino, Pesquisa e Extensão da Federal da Paraíba, no uso de suas atribuições de conformidade
+com a legislação em vigor, tendo em vista a deliberação adotada em plenário em reunião ocorrida no dia 22 de outubro
+de 2020 (Processo nº 23074.041034/2020-86), e
+Considerando a necessidade de atualizar e enriquecer o currículo do Curso de Bacharelado em Medicina
+Veterinária, ampliando a oferta de componentes curriculares optativos ofertadas pelo Departamento de Ciências
+Veterinárias, CCA, Campus II, desta Universidade.
 RESOLVE:
-Art 1º. Conferir a Marcelo Barros de Souza o Título de Doutor “Honoris Causa”
-da Universidade Federal da Paraíba.
-Art 2º. Autorizar o Reitor a adotar as providências cabíveis para a entrega do
-referido título.
-Art 3º. A presente resolução entra em vigor na data de sua assinatura.
-
-Conselho Universitário da Universidade Federal da Paraíba, João Pessoa, 23 de
+Art. 1º Criar os Componentes Curriculares Optativos, com respectivas cargas-horárias e ementa, conforme
+Anexo I dessa Resolução.
+Art. 2º Esta Resolução entra em vigor na data de sua publicação.
+Conselho Superior de Ensino, Pesquisa e Extensão da Universidade Federal da Paraíba, em João Pessoa,18 de
 fevereiro de 2021.
-
-Valdiney Veloso Gouveia
-Presidente
-
-
-
-MINISTÉRIO DA EDUCAÇÃO
-UNIVERSIDADE FEDERAL DA PARAÍBA
-FOLHA DE ASSINATURAS
-SISTEMA INTEGRADO DE PATRIMÔNIO, ADMINISTRAÇÃO E CONTRATOS
-
-Emitido em 23/02/2021
-RESOLUÇÃO Nº 01/2021 - REITORIA SODS (11.01.74)
-(Nº do Documento: 1)
-(Nº do Protocolo: NÃO PROTOCOLADO)
-
-(Assinado digitalmente em 24/02/2021 11:00 )
 VALDINEY VELOSO GOUVEIA
-REITOR
-6338234
+PRESIDENTE
+ANEXO I à Resolução nº 01/2021 do CONSEPE, cria componentes curriculares optativos para o Curso de
+Medicina Veterinária do Centro de Ciências Agrárias/CCA, do Campus II da UFPB.
+COMPONENTES CURRICULARES OPTATIVOS
+DEPARTAMENTO DE CIÊNCIAS VETERINÁRIAS
+COMPONENTE
+CURRICULAR
 
-Para verificar a autenticidade deste documento entre em https://sipac.ufpb.br/documentos/ informando seu número: 1,
-ano: 2021, documento (espécie): RESOLUÇÃO, data de emissão: 23/02/2021 e o código de verificação:
-2be8d48139
+Créditos/Carga
+Horário
+
+PLANEJAMENTO
+SANITÁRIO DE ANIMAIS
+DE PRODUÇÃO
+
+03 Créditos/45
+Horas
+
+Estudo aplicado do sistema
+locomotor de equinos
+
+02 Créditos/30
+Horas
+
+Medicina Veterinária
+Integrativa
+
+03 Créditos/45
+Horas
+
+Medicina da produção na
+pecuária leiteira
+
+02 Créditos/30
+Horas
+
+Neuropatologia Veterinária
+Aplicada
+
+02 Créditos/30
+Horas
+
+Ementa
+Planejamento de ações para prevenção, controle e/ou erradicação de
+enfermidades que acometem os animais de produção. História natural das
+doenças e níveis de prevenção. Manejo sanitário para bovinocultura (leite e
+corte), suinocultura, caprino/ovinocultura e equideocultura. Escrituração
+zootécnica.
+Atualidades e aprofundamentos no diagnóstico e abordagem do tratamento
+clínico cirúrgico das principais enfermidades do sistema locomotor de
+equinos.
+Bases históricas, sociais e científicas das terapias alternativas e
+complementares. Abordagem holística da saúde. Principais terapias
+alternativas e complementares em medicina veterinária sistêmica.
+Estudo de diferentes aspectos da sanidade na cadeia produtiva de leite, tendo
+como base conceitos de biosseguridade, período de transição e enfermidades
+correlatas, estresse térmico e bem-estar, doenças infecciosas e seus impactos
+na produção, gerenciamento de dados e ferramentas de monitoramento da
+saúde do rebanho.
+Caracterização anatomopatológica das doenças do sistema nervoso, com
+interpretação das lesões microscópicas; Patogênese e diagnóstico das
+enfermidades que afetam o sistema nervoso dos animais domésticos,
+silvestres, animais de zoológico e exóticos; Correlação neuroradiológica,
+neurocirúrgica e neuropatológica; Classificação dos tumores cerebrais e de
+nervos periféricos; Integração da neurologia e neuropatologia na revisão de
+casos clínicos; Implicações em Saúde Pública.

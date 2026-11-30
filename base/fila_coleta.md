@@ -1,8 +1,8 @@
-# Farol Normativo · Fila de coleta (após a Rodada 5)
+# Farol Normativo · Fila de coleta (após a Rodada 6)
 
-Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto, ordenadas pelo número de resoluções da UFPB que as citam. A lista completa está em `base/nos.csv` (status_coleta diferente de "texto integral"). Status "fonte oficial não acessível": o ato foi identificado, mas não há texto em fonte oficial alcançável. Status "norma estadual ou municipal, fora da fonte federal (Rodada 4)": a citação é a lei ou decreto de outro ente federativo (Paraíba, João Pessoa, Santa Rita, Rio Tinto, Mamanguape), cuja fonte oficial não foi coletada nesta rodada. Status "citada — não localizada em fonte oficial acessível (Rodada 4)": o ato foi procurado no portal oficial e não consta do índice (ex.: pareceres antigos do CNE; portarias do MEC e da CAPES anteriores a 2013, que o índice pesquisável do DOU não cobre; Lei estadual 875/1953 ausente do SAPL da ALPB). Escopo (D104, decisão da coordenação de 02/11/2026): a fila contém só as normas da UFPB e as normas externas citadas diretamente por elas. Ficam fora, com status próprio em `nos.csv`, as alteradoras só anotadas em textos compilados (D90), os atos que só alteram ou revogam norma citada pela UFPB (coleta por demanda) e as normas citadas só por normas externas.
+Atualizada em 30/11/2026 (Rodada 6 — Boletins de Serviço). Normas citadas no acervo e ainda sem texto, ordenadas pelo número de resoluções da UFPB que as citam. A lista completa está em `base/nos.csv` (status_coleta diferente de "texto integral"). Status "fonte oficial não acessível": o ato foi identificado, mas não há texto em fonte oficial alcançável. Status "norma estadual ou municipal, fora da fonte federal (Rodada 4)": a citação é a lei ou decreto de outro ente federativo (Paraíba, João Pessoa, Santa Rita, Rio Tinto, Mamanguape), cuja fonte oficial não foi coletada nesta rodada. Status "citada — não localizada em fonte oficial acessível (Rodada 4)": o ato foi procurado no portal oficial e não consta do índice (ex.: pareceres antigos do CNE; portarias do MEC e da CAPES anteriores a 2013, que o índice pesquisável do DOU não cobre; Lei estadual 875/1953 ausente do SAPL da ALPB). Escopo (D104, decisão da coordenação de 02/11/2026): a fila contém só as normas da UFPB e as normas externas citadas diretamente por elas. Ficam fora, com status próprio em `nos.csv`, as alteradoras só anotadas em textos compilados (D90), os atos que só alteram ou revogam norma citada pela UFPB (coleta por demanda) e as normas citadas só por normas externas.
 
-## Resoluções dos conselhos superiores da UFPB sem texto (273; 266 citadas por resoluções da UFPB)
+## Resoluções dos conselhos superiores da UFPB sem texto (270; 265 citadas por resoluções da UFPB)
 
 - UFPB-CONSEPE-RES-36-1998 — citada por 15 resolução(ões) da UFPB e 15 norma(s) no total; não localizada no SIGRH
 - UFPB-CONSEPE-RES-09-1993 — citada por 11 resolução(ões) da UFPB e 11 norma(s) no total; não localizada no SIGRH
@@ -42,23 +42,24 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - UFPB-CONSUNI-RES-45-1975 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; não localizada no SIGRH
 - UFPB-CONSUNI-RES-65-1979 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; não localizada no SIGRH
 - UFPB-CONSEPE-RES-01-1990 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; não localizada no SIGRH
-- UFPB-CONSEPE-RES-01-2021 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; arquivo do SIGRH contém o texto de outra norma
 - UFPB-CONSEPE-RES-04-1992 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; não localizada no SIGRH
-- … e mais 233
+- UFPB-CONSEPE-RES-10-1975 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; não localizada no SIGRH
+- … e mais 230
 
-## MEC e autarquias (81; 81 citadas por resoluções da UFPB)
+## MEC e autarquias (83; 83 citadas por resoluções da UFPB)
 
 - BR-CNPQ-PORT-85-2011 — citada por 93 resolução(ões) da UFPB e 93 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORTNORM-18-2012 — citada por 20 resolução(ões) da UFPB e 22 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MEC-PORTNORM-18-2012 — citada por 23 resolução(ões) da UFPB e 25 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-MS-PORTINTER-278-2011 — citada por 15 resolução(ões) da UFPB e 15 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MEC-PORT-3198-2002 — citada por 11 resolução(ões) da UFPB e 11 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-CAPES-PORT-68-2004 — citada por 10 resolução(ões) da UFPB e 10 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORT-3198-2002 — citada por 8 resolução(ões) da UFPB e 8 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-SERES-IN-1-2014 — citada por 8 resolução(ões) da UFPB e 8 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-SERES-IN-1-2015 — citada por 8 resolução(ões) da UFPB e 8 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MEC-PORTNORM-21-2012 — citada por 7 resolução(ões) da UFPB e 8 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-301-1998 — citada por 7 resolução(ões) da UFPB e 7 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-646-1997 — citada por 6 resolução(ões) da UFPB e 7 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORTNORM-21-2012 — citada por 6 resolução(ões) da UFPB e 7 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-2519-2005 — citada por 6 resolução(ões) da UFPB e 6 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MEC-PORT-1095-2018 — citada por 4 resolução(ões) da UFPB e 8 norma(s) no total
 - BR-CAPES-PORT-120-2023 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-CAPES-PORT-13-2006 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-CAPES-PORT-174-2014 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
@@ -72,6 +73,8 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - BR-MEC-PORT-4059-2004 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORTINTER-1082-2009 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-1886-1994 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MEC-PORT-330-2018 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total
+- BR-CAPES-PORT-1-2010 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-CAPES-PORT-52-2002 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-MP-PORTINTER-224-2007 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-MP-PORTNORMINTER-22-2007 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
@@ -84,11 +87,8 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - BR-MEC-PORT-343-2020 — citada por 1 resolução(ões) da UFPB e 9 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-870-2008 — citada por 1 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-MEC-PORT-314-1965 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORT-330-2018 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-MEC-PORT-365-1958 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORT-381-2010 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MEC-PORTINTER-2101-2005 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- … e mais 41
+- … e mais 43
 
 ## CNE/CFE/CONAES (20; 20 citadas por resoluções da UFPB)
 
@@ -113,21 +113,27 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - BR-CNE-CP-RES-266-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 3)
 - BR-CNE-RES-3-2001 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 
-## Outros órgãos federais, conselhos profissionais e estaduais (128; 128 citadas por resoluções da UFPB)
+## Outros órgãos federais, conselhos profissionais e estaduais (138; 138 citadas por resoluções da UFPB)
 
+- BR-SGP-IN-19-2020 — citada por 22 resolução(ões) da UFPB e 22 norma(s) no total
+- BR-MPOG-SRH-PORT-1100-2006 — citada por 5 resolução(ões) da UFPB e 6 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-CFO-RES-185-1993 — citada por 5 resolução(ões) da UFPB e 5 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
+- BR-SEGEP-IN-2-2018 — citada por 4 resolução(ões) da UFPB e 5 norma(s) no total
+- BR-SGP-IN-109-2020 — citada por 4 resolução(ões) da UFPB e 5 norma(s) no total
 - BR-CFO-RES-209-1997 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - BR-MPOG-CGU-IN-1-2016 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-MPOG-SRH-PORT-1100-2006 — citada por 3 resolução(ões) da UFPB e 4 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-SRH-MP-PORT-3-2010 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total
 - BR-CFF-RES-485-2008 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CFN-RES-333-2004 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CFN-RES-600-2018 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CONFEA-RES-447-2000 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CONTER-RES-10-2011 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
+- BR-SGP-IN-36-2022 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - PB-LEI-875-1953 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CNJ-RES-228-2016 — citada por 2 resolução(ões) da UFPB e 4 norma(s) no total
 - BR-CONAMA-RES-237-1997 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-MPOG-MF-CGU-PORTINTER-507-2011 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-SGP-IN-65-2020 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-CFN-RES-227-1999 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-CFN-RES-312-2003 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-CGU-IN-13-2020 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
@@ -135,40 +141,35 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - BR-CNRMS-RES-5-2014 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - BR-CONFEA-RES-1010-2005 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-MPOG-PORT-155-2002 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-MPOG-PORT-97-2012 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-MS-PORT-453-1998 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-SETEC-PORT-24-2003 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - BR-SLTI-IN-4-2010 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-SRH-MP-PORT-222-2008 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
 - PB-CEE-RES-188-1998 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
+- BR-MS-PORT-188-2020 — citada por 1 resolução(ões) da UFPB e 4 norma(s) no total
 - BR-CGU-IN-1-2001 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-MS-PORT-687-2006 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
-- BR-SEGEP-IN-2-2018 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-ANPD-RES-18-2024 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-ANVISA-IN-60-2019 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-ANVISA-RDC-RES-275-2002 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-ANVISA-RES-336-1999 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-CFBIO-RES-227-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-154-2008 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-175-2009 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-184-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-188-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-189-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-190-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-CFBM-RES-195-2010 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- … e mais 88
+- … e mais 98
 
-## Órgão não identificado ou outra instituição (21; 21 citadas por resoluções da UFPB)
+## Órgão não identificado ou outra instituição (22; 22 citadas por resoluções da UFPB)
 
 - BR-?-IN-4-2010 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - BR-?-PORT-280-2002 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - BR-?-RES-1-2021 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-?-RES-57-2005 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - BR-?-IN-9-2011 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
+- BR-?-PORT-4-2018 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - BR-?-IN-2-2002 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-IN-4-2014 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-PORT-126-2024 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-PORT-255-2025 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- BR-?-PORT-4-2018 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- BR-?-PORT-2789-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-PORT-807-2013 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-RES-1-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-?-RES-58-1976 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
@@ -181,21 +182,23 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - OUTRO-UFRN-CONSEPE-RES-232-2021 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - OUTRO-UNESP-RES-26-2003 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 
-## Normas de unidades, pró-reitorias e reitoria da UFPB (60; 58 citadas por resoluções da UFPB)
+## Normas de unidades, pró-reitorias e reitoria da UFPB (61; 59 citadas por resoluções da UFPB)
 
 - UFPB-ESTATUTO-ANTERIOR-2002 — citada por 226 resolução(ões) da UFPB e 239 norma(s) no total; não localizada
+- UFPB-PRG-PORT-150-2020 — citada por 6 resolução(ões) da UFPB e 6 norma(s) no total
 - UFPB-PRG-PORT-25-2011 — citada por 6 resolução(ões) da UFPB e 6 norma(s) no total
 - UFPB-ETS-ON-1-2014 — citada por 5 resolução(ões) da UFPB e 5 norma(s) no total; citada — fonte oficial não acessível (Rodada 2)
 - UFPB-PRG-PORT-16-2012 — citada por 5 resolução(ões) da UFPB e 5 norma(s) no total
-- UFPB-PRPG-PORT-46-2017 — citada por 5 resolução(ões) da UFPB e 5 norma(s) no total
-- UFPB-GR-PORT-323-2020 — citada por 4 resolução(ões) da UFPB e 4 norma(s) no total
 - UFPB-PRG-PORT-04-2010 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total
 - UFPB-CCGB-CCS-RES-1-2020 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-CCHLA-RES-1-2019 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
+- UFPB-CCHSA-COC-RES-1-2017 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-GR-PORT-170-2019 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-GR-PORT-31-2026 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-GR-PORT-806-2013 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
+- UFPB-PRG-IN-01-2018 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-PRG-PORT-36-2013 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
+- UFPB-PRPG-PORT-54-2020 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total
 - UFPB-CAVN-RES-11-2019 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CBCMD-RES-3-2013 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CBIOMED-PORT-5-2021 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
@@ -204,11 +207,12 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - UFPB-CCGB-CCS-RES-1-2017 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCGB-CCS-RES-1-2018 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCGB-CCS-RES-2-2018 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-CCHSA-COC-RES-1-2017 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCHSA-PORT-131-2013 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCHSA-PORT-145-2026 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCHSA-PORT-29-2001 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CCHSA-PORT-6-2000 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- UFPB-CE-COC-RES-02-2018 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- UFPB-CI-PORT-23-2017 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CP-CAVN-RES-2-2025 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-CSEB-CCAE-RES-1-2009 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-DANCA-RES-2-2014 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
@@ -217,28 +221,36 @@ Atualizada em 02/11/2026 (Rodada 5). Normas citadas no acervo e ainda sem texto,
 - UFPB-ETS-PORT-48-2023 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-GR-PORT-02-2011 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-GR-PORT-03-1968 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-GR-PORT-154-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-GR-PORT-164-2019 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- UFPB-GR-PORT-1133-2021 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- UFPB-GR-PORT-125-2021 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - UFPB-GR-PORT-21-2025 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-GR-PORT-244-2022 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-GR-PORT-298-2012 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- UFPB-GR-PORT-343-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
-- … e mais 20
+- … e mais 21
 
-## Leis e decretos (13; 13 citadas por resoluções da UFPB)
+## Leis e decretos (24; 24 citadas por resoluções da UFPB)
 
 - BR-DL-875-1953 — citada por 9 resolução(ões) da UFPB e 9 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
+- BR-DEC-3725-2001 — citada por 6 resolução(ões) da UFPB e 7 norma(s) no total
 - BR-LEI-170-2012 — citada por 5 resolução(ões) da UFPB e 5 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-1863-2017 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-68-2012 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-875-1953 — citada por 3 resolução(ões) da UFPB e 3 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 4)
+- BR-DEC-83937-1979 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total
+- BR-DEC-8638-2016 — citada por 2 resolução(ões) da UFPB e 3 norma(s) no total
 - BR-DEC-1633-2022 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 5)
 - BR-LEI-1068-2019 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-487-1987 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-795-2011 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-LEI-8805-1999 — citada por 2 resolução(ões) da UFPB e 2 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 3)
 - BR-DL-1445-1976 — citada por 1 resolução(ões) da UFPB e 7 norma(s) no total
+- BR-LEI-9636-1998 — citada por 1 resolução(ões) da UFPB e 5 norma(s) no total
+- BR-LEI-9715-1998 — citada por 1 resolução(ões) da UFPB e 5 norma(s) no total
 - BR-DL-2140-1984 — citada por 1 resolução(ões) da UFPB e 3 norma(s) no total
+- BR-DEC-91800-1985 — citada por 1 resolução(ões) da UFPB e 2 norma(s) no total
+- BR-DEC-2-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 6)
+- BR-DEC-3-2020 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total; citada — norma estadual ou municipal, fora da fonte federal (Rodada 6)
+- BR-DEC-5992-2006 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- BR-DEC-9280-2018 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
+- BR-LEI-6120-1974 — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total
 - BR-LEI-6306-? — citada por 1 resolução(ões) da UFPB e 1 norma(s) no total; citada — não localizada em fonte oficial acessível (Rodada 5)
 
 ## Regimentos de unidades (pedido da coordenação em 02/11/2026) (17 sem texto próprio)

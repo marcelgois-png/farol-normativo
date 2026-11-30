@@ -1,0 +1,18 @@
+"""Rodada 6: acrescenta D105–D110 ao registro de divergências (idempotente)."""
+import os
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+reg = f"{REPO}/base/divergencias/registro_divergencias.md"
+s = open(reg, encoding="utf-8").read()
+LINHAS = [
+"| D105 | Res. CONSEPE 18/2019 e 15/2021 (arquivo do SIGRH sem texto) e Res. CONSEPE 01/2021 (arquivo do SIGRH com o texto de outra norma) | As três resoluções foram publicadas no Boletim de Serviço (BS 56/2019, 62/2021 e 12/2021). O texto do boletim é publicação oficial da UFPB. | Arquivo defeituoso ou trocado no SIGRH | Rodada 6: texto lido no boletim; status \"texto integral (Boletim de Serviço — SIPAC)\"; o registro do SIGRH continua como está (a correção do arquivo cabe à SODS). |",
+"| D106 | Res. CONSEPE 32/2018 (BS 55/2018), CONSUNI 01/2020 (BS 14/2020), CONSEPE 22/2020 (BS 66/2021) e CONSUNI 03/2022 (BS 10/2023) | O ato publicado no boletim com esse número tem assunto diferente do texto do SIGRH (ex.: CONSUNI 03/2022 no boletim cria o Curso Técnico em Saúde Bucal; no SIGRH concede título de Doutor Honoris Causa). Pode ser erro de numeração no boletim, ato de outro conselho com o mesmo número ou arquivo trocado no SIGRH. | Divergência boletim × SIGRH | Nenhuma alteração na base; conferir com a SODS junto com o pedido das resoluções não localizadas. Os outros 303 atos conferidos coincidem com o SIGRH. |",
+"| D107 | Res. CONSUNI 20/2018 (regimento do Comitê de Governança Digital) e 21/2018 (Curso Técnico em Análises Clínicas) | Publicadas no BS 54/2018 e ausentes do SIGRH (a numeração do CONSUNI em 2018 salta de 19 para 22 no inventário). | Ausente do SIGRH | Rodada 6: incluídas com texto do boletim. |",
+"| D108 | Citações em atos dos boletins: \"Lei nº 3.979/2020\", \"Lei nº 8.666/1933\", \"Portaria nº 243/2022\" (lida como da AGU) e \"Portaria nº 150/2020\" (lida como da Reitoria) | São a Lei 13.979/2020, a Lei 8.666/1993, a Portaria 243/2022 da Reitoria (cobrança aos cessionários, mesmo assunto da Portaria 256/2022) e a Portaria 150/2020 da PRG (o trecho diz \"da Pró-Reitoria de Graduação\"). | Erro de citação / identificação | Reidentificadas (`scripts/r6/r6_ajustes.json`, chave \"destinos\"). |",
+"| D109 | Portarias e instruções normativas de unidades que revogam ou retificam outras (\"Revogar a Portaria nº 90/GR/REITORIA/UFPB…\", \"Fica revogada a Instrução Normativa PRG nº 03/2021\") | O extrator das Rodadas 1–5, feito para resoluções, não reconhece o número com a sigla do órgão depois da barra nem a mesma sigla como órgão do próprio ato; a revogação virava REMETE A para \"BR-?-PORT\". | Método de extração | Rodada 6: extração complementar em `integra_r6.py` (revogação, retificação e alteração entre atos de unidade; ignora texto transcrito depois de \"Onde se lê\"/\"passa a vigorar\"). |",
+"| D110 | Escopo dos Boletins de Serviço | Dos 32.304 atos separados nos 405 boletins lidos, cerca de 31 mil são atos de pessoal (progressões, férias, designações, comissões, PAD). Não são normas; entram no acervo só os atos normativos (resoluções, portarias e instruções normativas que estabelecem regra, delegam competência ou revogam norma). | Decisão de escopo (Rodada 6) | Índice completo dos atos fica no acervo local (fora do repositório); as decisões ato a ato estão em `scripts/r6/decisoes_r6.tsv`. 297 boletins não foram baixados (bloqueio de download no navegador) e seguem pendentes em `base/boletins/inventario_boletins.csv`. A Portaria GR 165/2019 ficou com texto incompleto (o PDF do BS 23/2019 termina no art. 3º). |",
+]
+if "| D105 |" not in s:
+    pos = s.index("| D104 |"); fim = s.index("\n", pos) + 1
+    s = s[:fim] + "\n".join(LINHAS) + "\n" + s[fim:]
+    open(reg, "w", encoding="utf-8").write(s)
+print("ok")

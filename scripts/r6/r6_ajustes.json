@@ -1,0 +1,266 @@
+{
+ "incluir": {
+  "UFPB-CCHSA-PORT-189-2017": "estabelece parâmetros do programa de Coleta Seletiva Solidária (revisão manual)",
+  "UFPB-CI-PORT-02-2019": "estabelece regulamentações e recomendações de uso obrigatório (revisão manual)",
+  "UFPB-GR-PORT-124-2021": "revoga a Portaria 60/2021, ato normativo do acervo (revisão manual)",
+  "UFPB-GR-PORT-165-2019": "regula a jornada de trabalho dos técnico-administrativos (revisão manual)",
+  "UFPB-GR-PORT-347-2020": "retifica a Portaria 323/2020, ato normativo da fila (revisão manual)",
+  "UFPB-GR-PORT-1191-2021": "retifica a Portaria 1179/2021, ato normativo do acervo (revisão manual)",
+  "UFPB-PRG-IN-02-2021": "orientações sobre a Láurea Acadêmica Destaque da Graduação (revisão manual)",
+  "UFPB-PRPG-PORT-63-2020": "altera a Portaria 54/2020-PRPG, ato da fila (revisão manual)",
+  "UFPB-PU-PORT-105-2018": "institui parâmetros de tarifas de água e esgoto (revisão manual)",
+  "UFPB-SSG-SINFRA-PORT-03-2019": "portaria conjunta SSG/SINFRA de caráter normativo (revisão manual)"
+ },
+ "excluir": {
+  "UFPB-CDSR-RES-02-2020": "recorte do boletim só trouxe o bloco de assinatura do SIPAC; texto do ato não identificado"
+ },
+ "pendentes": {
+  "33/2017|ORDEM DE SERVIÇO N.º 03/2017/PF-UFPB/PGF/AGU": [
+   "excluir",
+   "",
+   "ato da Procuradoria Federal (AGU), não da UFPB"
+  ],
+  "61/2017|RESOLUÇÃO 01/ DE 30 DE OUTUBRO DE 2017": [
+   "incluir",
+   "UFPB-PPGQ-RES-01-2017",
+   "colegiado do PPGQ (número e ano do cabeçalho e do fecho)"
+  ],
+  "61/2017|RESOLUÇÃO 02/ DE 30 DE OUTUBRO DE 2017": [
+   "incluir",
+   "UFPB-PPGQ-RES-02-2017",
+   "colegiado do PPGQ (número e ano do cabeçalho e do fecho)"
+  ],
+  "15/2018|PORTARIA R /GR/ Nº 111": [
+   "excluir",
+   "",
+   "só revoga portaria de comissão de PAD"
+  ],
+  "8/2019|PORTARIA N.º 122/2018": [
+   "excluir",
+   "",
+   "comissão de apuração; cabeçalho é citação"
+  ],
+  "47/2019|PORTARIA N.º 003/2019 – SSG/SINFRA": [
+   "incluir",
+   "UFPB-SSG-SINFRA-PORT-03-2019",
+   "portaria conjunta SSG/SINFRA"
+  ],
+  "15/2020|PORTARIA GD/063/2020": [
+   "incluir",
+   "UFPB-CCHSA-PORT-63-2020",
+   "Direção do CCHSA (assinatura): política de sustentabilidade nas aquisições"
+  ],
+  "21/2020|INSTRUÇÃO NORMATIVA No 02/2020/PROEX/UFPB": [
+   "incluir",
+   "UFPB-PROEX-IN-02-2020",
+   "Pró-Reitoria de Extensão"
+  ],
+  "13/2021|PORTARIA IDEP/UFPB": [
+   "incluir",
+   "UFPB-IDEP-PORT-01-2021",
+   "Instituto UFPB de Desenvolvimento da Paraíba"
+  ],
+  "19/2021|RESOLUÇÃO CADM/CCSA nº 01/2021": [
+   "incluir",
+   "UFPB-CADM-CCSA-RES-01-2021",
+   "colegiado do curso de Administração (CCSA)"
+  ],
+  "30/2021|INSTRUÇÃO NORMATIVA Nº 1, DE 24 DE JUNHO DE 2021": [
+   "incluir",
+   "UFPB-PROPLAN-IN-01-2021",
+   "Pró-Reitoria de Planejamento e Desenvolvimento (ementa)"
+  ],
+  "31/2021|RESOLUÇÃO N.º 01/2021.": [
+   "incluir",
+   "UFPB-DCR-CE-RES-01-2021",
+   "colegiado do Departamento de Ciências das Religiões (CE)"
+  ],
+  "33/2021|INSTRUÇÃO NORMATIVA Nº 01/2021": [
+   "incluir",
+   "UFPB-CE-IN-01-2021",
+   "Direção do Centro de Educação (assinatura)"
+  ],
+  "42/2021|INSTRUÇÃO NORMATIVA Nº 02/2021": [
+   "incluir",
+   "UFPB-CE-IN-02-2021",
+   "Direção do Centro de Educação (assinatura)"
+  ],
+  "58/2021|INSTRUÇÃO NORMATIVA Nº 03, DE 18 DE NOVEMBRO DE 2021": [
+   "incluir",
+   "UFPB-PRG-IN-03-2021",
+   "Pró-Reitoria de Graduação (preâmbulo)"
+  ],
+  "4/2023|RESOLUÇÃO INTERNA DECA No 01/2021": [
+   "incluir",
+   "UFPB-DECA-CT-RES-01-2021",
+   "colegiado do Departamento de Engenharia Civil e Ambiental (CT)"
+  ]
+ },
+ "renomear": {
+  "UFPB-GR-IN-01-1999": [
+   "UFPB-GR-IN-01-2020",
+   "cabeçalho 'Instrução Normativa nº 01, de janeiro de 2020'; o ano 1999 veio de data citada no texto"
+  ]
+ },
+ "destinos": {
+  "UFPB-UNID-RES-07-2002": [
+   "UFPB-CONSUNI-RES-07-2002",
+   "Estatuto da UFPB"
+  ],
+  "UFPB-UNID-RES-05-2015": [
+   "UFPB-CONSUNI-RES-05-2015",
+   "Regimento da SCS aprovado pela Res. CONSUNI 05/2015"
+  ],
+  "BR-CNE-RES-1-2018": [
+   "BR-CNE-CES-RES-1-2018",
+   "especialização lato sensu (CNE/CES)"
+  ],
+  "BR-?-PORT-3-2010": [
+   "BR-SRH-MP-PORT-3-2010",
+   "Portaria Normativa SRH/MP nº 3/2010 (CISSP)"
+  ],
+  "UFPB-GR-PORT-03-2010": [
+   "BR-SRH-MP-PORT-3-2010",
+   "Portaria Normativa SRH/MP nº 3/2010 (CISSP)"
+  ],
+  "BR-?-PORT-23-2017": [
+   "UFPB-CI-PORT-23-2017",
+   "portaria do próprio CI substituída"
+  ],
+  "BR-IN-?-19-2020": [
+   "BR-SGP-IN-19-2020",
+   "IN SGP/SEDGG/ME 19/2020 (padrão D91)"
+  ],
+  "BR-IN-?-65-2020": [
+   "BR-SGP-IN-65-2020",
+   "IN SGP/SEDGG/ME 65/2020 (padrão D91)"
+  ],
+  "BR-IN-?-109-2020": [
+   "BR-SGP-IN-109-2020",
+   "IN SGP/SEDGG/ME 109/2020 (padrão D91)"
+  ],
+  "BR-IN-?-90-2021": [
+   "BR-SGP-IN-90-2021",
+   "IN SGP/SEDGG/ME 90/2021 (padrão D91)"
+  ],
+  "BR-IN-ME-90-2021": [
+   "BR-SGP-IN-90-2021",
+   "IN SGP/SEDGG/ME 90/2021 (padrão D91)"
+  ],
+  "BR-IN-SGP-90-2021": [
+   "BR-SGP-IN-90-2021",
+   "IN SGP/SEDGG/ME 90/2021 (padrão D91)"
+  ],
+  "BR-IN-SGP-36-2022": [
+   "BR-SGP-IN-36-2022",
+   "IN SGP/SEDGG/ME 36/2022 (padrão D91)"
+  ],
+  "BR-IN-SEGEP-2-2018": [
+   "BR-SEGEP-IN-2-2018",
+   "IN SEGEP/MPDG 2/2018 (padrão D91)"
+  ],
+  "BR-ON-?-2-2016": [
+   "BR-SEGRT-MP-ON-2-2016",
+   "ON SEGRT/MPDG 2/2016 (estágio)"
+  ],
+  "BR-?-PORT-2227-2019": [
+   "BR-ME-PORT-2227-2019",
+   "Portaria ME 2.227/2019 (diárias e passagens)"
+  ],
+  "BR-?-PORT-1122-2020": [
+   "BR-MCTIC-PORT-1122-2020",
+   "citada como Portaria MCTIC"
+  ],
+  "BR-?-PORT-1329-2020": [
+   "BR-MCTIC-PORT-1329-2020",
+   "citada como Portaria MCTIC"
+  ],
+  "BR-AGU-PORT-243-2022": [
+   "UFPB-GR-PORT-243-2022",
+   "a Portaria 243/2022 citada é a da Reitoria sobre cobrança aos cessionários (mesmo assunto)"
+  ],
+  "BR-?-PORT-60-2021": [
+   "UFPB-GR-PORT-60-2021",
+   "portaria da Reitoria"
+  ],
+  "BR-?-PORT-1061-2021": [
+   "UFPB-GR-PORT-1061-2021",
+   "portaria da Reitoria"
+  ],
+  "BR-?-PORT-1133-2021": [
+   "UFPB-GR-PORT-1133-2021",
+   "portaria da Reitoria"
+  ],
+  "BR-LEI-3979-2020": [
+   "BR-LEI-13979-2020",
+   "erro de número na citação (Lei 13.979/2020, emergência de saúde pública)"
+  ],
+  "BR-LEI-8666-1933": [
+   "BR-LEI-8666-1993",
+   "erro de ano na citação"
+  ],
+  "BR-LEI-8112-?": [
+   "BR-LEI-8112-1990",
+   "Lei 8.112/1990"
+  ],
+  "UFPB-GR-PORT-150-2020": [
+   "UFPB-PRG-PORT-150-2020",
+   "o trecho diz 'da Pró-Reitoria de Graduação'"
+  ],
+  "BR-IN-PRG-1-2018": [
+   "UFPB-PRG-IN-01-2018",
+   "IN da PRG"
+  ],
+  "BR-IN-PRG-2-2021": [
+   "UFPB-PRG-IN-02-2021",
+   "IN da PRG"
+  ],
+  "BR-IN-PRG-3-2021": [
+   "UFPB-PRG-IN-03-2021",
+   "IN da PRG"
+  ],
+  "BR-IN-PRG-1-2022": [
+   "UFPB-PRG-IN-01-2022",
+   "IN da PRG"
+  ],
+  "BR-IN-PRG-2-2022": [
+   "UFPB-PRG-IN-02-2022",
+   "IN da PRG"
+  ],
+  "BR-IN-?-1-2020|UFPB-PRG-IN-01-2022": [
+   "BR-SESU-IN-1-2020",
+   "citada como IN SESU nº 1/2020"
+  ],
+  "UFPB-CE-RES-2-2018": [
+   "UFPB-CE-COC-RES-02-2018",
+   "resolução do Conselho do CE"
+  ],
+  "UFPB-UNID-RES-01-2017|UFPB-PPGQ-RES-01-2020": [
+   "UFPB-PPGQ-RES-01-2017",
+   "resolução do próprio colegiado do PPGQ"
+  ],
+  "BR-DEC-2-2020": [
+   "BR-DEC-2-2020",
+   "decreto municipal de Bananeiras (status próprio, como D97)"
+  ],
+  "BR-DEC-3-2020": [
+   "BR-DEC-3-2020",
+   "decreto municipal de Solânea (status próprio, como D97)"
+  ],
+  "BR-MPOG-PORT-1100-2006": [
+   "BR-MPOG-SRH-PORT-1100-2006",
+   "ID já existente na base (Rodada 2)"
+  ],
+  "BR-MEC-PORT-4-2018": [
+   "BR-?-PORT-4-2018",
+   "Portaria Normativa nº 4/2018 do Ministério do Planejamento (citada assim); ID já existente na base"
+  ]
+ },
+ "municipais": {
+  "BR-DEC-2-2020": "Decreto municipal de Bananeiras (PB) nº 02/2020, de 16/03/2020",
+  "BR-DEC-3-2020": "Decreto municipal de Solânea (PB) nº 003/2020, de 16/03/2020"
+ },
+ "avisos": {
+  "UFPB-GR-PORT-165-2019": "a camada de texto do PDF do Boletim de Serviço nº 23/2019 termina no art. 3º desta portaria (fim do arquivo); texto incompleto — conferir as páginas no PDF ou outra publicação"
+ }
+}
