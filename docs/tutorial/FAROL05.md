@@ -41,11 +41,11 @@ A Teia fica em [https://marcelgois-png.github.io/farol-normativo/teia/](https://
 
 {{IMG:farol05-04-ficha|Ficha da Res. CONSEPE 16/2015 aberta ao clicar no nó}}
 
-**5.** Em **Vizinhança**, a **Direção** escolhe o que aparece: *O que ela cita ou afeta* (as normas em que a partida se funda e as que ela altera ou revoga), *Quem a cita ou afeta* (as normas que se fundam nela, a alteram ou a revogam) ou *Ambas*. A **Profundidade** vai de *1 salto* (só a vizinhança direta) a *3* saltos (a cadeia mais longa, como resolução → Estatuto → LDB). O ? ao lado de cada grupo explica as opções.
+**5.** Em **Vizinhança**, a **Direção** escolhe o que aparece: *Normas que ela cita* (as normas que a norma de partida cita: em que se funda, o que regulamenta, altera ou revoga; as setas saem dela), *Normas que a citam* (as normas que citam a norma de partida: as que se fundam nela, a regulamentam, alteram ou revogam; as setas chegam a ela) ou *Ambas*. Abaixo dos botões, uma linha lembra o que está sendo mostrado. A **Profundidade** vai de *1 salto* (só a vizinhança direta) a *3* saltos (a cadeia mais longa, como resolução → Estatuto → LDB). O ? ao lado de cada grupo explica as opções.
 
-{{IMG:farol05-05-vizinhanca|Vizinhança da Res. CONSEPE 29/2020 na direção O que ela cita ou afeta}}
+{{IMG:farol05-05-vizinhanca|Vizinhança da Res. CONSEPE 29/2020 na direção Normas que ela cita}}
 
-**6.** Em **Mapas de exemplo** há oito mapas prontos, com a partida, a direção e os filtros já ajustados: Estatuto da UFPB, Regimento Geral, Regimento dos Órgãos Deliberativos, Regimento da Reitoria, Regulamento da Graduação, DCN de Engenharia revogada, LDB e Minuta do novo Estatuto. Clique num deles para abrir o mapa.
+**6.** Em **Mapas de exemplo** (recolhido no início: clique no título para abrir) há oito mapas prontos, com a partida, a direção e os filtros já ajustados: Estatuto da UFPB, Regimento Geral, Regimento dos Órgãos Deliberativos, Regimento da Reitoria, Regulamento da Graduação, DCN de Engenharia revogada, LDB e Minuta do novo Estatuto. Clique num deles para abrir o mapa.
 
 {{IMG:farol05-06-exemplos|Lista dos mapas de exemplo}}
 

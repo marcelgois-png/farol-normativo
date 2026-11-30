@@ -46,7 +46,7 @@ A página fica em [https://marcelgois-png.github.io/farol-normativo/estrutura/](
 
 ## VIII. Nota de Rodapé
 
-- O Estatuto e a maior parte das resoluções estão no acervo com o texto originalmente publicado; as alterações aparecem como anotação sob cada artigo, com link para a norma alteradora. O Regimento Geral vem consolidado da página da SODS, com a redação revogada tachada.
+- O Estatuto e a maior parte das resoluções estão no acervo com o texto originalmente publicado; as alterações aparecem como anotação em linha no fim de cada dispositivo alcançado, com link para a norma alteradora, e os dispositivos revogados aparecem tachados. O Regimento Geral vem consolidado da página da SODS, com a redação revogada tachada.
 - A situação do Regimento da Reitoria é "conflito de vigência": os próprios textos oficiais se contradizem sobre a revogação dele. O Farol registra as duas leituras e não decide ([FAROL08](ajuda:FAROL08) e [FAROL09](ajuda:FAROL09)).
 - Os regimentos de unidades entraram na fila a pedido da coordenação do Farol, e não por citação. Número, data e ato de aprovação só aparecem depois que o texto é localizado no site da unidade, na SODS ou no SIGRH.
 

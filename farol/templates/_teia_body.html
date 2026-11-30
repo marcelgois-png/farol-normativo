@@ -39,24 +39,25 @@
         <div class="seedbox" id="seedBox"><span class="hint">Nenhuma norma de partida. Use a busca acima ou um mapa de exemplo.</span></div>
         <div class="row"><input type="text" id="collName" placeholder="Nome para salvar este mapa" aria-label="Nome do mapa" style="flex:1;min-width:0"><button class="btn" id="collSave" title="Guarda partida, direção, profundidade, filtros de relação e data">Salvar mapa</button></div>
         <details open><summary>Seus mapas</summary><div class="coll" id="collList" style="margin-top:6px"></div></details>
-        <details open><summary>Mapas de exemplo</summary><div id="presets" style="display:flex;flex-direction:column;gap:5px;margin-top:6px"></div></details>
+        <details><summary>Mapas de exemplo</summary><div id="presets" style="display:flex;flex-direction:column;gap:5px;margin-top:6px"></div></details>
       </div>
       <div class="sec">
         <div class="row"><h2 style="margin:0">Vizinhança</h2><button class="help" data-help="hViz" aria-label="Explicar">?</button></div>
         <div class="helpbox" id="hViz" hidden>
           <ul>
-            <li><b>Direção</b>: "O que ela cita ou afeta" mostra as normas para as quais a partida aponta (em que se funda, o que altera ou revoga); "Quem a cita ou afeta" mostra as que apontam para ela; "Ambas" junta as duas.</li>
+            <li><b>Direção</b>: "Normas que ela cita" mostra as normas que a norma de partida cita, isto é, em que ela se funda, o que regulamenta, altera, revoga ou supera (as setas saem da partida). "Normas que a citam" mostra as normas que citam a norma de partida, isto é, as que se fundam nela, a regulamentam, alteram, revogam ou superam (as setas chegam à partida). "Ambas" junta as duas.</li>
             <li><b>Profundidade</b>: 1 salto é só a vizinhança direta; 2 e 3 saltos incluem as vizinhas das vizinhas, isto é, a cadeia normativa mais longa (resolução → Estatuto → LDB).</li>
           </ul>
         </div>
         <div class="row">
           <span class="hint">Direção</span>
           <div class="seg" id="dir">
-            <button data-v="back" aria-pressed="false">O que ela cita ou afeta</button>
-            <button data-v="fwd" aria-pressed="false">Quem a cita ou afeta</button>
-            <button data-v="both" aria-pressed="true">Ambas</button>
+            <button data-v="back" aria-pressed="false" title="Setas que saem da partida: em que ela se funda, o que regulamenta, altera, revoga ou supera">Normas que ela cita</button>
+            <button data-v="fwd" aria-pressed="false" title="Setas que chegam à partida: normas que se fundam nela, a regulamentam, alteram, revogam ou superam">Normas que a citam</button>
+            <button data-v="both" aria-pressed="true" title="As duas direções">Ambas</button>
           </div>
         </div>
+        <p class="hint" id="dirHint" style="margin:2px 0 0"></p>
         <div class="row">
           <span class="hint">Profundidade</span>
           <div class="seg" id="depth">
@@ -100,23 +101,23 @@
               <li><b>NT</b> Em tramitação, sem força normativa (minuta do novo Estatuto).</li>
               <li><b>?</b> Órgão emissor ainda não identificado na citação.</li>
             </ul>
-            <p>Normas federais (N1 a N4) têm anel escuro no mapa. Marque ou desmarque níveis para esconder, por exemplo, toda a camada federal.</p>
+            <p>Normas federais (N1 a N4) têm anel escuro no mapa. Passe o mouse sobre um nível para ver que normas estão nele. Marque ou desmarque níveis para esconder, por exemplo, toda a camada federal.</p>
           </div>
-          <div class="row" style="margin-top:6px"><button class="btn mini" id="nivTodos">Marcar todos</button><button class="btn mini" id="nivNenhum">Nenhum</button><button class="btn mini" id="nivUfpb">Só UFPB (N5–N10)</button></div>
+          <div class="row" style="margin-top:6px"><button class="btn mini" id="nivTodos">Marcar todos</button><button class="btn mini" id="nivNenhum">Nenhum</button><button class="btn mini" id="nivUfpb">Só UFPB (N5–N13)</button></div>
           <div id="fNivel" class="row" style="margin-top:6px"></div>
         </details>
         <details><summary>Situação <button class="help" data-help="hSit" aria-label="Explicar">?</button></summary>
           <div class="helpbox" id="hSit" hidden>
-            <p>Situação de vigência de cada norma, lida no texto das normas posteriores (o SIGRH sozinho não basta).</p>
+            <p>Situação de vigência de cada norma, lida no texto das normas posteriores (o SIGRH sozinho não basta). Cada situação tem cor e <b>forma</b> próprias, para que o mapa não dependa só da cor.</p>
             <ul>
-              <li><b>vigente</b> sem alteração ou revogação registrada no acervo.</li>
-              <li><b>alterada</b> teve dispositivos alterados, revogados em parte ou superados por norma superior.</li>
-              <li><b>revogada</b> revogação expressa e integral por norma posterior.</li>
-              <li><b>não localizada</b> citada por outras normas, mas sem texto no acervo (nó fantasma, tracejado): é a fila de coleta.</li>
-              <li><b>em tramitação</b> aprovada em uma instância e pendente em outra; não vigora.</li>
-              <li><b>conflito de vigência</b> leituras contraditórias registradas como divergência, não resolvidas pelo acervo.</li>
-              <li><b>a verificar</b> o arquivo do SIGRH contém o texto de outra norma.</li>
-              <li><b>situação não registrada</b> norma ainda sem conferência de vigência.</li>
+              <li><b>vigente</b> (círculo) sem alteração ou revogação registrada no acervo.</li>
+              <li><b>alterada</b> (losango) teve dispositivos alterados, revogados em parte ou superados por norma superior.</li>
+              <li><b>revogada</b> (quadrado) revogação expressa e integral por norma posterior.</li>
+              <li><b>não localizada</b> (círculo tracejado) citada por outras normas, mas sem texto no acervo (nó fantasma, tracejado): é a fila de coleta.</li>
+              <li><b>em tramitação</b> (triângulo) aprovada em uma instância e pendente em outra; não vigora.</li>
+              <li><b>conflito de vigência</b> (estrela laranja) leituras contraditórias registradas como divergência, não resolvidas pelo acervo.</li>
+              <li><b>a verificar</b> (hexágono amarelo) o arquivo do SIGRH contém o texto de outra norma.</li>
+              <li><b>situação não registrada</b> (círculo vazado) norma ainda sem conferência de vigência.</li>
             </ul>
             <p>Com a máquina do tempo, a situação é recalculada para a data escolhida.</p>
           </div>
@@ -127,8 +128,8 @@
           <div class="helpbox" id="hTipo" hidden>
             <p>Cada seta liga a norma de origem à de destino. Os rótulos são os do projeto:</p>
             <ul>
-              <li><b>FUNDAMENTA-SE EM</b> a origem invoca o destino como base legal (considerandos, preâmbulo).</li>
-              <li><b>REGULAMENTA</b> a origem detalha ou operacionaliza o destino.</li>
+              <li><b>FUNDAMENTA-SE EM</b> (linha contínua cinza) a origem invoca o destino como base legal (considerandos, preâmbulo).</li>
+              <li><b>REGULAMENTA</b> (traço e ponto azul) a origem detalha ou operacionaliza o destino.</li>
               <li><b>ALTERA</b> a origem modifica dispositivos do destino.</li>
               <li><b>REVOGA</b> total ou parcial: a origem retira a vigência do destino.</li>
               <li><b>SUPERA</b> norma superior posterior torna sem efeito dispositivo de norma inferior, sem revogação expressa.</li>
@@ -200,6 +201,16 @@
 fetch('../dados/teia.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(D){
 const NODES=new Map(D.nodes.map(n=>[n.id,n]));
 const KIND={F:'FUNDAMENTA-SE EM',G:'REGULAMENTA',A:'ALTERA',R:'REVOGA (total)',P:'REVOGA (parcial)',S:'SUPERA',M:'REMETE A',X:'PROPÕE SUBSTITUIR',D:'DELEGA COMPETÊNCIA'};
+// forma do nó por situação (não depender só da cor): mesma regra de farol/formas.py
+const FORMA={vigente:'circulo',alterada:'losango',revogada:'quadrado',nao_localizada:'circulo',tramitacao:'triangulo',conflito:'estrela',verificar:'hexagono',desconhecida:'circulo',futuro:'circulo'};
+const NOMEFORMA={circulo:'círculo',losango:'losango',quadrado:'quadrado',triangulo:'triângulo',estrela:'estrela',hexagono:'hexágono'};
+function shapePath(f,r){const P=a=>'M'+a.map(([x,y])=>x.toFixed(2)+','+y.toFixed(2)).join('L')+'Z';
+  if(f==='losango'){const s=r*1.18;return P([[0,-s],[s,0],[0,s],[-s,0]]);}
+  if(f==='quadrado'){const s=r*.9;return P([[-s,-s],[s,-s],[s,s],[-s,s]]);}
+  if(f==='triangulo'){const s=r*1.3;return P([[0,-s],[s*.866,s*.5],[-s*.866,s*.5]]);}
+  if(f==='estrela')return P([...Array(10)].map((_,i)=>{const q=i%2?r*.62:r*1.4;return [q*Math.sin(i*Math.PI/5),-q*Math.cos(i*Math.PI/5)];}));
+  if(f==='hexagono'){const s=r*1.12;return P([...Array(6)].map((_,i)=>[s*Math.cos(i*Math.PI/3),s*Math.sin(i*Math.PI/3)]));}
+  return `M${r},0A${r},${r} 0 1,1 ${-r},0A${r},${r} 0 1,1 ${r},0Z`;}
 const SIT={vigente:'vigente',alterada:'alterada',revogada:'revogada',nao_localizada:'não localizada',tramitacao:'em tramitação',conflito:'conflito de vigência',verificar:'a verificar',desconhecida:'situação não registrada'};
 const LEVELS=['N1','N2','N3','N4','N5','N6','N7','N8','N9','N10','N11','N12','N13','NT','?'];
 const LVLNAME={N1:'Constituição',N2:'Leis',N3:'Decretos',N4:'MEC e órgãos federais',N5:'Estatuto',N6:'Regimentos comuns',N7:'Conselhos superiores',N8:'Regimentos de unidades',N9:'Reitoria e pró-reitorias',N10:'Conselhos de centro',N11:'Direções de centro',N12:'Colegiados de departamento, curso e PPG',N13:'Chefias e coordenações',NT:'Em tramitação','?':'Nível não identificado'};
@@ -236,15 +247,23 @@ const PRESETS=[
  {id:'UFPB-NT-MINUTA-ESTATUTO-2019',n:'Minuta do novo Estatuto',w:'Norma em tramitação: PROPÕE SUBSTITUIR o Estatuto vigente',dir:'both',depth:1},
 ].filter(p=>NODES.has(p.id));
 $('presets').innerHTML=PRESETS.map((p,i)=>`<button class="preset" data-i="${i}"><span class="n">${p.n}</span><span class="w">${p.w}</span></button>`).join('');
-function applyPreset(p){setSeg('dir',p.dir);setSeg('depth',String(p.depth));S.dir=p.dir;S.depth=p.depth;S.cit=!!p.cit;$('incCit').checked=S.cit;setOnlyVig(!!p.vig);setSeed(p.id);showTab('grafo');}
+function applyPreset(p){setSeg('dir',p.dir);setSeg('depth',String(p.depth));S.dir=p.dir;dirHint();S.depth=p.depth;S.cit=!!p.cit;$('incCit').checked=S.cit;setOnlyVig(!!p.vig);setSeed(p.id);showTab('grafo');}
 $('presets').addEventListener('click',ev=>{const b=ev.target.closest('.preset');if(!b)return;applyPreset(PRESETS[+b.dataset.i]);});
 
 // filtros
-$('fNivel').innerHTML=LEVELS.map(l=>`<label class="ck" title="${LVLNAME[l]}"><input type="checkbox" data-l="${l}" checked> ${l}</label>`).join('');
+const LVLDESC={N1:'Constituição Federal.',N2:'Leis, leis complementares, decretos-leis e medidas provisórias (ex.: LDB, Lei 8.112/1990).',N3:'Decretos federais.',N4:'Atos do MEC, CNE, CAPES, CGU e outros órgãos federais e conselhos profissionais: portarias, resoluções, pareceres, instruções normativas.',N5:'Estatuto da UFPB (Res. CONSUNI 07/2002) e suas alterações.',N6:'Regimentos comuns: Regimento Geral, Regimento dos Órgãos Deliberativos Superiores (Res. 279/78) e Regimento da Reitoria (Res. 257/79).',N7:'Resoluções dos conselhos superiores: CONSUNI, CONSEPE e suas câmaras, Conselho Curador (administração superior).',N8:'Regimentos de centros, pró-reitorias, superintendências e órgãos suplementares, aprovados pelo CONSUNI.',N9:'Portarias e instruções normativas da Reitoria, das pró-reitorias e dos órgãos subordinados a elas (administração superior).',N10:'Resoluções dos Conselhos de Centro (administração setorial).',N11:'Portarias e instruções normativas das Direções de Centro.',N12:'Resoluções dos colegiados departamentais, de curso de graduação e de programa de pós-graduação.',N13:'Portarias das chefias de departamento e das coordenações de curso e de programa.',NT:'Em tramitação, sem força normativa (ex.: minuta do novo Estatuto).','?':'Órgão emissor ainda não identificado na citação.'};
+$('fNivel').innerHTML=LEVELS.map(l=>`<label class="ck" data-nv="${l}" aria-describedby="nivTip"><input type="checkbox" data-l="${l}" checked> ${l}</label>`).join('');
+// explicação do nível ao passar o mouse (caixa fixa: o painel de controles corta o que sai dele)
+const nivTip=document.createElement('div');nivTip.id='nivTip';nivTip.className='nivtip';nivTip.setAttribute('role','tooltip');nivTip.hidden=true;document.body.appendChild(nivTip);
+function nivShow(lb){const l=lb.dataset.nv;nivTip.innerHTML=`<b>${l} · ${LVLNAME[l]}</b>${LVLDESC[l]}`;nivTip.hidden=false;const r=lb.getBoundingClientRect();
+  nivTip.style.left=Math.min(window.innerWidth-nivTip.offsetWidth-8,r.left)+'px';nivTip.style.top=(r.bottom+6+nivTip.offsetHeight>window.innerHeight?r.top-nivTip.offsetHeight-6:r.bottom+6)+'px';}
+$('fNivel').addEventListener('mouseover',ev=>{const lb=ev.target.closest('label[data-nv]');if(lb)nivShow(lb);});
+$('fNivel').addEventListener('focusin',ev=>{const lb=ev.target.closest('label[data-nv]');if(lb)nivShow(lb);});
+$('fNivel').addEventListener('mouseleave',()=>nivTip.hidden=true);$('fNivel').addEventListener('focusout',()=>nivTip.hidden=true);
 $('fNivel').addEventListener('change',ev=>{const l=ev.target.dataset.l;ev.target.checked?S.fN.add(l):S.fN.delete(l);render();});
-$('fSit').innerHTML=Object.keys(SIT).map(k=>`<label class="ck"><input type="checkbox" data-s="${k}" checked> <i class="sw ${k==='nao_localizada'||k==='desconhecida'?'dash':''}" style="background:var(--${({vigente:'vig',alterada:'alt',revogada:'rev',tramitacao:'nt',conflito:'cf',verificar:'cf'})[k]||'panel'})"></i>${SIT[k]}</label>`).join('');
+$('fSit').innerHTML=Object.keys(SIT).map(k=>`<label class="ck"><input type="checkbox" data-s="${k}" checked> <svg class="swf nd ${k}" viewBox="-9 -9 18 18" aria-hidden="true"><title>${NOMEFORMA[FORMA[k]]}</title><path class="sh" d="${shapePath(FORMA[k],6.2)}"/></svg>${SIT[k]}</label>`).join('');
 $('fSit').addEventListener('change',ev=>{const k=ev.target.dataset.s;ev.target.checked?S.fS.add(k):S.fS.delete(k);render();});
-const SWK={F:'<i class="sw line" style="background:var(--eF)"></i>',G:'<i class="sw line" style="background:var(--eF);height:4px"></i>',A:'<i class="sw line" style="background:var(--eA)"></i>',R:'<i class="sw line" style="background:var(--eR)"></i>',P:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--eR) 0 5px,transparent 5px 8px)"></i>',S:'<i class="sw line" style="background:var(--eS)"></i>',M:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--eM) 0 2px,transparent 2px 5px)"></i>',X:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--nt) 0 6px,transparent 6px 10px)"></i>'};
+const SWK={F:'<i class="sw line" style="background:var(--eF)"></i>',G:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--eG) 0 7px,transparent 7px 9px,var(--eG) 9px 11px,transparent 11px 13px);height:3px"></i>',A:'<i class="sw line" style="background:var(--eA)"></i>',R:'<i class="sw line" style="background:var(--eR)"></i>',P:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--eR) 0 5px,transparent 5px 8px)"></i>',S:'<i class="sw line" style="background:var(--eS)"></i>',M:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--eM) 0 2px,transparent 2px 5px)"></i>',X:'<i class="sw line" style="background:repeating-linear-gradient(90deg,var(--nt) 0 6px,transparent 6px 10px)"></i>'};
 $('fTipo').innerHTML=Object.keys(KIND).filter(k=>k!=='D').map(k=>`<label class="ck"><input type="checkbox" data-k="${k}" checked> ${SWK[k]}${KIND[k]}</label>`).join('');
 // ajuda, marcar todos, ficha recolhível
 document.querySelectorAll('button.help').forEach(bt=>bt.addEventListener('click',ev=>{ev.preventDefault();ev.stopPropagation();const box=$(bt.dataset.help);box.hidden=!box.hidden;bt.setAttribute('aria-expanded',String(!box.hidden));const det=bt.closest('details');if(det&&!box.hidden)det.open=true;}));
@@ -274,6 +293,9 @@ MS.orgao=MultiSel('fOrgao',{nome:'órgão',plural:'órgãos',opcoes:opOrg,inline
 function setSeg(id,v){[...$(id).querySelectorAll('button')].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)));}
 ['dir','depth','view'].forEach(id=>$(id).addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;setSeg(id,b.dataset.v);
   if(id==='dir')S.dir=b.dataset.v;if(id==='depth')S.depth=+b.dataset.v;if(id==='view')S.view=b.dataset.v;render(true);}));
+const DIRHINT={back:'Mostrando as normas que a partida cita (em que se funda, o que regulamenta, altera ou revoga): setas saindo dela.',fwd:'Mostrando as normas que citam a partida (as que se fundam nela, a regulamentam, alteram ou revogam): setas chegando a ela.',both:'Mostrando as duas direções: o que a partida cita e quem cita a partida.'};
+function dirHint(){$('dirHint').textContent=DIRHINT[S.dir]||'';}
+dirHint();$('dir').addEventListener('click',()=>setTimeout(dirHint,0));
 $('incCit').addEventListener('change',e=>{S.cit=e.target.checked;render(true);});
 const VIGK=['A','R','P','S','X'];
 function setOnlyVig(on){$('onlyVig').checked=on;S.fK=new Set(on?VIGK:Object.keys(KIND));$('fTipo').querySelectorAll('input').forEach(i=>i.checked=S.fK.has(i.dataset.k));}
@@ -395,7 +417,7 @@ function suggestions(id){const cited=new Map(),citing=new Map();
 
 // desenho
 const svg=d3.select('#svg');const gRoot=svg.append('g');const gBands=gRoot.append('g');const gL=gRoot.append('g');const gN=gRoot.append('g');
-svg.append('defs').html(['F','G','A','R','P','S','M','X'].map(k=>`<marker id="ar${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--e${({A:'A',R:'R',P:'R',S:'S',M:'M',X:'S'})[k]||'F'})"/></marker>`).join(''));
+svg.append('defs').html(['F','G','A','R','P','S','M','X'].map(k=>`<marker id="ar${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--e${({A:'A',R:'R',P:'R',S:'S',M:'M',X:'S',G:'G'})[k]||'F'})"/></marker>`).join(''));
 const zoom=d3.zoom().scaleExtent([.15,5]).on('zoom',ev=>gRoot.attr('transform',ev.transform));svg.call(zoom).on('dblclick.zoom',null);
 $('zIn').onclick=()=>svg.transition().call(zoom.scaleBy,1.4);$('zOut').onclick=()=>svg.transition().call(zoom.scaleBy,.7);$('zFit').onclick=fit;
 let sim=null,cur=null;
@@ -419,11 +441,11 @@ function render(relayout){if(!S.seed){return;}
   lkA.select('title').text(d=>`${NODES.get(d.e.s).l} → ${KIND[d.e.k]}${d.e.sg?' (sugestão: '+(d.e.nt||'')+')':''} → ${NODES.get(d.e.t).l}${d.e.dd?' · '+d.e.dd:''}`);
   const nd=gN.selectAll('g.nd').data(g.nodes,d=>d.id);nd.exit().remove();
   const ndE=nd.enter().append('g').attr('class','nd').call(d3.drag().on('start',(ev,d)=>{if(S.view!=='force')return;if(!ev.active&&sim)sim.alphaTarget(.3).restart();d.fx=d.x;d.fy=d.y;}).on('drag',(ev,d)=>{if(S.view!=='force')return;d.fx=ev.x;d.fy=ev.y;}).on('end',(ev,d)=>{if(S.view!=='force')return;if(!ev.active&&sim)sim.alphaTarget(0);d.fx=null;d.fy=null;}));
-  ndE.append('circle');ndE.append('text').attr('dy','.35em');ndE.append('title');
+  ndE.append('path').attr('class','sh');ndE.append('text').attr('dy','.35em');ndE.append('title');
   ndE.on('click',(ev,d)=>{ev.stopPropagation();select(d.id);}).on('dblclick',(ev,d)=>{ev.stopPropagation();setSeed(d.id);});
   const ndA=ndE.merge(nd);
   ndA.attr('class',d=>`nd ${d.sug?'sug':(sitAt(d.n,S.T)||'futuro')} ${d.id===S.seed?'seed':''} ${fed(d.n)?'federal':''} ${S.sel&&S.sel!==d.id&&!isAdj(S.sel,d.id)?'dim':''}`);
-  ndA.select('circle').attr('r',d=>d.id===S.seed?radius(d.n)+4:radius(d.n));
+  ndA.select('path.sh').attr('d',d=>shapePath(d.sug?'circulo':FORMA[sitAt(d.n,S.T)||'futuro']||'circulo',d.id===S.seed?radius(d.n)+4:radius(d.n)));
   const showAll=S.labels&&g.nodes.length<=80;
   ndA.select('text').text(d=>(showAll||d.id===S.seed||d.id===S.sel)?d.n.l:'').attr('x',d=>radius(d.n)+(d.id===S.seed?8:5));
   ndA.select('title').text(d=>`${d.n.l}\n${d.n.nv} · ${sitAt(d.n,S.T)===null?'ainda não existia nessa data':SIT[sitAt(d.n,S.T)]}${d.sug?' · sugestão ('+d.sug+')':''}\n${d.n.e||''}`);

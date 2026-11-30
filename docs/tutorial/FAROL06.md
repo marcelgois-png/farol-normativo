@@ -25,7 +25,7 @@ A Teia fica em [https://marcelgois-png.github.io/farol-normativo/teia/](https://
 
 ## VI. Passo a passo
 
-**1.** Em **Filtros**, no painel **Controles**: *Só relações que mudam vigência* deixa no mapa só ALTERA, REVOGA, SUPERA e PROPÕE SUBSTITUIR; *Incluir citações simples (REMETE A)* acrescenta as citações simples, desligadas no início por serem muitas; *Mostrar sugestões* acrescenta as normas irmãs e paralelas, em pontilhado. Abaixo vêm os grupos **Nível hierárquico** (com o atalho **Só UFPB (N5–N10)**), **Situação**, **Tipo de relação** e **Tema e órgão emissor**. **Limpar filtros** volta ao estado inicial, e o **?** de cada grupo explica as opções, com as cores e os símbolos.
+**1.** Em **Filtros**, no painel **Controles**: *Só relações que mudam vigência* deixa no mapa só ALTERA, REVOGA, SUPERA e PROPÕE SUBSTITUIR; *Incluir citações simples (REMETE A)* acrescenta as citações simples, desligadas no início por serem muitas; *Mostrar sugestões* acrescenta as normas irmãs e paralelas, em pontilhado. Abaixo vêm os grupos **Nível hierárquico** (com o atalho **Só UFPB (N5–N13)**; ao passar o mouse sobre um nível, uma caixa explica que normas estão nele), **Situação** (cada situação tem cor e forma próprias: vigente círculo, alterada losango, revogada quadrado, em tramitação triângulo, conflito de vigência estrela laranja, a verificar hexágono amarelo, não localizada círculo tracejado, situação não registrada círculo vazado), **Tipo de relação** (FUNDAMENTA-SE EM em linha cinza contínua; REGULAMENTA em traço e ponto azul) e **Tema e órgão emissor**. **Limpar filtros** volta ao estado inicial, e o **?** de cada grupo explica as opções, com as cores e os símbolos.
 
 {{IMG:farol06-01-filtros|Grupo Filtros do painel Controles}}
 

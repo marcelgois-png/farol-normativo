@@ -70,10 +70,11 @@
   </div>
   {% if n.aviso_texto %}<div class="aviso">{{ n.aviso_texto|abbr_ocr }}</div>{% endif %}
   {% if n.situacao_chave == 'revogada' %}<div class="aviso rev"><b>Norma revogada.</b> {{ n.situacao_base|ids_para_links }} O texto abaixo é a redação publicada, mantida para consulta histórica.</div>
-  {% elif n_notas %}<div class="aviso"><b>{{ n_notas }} artigo(s) com anotação de vigência.</b> Logo abaixo do caput, a anotação diz qual norma altera, revoga ou supera o artigo, com link para o texto dela.
-    {% if 'compilad' in versao or 'consolidad' in versao %}Este texto já vem consolidado da fonte oficial: a redação revogada ou substituída aparece tachada e a vigente, em seguida.{% else %}Este texto é a redação originalmente publicada: a redação nova está na norma alteradora, não aqui.{% endif %}</div>
+  {% elif n_notas %}<div class="aviso"><b>{{ n_notas }} dispositivo(s) com anotação de vigência.</b> Como nos textos compilados do planalto, a anotação fica no fim do próprio dispositivo (artigo, parágrafo, inciso ou alínea), entre parênteses, com link para a norma que o alcança; o ⓘ mostra a fonte e o trecho registrados. Dispositivo revogado aparece <span style="text-decoration:line-through;text-decoration-color:var(--eR)">tachado</span>.
+    {% if 'compilad' in versao or 'consolidad' in versao %}Este texto já vem consolidado da fonte oficial: a redação substituída aparece tachada e a vigente, em seguida.{% else %}Este texto é a redação originalmente publicada: quando o dispositivo foi alterado, a redação nova está na norma alteradora, não aqui.{% endif %}</div>
+  <div class="legenda-texto" aria-label="Legenda das anotações"><span class="ex"><span class="marca A">(Alterado pela …)</span></span><span class="ex"><span class="marca R">(Revogado pela …)</span></span><span class="ex"><span class="marca S">(Superado pela …)</span></span><span class="ex"><span style="text-decoration:line-through;text-decoration-thickness:1.5px;text-decoration-color:var(--eR);color:var(--muted)">dispositivo revogado</span></span></div>
   {% endif %}
-  <p class="hint">Transcrição para consulta; não substitui a publicação oficial. {{ n_links }} citação(ões) ligada(s) à norma citada; {{ n_arts }} artigo(s) com âncora{% if n_notas %}; {{ n_notas }} com anotação de vigência{% endif %}.</p>
+  <p class="hint">Transcrição para consulta; não substitui a publicação oficial. {{ n_links }} citação(ões) ligada(s) à norma citada; {{ n_arts }} artigo(s) com âncora{% if n_notas %}; {{ n_notas }} dispositivo(s) com anotação de vigência{% endif %}.</p>
   <div class="corpo">
   {{ texto_html|safe }}
   </div>

@@ -2,7 +2,7 @@
 
 ## I. Objetivo
 
-Orientar a leitura do texto integral de uma norma no Farol: os avisos sobre a origem do texto, a diferença entre texto consolidado e texto original, as anotações de vigência sob os artigos alcançados, a ida direta a um artigo e os links das normas citadas.
+Orientar a leitura do texto integral de uma norma no Farol: os avisos sobre a origem do texto, a diferença entre texto consolidado e texto original, as anotações de vigência no fim de cada dispositivo alcançado, a ida direta a um artigo e os links das normas citadas.
 
 ## II. Público-Alvo
 
@@ -25,15 +25,15 @@ O texto integral fica no fim da ficha de cada norma que tem texto no acervo, abe
 
 ## VI. Passo a passo
 
-**1.** Na ficha, clique em **Ir ao texto integral**. A barra do texto diz de onde ele veio (por exemplo, extração da página oficial da SODS conferida por SHA-256, camada de texto do PDF oficial ou OCR do PDF digitalizado) e se é consolidado ou original. Logo abaixo, os avisos dizem quantos artigos têm anotação de vigência e como ler o texto. A frase "Transcrição para consulta; não substitui a publicação oficial" acompanha todos os textos.
+**1.** Na ficha, clique em **Ir ao texto integral**. A barra do texto diz de onde ele veio (por exemplo, extração da página oficial da SODS conferida por SHA-256, camada de texto do PDF oficial ou OCR do PDF digitalizado) e se é consolidado ou original. Logo abaixo, os avisos dizem quantos dispositivos têm anotação de vigência e como ler o texto, com uma legenda das anotações. A frase "Transcrição para consulta; não substitui a publicação oficial" acompanha todos os textos.
 
 {{IMG:farol04-01-barra|Barra e avisos do texto integral do Regimento Geral}}
 
-**2.** No texto **consolidado** (como o Regimento Geral, vindo da página da SODS), a redação revogada ou substituída aparece tachada e a vigente vem em seguida. Sob o caput de cada artigo alcançado, o quadro **Vigência deste artigo · registrado na base** lista as normas que o alteram, revogam ou superam, com o tipo de relação, o link para a norma, o dispositivo, a data de início do efeito, a fonte, a confiança e o trecho literal.
+**2.** As anotações de vigência seguem o estilo dos textos compilados do planalto: ficam **no fim do próprio dispositivo** alcançado (artigo, parágrafo, inciso ou alínea), entre parênteses, como *(Revogado pela Res. CONSUNI 16/2025, em 30/07/2025)*, *(Alterado pela …)* ou *(Superado pela …)*. O nome da norma é link para o texto dela; o **ⓘ** mostra o tipo de relação, o dispositivo de origem, a fonte, a confiança e o trecho literal registrados na base. Dispositivo revogado aparece **tachado**, com tudo o que está abaixo dele (incisos e alíneas de um artigo revogado, por exemplo).
 
-{{IMG:farol04-02-anotacao|Artigo 20 do Regimento Geral com a redação tachada e a anotação de vigência}}
+{{IMG:farol04-02-anotacao|Inciso VI do art. 25 do Estatuto, tachado, com a anotação da revogação pela Res. CONSUNI 16/2025}}
 
-**3.** No texto **original** (como o do Estatuto e o da maioria das resoluções), o que aparece é a redação publicada. A anotação sob o artigo indica a norma que o alterou ou revogou; a redação nova está no texto dessa norma, aberto pelo link da anotação.
+**3.** No texto **original** (como o do Estatuto e o da maioria das resoluções), o que aparece é a redação publicada: a anotação *(Alterado pela …)* indica a norma que mudou o dispositivo, e a redação nova está no texto dessa norma, aberto pelo link. No texto **consolidado** (como o Regimento Geral, vindo da página da SODS, e as leis do planalto), a própria fonte já traz a redação substituída tachada, a vigente em seguida e as notas "Redação dada pela…". Quando a base só diz "parte do art. N" ou o dispositivo não é achado no texto, a anotação vai para o caput do artigo, com o nome da unidade; artigos incluídos depois (como *Art. 7º-A*) aparecem logo após o artigo-base, com borda tracejada.
 
 **4.** Para ir direto a um artigo, digite o número no campo **Ir ao art.**, à direita da barra do texto, e tecle Enter. A página desce até o artigo, que fica destacado, e o endereço da página ganha o final *#art-N* (ex.: *#art-52*). Esse endereço pode ser copiado e enviado para mostrar exatamente aquele artigo.
 

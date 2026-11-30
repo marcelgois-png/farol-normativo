@@ -36,7 +36,7 @@ _RE_ART = re.compile(
 _RE_INICIO_UNIDADE = re.compile(
     r"^\s*(?:~~)?(?:\(\*+\)\s*)*("
     r"Art(?:igo|\.)?\s*\.?\s*\d+"  # artigo
-    r"|§\s*\d*|Parágrafo\s+[úu]nico|Par[áa]grafo\s+[úu]nico"  # parágrafo
+    r"|§\s*\d*|\$\s*\d+\s*[ºo°]|Parágrafo\s+[úu]nico|Par[áa]grafo\s+[úu]nico"  # parágrafo
     r"|[IVXLC]+\s*[-–—.)]"  # inciso
     r"|[a-z]\)"  # alínea
     r"|\d+\.\s"  # item numerado
@@ -126,7 +126,7 @@ def _classe(p: str) -> str:
         return "cab"
     if _RE_ART.match(p):
         return "art"
-    if re.match(r"^\s*(?:~~)?(?:\(\*+\)\s*)*(§|Par[áa]grafo\s+[úu]nico)", p, re.I):
+    if re.match(r"^\s*(?:~~)?(?:\(\*+\)\s*)*(§|\$\s*\d|Par[áa]grafo\s+[úu]nico)", p, re.I):
         return "par"
     if re.match(r"^\s*(?:~~)?[IVXLC]+\s*[-–—.)]", p):
         return "inc"
@@ -203,17 +203,87 @@ def _ancora_dispositivo(disp: str) -> str:
     return f"#art-{m.group(1)}" + (f"-{m.group(2).upper()}" if m.group(2) else "")
 
 
-def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] | None = None) -> tuple[str, dict]:
+_RE_PAR_NUM = re.compile(r"^\s*(?:\(\*+\)\s*)*[§$]\s*(\d+)")  # "$ 1º": § lido pelo OCR
+_RE_PAR_UN = re.compile(r"^\s*(?:\(\*+\)\s*)*Par[áa]grafo\s+[úu]nico", re.I)
+_RE_INC_NUM = re.compile(r"^\s*(?:\(\*+\)\s*)*([IVXLC]+)\s*[-–—.)]")
+_RE_ALI_LET = re.compile(r"^\s*(?:\(\*+\)\s*)*([a-z])\)")
+_PROF = {"art": 0, "par": 1, "inc": 2, "ali": 3}
+_ROMANO = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def nome_unidade(alvo: tuple[str, str, str, str]) -> str:
+    """("5", "2", "III", "") → "inciso III do § 2º do art. 5º"."""
+    a, p, i, al = alvo
+    partes = []
+    if p == "*":
+        return f"parte do art. {a}"
+    if al:
+        partes.append(f"alínea {al}")
+    if i:
+        partes.append(f"inciso {i}")
+    if p == "u":
+        partes.append("parágrafo único")
+    elif p and p != "caput":
+        partes.append(f"§ {p}º" if len(p) == 1 else f"§ {p}")
+    elif p == "caput" and not i:
+        partes.append("caput")
+    num, _, suf = a.partition("-")
+    partes.append(f"art. {num}{'º' if int(num) < 10 else ''}{'-' + suf if suf else ''}")
+    return " do ".join(partes)
+
+
+def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] | None = None,
+                marcas: dict | None = None, marcador=None) -> tuple[str, dict]:
     """HTML do texto e um índice de artigos (número → âncora).
 
     ``notas`` mapeia o artigo ("12", "7-A") a um bloco HTML já pronto, inserido
-    logo após o caput da primeira ocorrência do artigo (anotações de vigência:
-    quem o altera, revoga ou supera). O texto em si não é alterado.
+    logo após o caput da primeira ocorrência do artigo.
+
+    ``marcas`` mapeia alvos (artigo, parágrafo, inciso, alínea) às relações de
+    vigência que os alcançam; ``marcador(alvo, unidade)`` devolve o HTML da marca
+    em linha, no estilo dos textos compilados ("(Revogado pela …)"), e se o
+    dispositivo deve aparecer tachado. A marca vai no fim do próprio dispositivo;
+    o que não se acha no texto vai para o caput do artigo (com o nome da unidade),
+    para depois do artigo-base (artigo incluído, "Art. 7º-A") ou para o fim.
+    O texto em si não é alterado: o tachado é só apresentação.
     """
     partes: list[str] = []
     vistos: dict[str, int] = {}
     indice: dict[str, str] = {}
     notas = notas or {}
+    marcas = marcas or {}
+    usados: set = set()
+    presentes = {_chave_artigo(p) for p in t.paragrafos if _classe(p) == "art" and not p.lstrip().startswith("~~")}
+    por_art: dict[str, list] = {}
+    for alvo in marcas:
+        por_art.setdefault(alvo[0], []).append(alvo)
+    # artigos incluídos (7-A) ausentes do texto: depois do bloco do artigo-base
+    incluidos: dict[str, list[str]] = {}
+    for a in por_art:
+        base_, _, suf = a.partition("-")
+        if a not in presentes and suf and base_ in presentes:
+            incluidos.setdefault(base_, []).append(a)
+    cur_art = None  # artigo corrente (só a primeira ocorrência conta)
+    caminho = ["", "", "", ""]
+    tachar_ate: int | None = None  # profundidade do dispositivo revogado em curso
+    pos_caput: dict[str, int] = {}  # artigo → índice em partes do caput
+
+    def marca(alvo, unidade=None):
+        usados.add(alvo)
+        return marcador(alvo, unidade) if marcador else ("", False)
+
+    def fecha_artigo():
+        if cur_art and cur_art in incluidos:
+            for a in sorted(incluidos[cur_art]):
+                ms = [marca(al, None)[0] for al in sorted(por_art[a]) if al[1:] == ("", "", "")]
+                outros = [marca(al, nome_unidade(al))[0] for al in sorted(por_art[a]) if al[1:] != ("", "", "")]
+                num, _, suf = a.partition("-")
+                rot = f"Art. {num}{'º' if int(num) < 10 else ''}-{suf}."
+                partes.append(f'<p class="art incl" id="art-{a}"><span class="rotincl">{rot}</span> '
+                              f'<span class="hint">dispositivo incluído depois da publicação; a redação está na norma que o incluiu.</span> '
+                              + " ".join(ms + outros) + "</p>")
+                indice.setdefault(a, f"art-{a}")
+
     for p in t.paragrafos:
         cl = _classe(p)
         rev = p.lstrip().startswith("~~")  # redação tachada no texto consolidado: não recebe âncora
@@ -226,6 +296,44 @@ def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] 
         if rev:
             partes.append(f'<p class="{cl} rev">{s}</p>')
             continue
+        # caminho do dispositivo (artigo, parágrafo, inciso, alínea)
+        prof = _PROF.get(cl)
+        if cl == "art":
+            fecha_artigo()
+            num = _chave_artigo(p)
+            cur_art = num if vistos.get(num, 0) == 0 else None
+            caminho = [num, "", "", ""]
+        elif cl == "par":
+            m = _RE_PAR_NUM.match(p)
+            caminho[1:] = ["u" if _RE_PAR_UN.match(p) else (m.group(1) if m else "?"), "", ""]
+        elif cl == "inc":
+            m = _RE_INC_NUM.match(p)
+            caminho[2:] = [m.group(1) if m else "?", ""]
+            if not caminho[1]:
+                caminho[1] = "caput"
+        elif cl == "ali":
+            m = _RE_ALI_LET.match(p)
+            caminho[3] = m.group(1) if m else "?"
+        elif cl in ("cab", "cab2"):
+            fecha_artigo()
+            cur_art = None
+            tachar_ate = None
+        # fim de um trecho revogado: chegou um dispositivo do mesmo nível ou acima
+        if tachar_ate is not None and prof is not None and prof <= tachar_ate:
+            tachar_ate = None
+        extra, tachar = "", False
+        if cur_art and prof is not None:
+            alvo = (cur_art, caminho[1] if cl != "art" else "", caminho[2] if prof >= 2 else "", caminho[3] if prof >= 3 else "")
+            if cl == "inc" and caminho[1] == "caput":
+                alvo = (cur_art, "caput", caminho[2], "")
+            if cl == "ali":
+                alvo = (cur_art, caminho[1], caminho[2], caminho[3])
+            if alvo in marcas:
+                h, tachar = marca(alvo)
+                extra = " " + h
+                if tachar:
+                    tachar_ate = prof
+        classe_t = " revogado" if (tachar or (tachar_ate is not None and prof is not None and prof != tachar_ate) or (tachar_ate is not None and cl == "p" and not p.lstrip().startswith("("))) else ""
         if cl == "pagina":
             partes.append(f'<div class="pagina">{s}</div>')
         elif cl == "cab":
@@ -237,9 +345,33 @@ def render_html(t: Texto, ligador: Ligador | None = None, notas: dict[str, str] 
             vistos[num] = vistos.get(num, 0) + 1
             anc = f"art-{num}" if vistos[num] == 1 else f"art-{num}-{vistos[num]}"
             indice.setdefault(num, anc)
-            partes.append(f'<p class="art" id="{anc}"><a class="anc" href="#{anc}" aria-label="Link para o artigo {num}">¶</a>{s}</p>')
+            partes.append(f'<p class="art{classe_t}" id="{anc}"><a class="anc" href="#{anc}" aria-label="Link para o artigo {num}">¶</a><span class="tx">{s}</span>{extra}</p>')
+            if vistos[num] == 1:
+                pos_caput[num] = len(partes) - 1
             if vistos[num] == 1 and num in notas:
                 partes.append(notas[num])
         else:
-            partes.append(f'<p class="{cl}">{s}</p>')
+            partes.append(f'<p class="{cl}{classe_t}"><span class="tx">{s}</span>{extra}</p>' if extra or classe_t else f'<p class="{cl}">{s}</p>')
+    fecha_artigo()
+    # alvos não achados: no caput do artigo, com o nome da unidade; ou no fim
+    sobra = []
+    for alvo in marcas:
+        if alvo in usados:
+            continue
+        if alvo[0] in pos_caput:
+            i = pos_caput[alvo[0]]
+            h, _ = marca(alvo, nome_unidade(alvo))
+            partes[i] = partes[i][: -len("</p>")] + " " + h + "</p>"
+        else:
+            sobra.append(alvo)
+    if sobra:
+        itens = "".join(f"<li><b>{nome_unidade(a)}</b> {marca(a, None)[0]}</li>" for a in sorted(sobra, key=lambda a: (_num(a[0]), a)))
+        partes.append('<div class="nota-art sobra" role="note"><span class="t">Anotações de vigência sem dispositivo localizado neste texto</span>'
+                      '<p class="hint">A base registra relações com estes dispositivos, que não foram achados no texto (numeração do OCR, anexo ou dispositivo incluído).</p>'
+                      f"<ul>{itens}</ul></div>")
     return "\n".join(partes), indice
+
+
+def _num(a: str) -> int:
+    m = re.match(r"\d+", a)
+    return int(m.group()) if m else 0

@@ -56,3 +56,23 @@ def test_artigo_com_sufixo_de_letra_e_notas():
     assert _ancora_dispositivo("art. 7º-A") == "#art-7-A"
     assert _ancora_dispositivo("arts. 139 e 172") == "#art-139"
     assert _ancora_dispositivo("ementa") == ""
+
+
+def test_alvos_do_dispositivo():
+    from farol.grafo import alvos_do_dispositivo as f
+    assert f("parágrafo único do art. 82") == [("82", "u", "", "")]
+    assert f("inciso VI do Art. 25 e o inciso XI do Art. 28") == [("25", "caput", "VI", ""), ("28", "caput", "XI", "")]
+    assert f("caput do Art.4º") == [("4", "", "", "")]
+    assert f("incisos II dos arts. 4 e 5") == [("4", "*", "", ""), ("5", "*", "", "")]
+
+
+def test_marca_em_linha_e_tachado():
+    from farol.texto import Texto
+    t = Texto("X", {}, "", ["Art. 1º Compete:", "I - isto;", "II - aquilo;", "a) detalhe;", "Art. 2º Outro."])
+    def marcador(alvo, unidade):
+        return f'<span class="marca R">({unidade or ""}Revogado)</span>', unidade is None
+    h, _ = render_html(t, None, marcas={("1", "caput", "II", ""): [1]}, marcador=marcador)
+    linhas = h.split("\n")
+    assert "revogado" in linhas[2] and "(Revogado)" in linhas[2]
+    assert "revogado" in linhas[3]          # alínea do inciso revogado
+    assert "revogado" not in linhas[1] and "revogado" not in linhas[4]

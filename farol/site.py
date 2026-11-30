@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -61,6 +62,9 @@ class Gerador:
         self.env.filters["br"] = _br
         self.env.filters["slug"] = slug
         self.env.filters["data_br"] = _data_br
+        from .formas import FORMA_SITUACAO, NOME_FORMA, caminho
+        self.env.globals["forma"] = lambda k, r=13, c=22: caminho(FORMA_SITUACAO.get(k, "circulo"), r, c, c)
+        self.env.globals["nome_forma"] = lambda k: NOME_FORMA[FORMA_SITUACAO.get(k, "circulo")]
         self.env.filters["nome_situacao"] = lambda k: NOME_SITUACAO.get(k, k)
         self.env.filters["nome_nivel"] = lambda k: NOME_NIVEL.get(k, k)
         self.env.filters["rotulo"] = lambda i: b.normas[i].rotulo if i in b.normas else fn_rotulo(i)
@@ -137,6 +141,64 @@ class Gerador:
         m = dict(self.meta_teia)
         self._render("index.html", "index.html", "./", secao="inicio", meta={**self.meta, **m}, destaques=dest)
 
+    _MASC = ("Dec", "Parecer", "Ato", "Regimento", "Estatuto", "Ofício", "Despacho", "Edital", "Ac")
+
+    def _marcador(self, n: Norma, marcas: dict):
+        """Marca em linha, no estilo dos textos compilados: "(Revogado pela Res. X, em 12/05/2011)".
+        Devolve (html, tachar): o dispositivo fica tachado só com revogação já em efeito,
+        fora de conflito de vigência e sem alteração posterior registrada no mesmo dispositivo."""
+        b = self.base
+        hoje = date.today().isoformat()
+        conflito = n.situacao_chave in ("conflito", "verificar")
+
+        def um(alvo, r, unidade):
+            o = b.normas.get(r.origem)
+            rot = o.rotulo if o else fn_rotulo(r.origem)
+            art = "pelo" if rot.startswith(self._MASC) else "pela"
+            fem = bool(alvo[3]) and not unidade
+            ef = grafo._data_norm(r.inicio_efeito)
+            futuro = bool(ef) and ef > hoje
+            if r.tipo.startswith("REVOGA"):
+                verbo = f"Revogação programada {art}" if futuro else ("Revogada " if fem else "Revogado ") + art
+            elif r.tipo == "SUPERA":
+                verbo = ("Superada " if fem else "Superado ") + art
+            else:
+                verbo = ("Alterada " if fem else "Alterado ") + art
+            anc = (mod_texto._ancora_dispositivo(r.disp_origem) or "#texto") if (o and o.texto_path) else ""
+            link = (f'<a href="../../norma/{slug(r.origem)}/{anc}" target="_blank" rel="noopener">{html.escape(rot)}</a>'
+                    if o else html.escape(rot))
+            quando = (" a partir de " if futuro else ", em ") + _data_br(r.inicio_efeito) if r.inicio_efeito else ""
+            det = [r.tipo]
+            if r.disp_origem and r.disp_origem != "norma inteira":
+                det.append(f"dispositivo de origem: {r.disp_origem}")
+            det.append(f"dispositivo alcançado (base): {r.disp_destino}")
+            if r.ressalva:
+                det.append(r.ressalva)
+            det.append(f"fonte: {r.base or '—'}" + (f", confiança {r.confianca}" if r.confianca else ""))
+            if r.trecho:
+                det.append(f"“{r.trecho[:300]}{'…' if len(r.trecho) > 300 else ''}”")
+            if r.tipo == "ALTERA" and not unidade:
+                det.append("A nova redação está no texto da norma alteradora.")
+            tip = html.escape(" · ".join(det), quote=True)
+            pre = f"{html.escape(unidade)}: " if unidade else ""
+            return (f'<span class="marca {r.chave}">({pre}{verbo} {link}{quando}'
+                    f'<abbr class="tip" tabindex="0" data-tip="{tip}" aria-label="detalhes">ⓘ</abbr>)</span>'), futuro
+
+        def marcador(alvo, unidade):
+            rels = marcas.get(alvo, [])
+            partes, tachar = [], False
+            ult_rev = None
+            for r in rels:
+                h, futuro = um(alvo, r, unidade)
+                partes.append(h)
+                if r.tipo.startswith("REVOGA") and not futuro:
+                    tachar, ult_rev = True, grafo._data_norm(r.inicio_efeito) or ""
+            if tachar and any(r.tipo == "ALTERA" and (grafo._data_norm(r.inicio_efeito) or "") > (ult_rev or "") for r in rels):
+                tachar = False  # alteração posterior à revogação: leitura em conflito, não se tacha
+            return " ".join(partes), (tachar and not conflito and unidade is None)
+
+        return marcador
+
     def _nota_artigo(self, art: str, rels: list) -> str:
         """Bloco HTML inserido sob o caput do artigo: quem o altera, revoga ou supera."""
         b = self.base
@@ -175,10 +237,10 @@ class Gerador:
                 try:
                     t = mod_texto.ler(n.texto_path)
                     lig = mod_texto.Ligador(grafo.citacoes_para_links(b, n), prefixo="../../norma/")
-                    notas = {a: self._nota_artigo(a, rels) for a, rels in grafo.notas_por_artigo(b, n.id).items()}
-                    texto_html, indice = mod_texto.render_html(t, lig, notas)
+                    marcas = grafo.notas_por_dispositivo(b, n.id)
+                    texto_html, indice = mod_texto.render_html(t, lig, marcas=marcas, marcador=self._marcador(n, marcas))
                     n_links, n_arts = lig.contagem, len(indice)
-                    n_notas = sum(1 for a in notas if a in indice)
+                    n_notas = sum(1 for a in marcas if a[0] in indice)
                     versao = str(t.cabecalho.get("versao") or "")
                     feitos_texto += 1
                     self.contadores["textos"] += 1

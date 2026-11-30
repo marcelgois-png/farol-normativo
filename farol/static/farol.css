@@ -13,7 +13,7 @@
   --fg:#15223a; --muted:#53627a; --faint:#8692a6;
   --accent:#284f9e; --accent-dark:#1e3766; --accent-soft:#e4edf8; --ink-title:#1e3766;
   /* situação das normas (derivada da paleta oficial) */
-  --vig:#284f9e; --alt:#ce9c30; --rev:#2a2a2a; --nl:#8d8d8d; --nt:#92c3eb; --cf:#e76d27;
+  --vig:#284f9e; --alt:#ce9c30; --rev:#2a2a2a; --nl:#8d8d8d; --nt:#92c3eb; --cf:#e76d27; --vf:#ffc636; --eG:#284f9e;
   /* arestas: A altera, R revoga, S supera, F fundamenta/regulamenta, M remete (citação) */
   --eA:#ce9c30; --eR:#e76d27; --eS:#1e3766; --eF:#7b879b; --eM:#bcbcbc;
   --display:"IBM Plex Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -28,14 +28,14 @@
   --bg:#0f1727; --dot:rgba(146,195,235,.07); --panel:#162036; --panel2:#1b2740; --line:#2b3b5c;
   --fg:#e8edf6; --muted:#a7b4c9; --faint:#74839c;
   --accent:#92c3eb; --accent-dark:#92c3eb; --accent-soft:#223457; --ink-title:#e8edf6;
-  --vig:#5b8ae0; --alt:#e0b24a; --rev:#b9bec8; --nl:#74839c; --nt:#92c3eb; --cf:#f0894a;
+  --vig:#5b8ae0; --alt:#e0b24a; --rev:#b9bec8; --nl:#74839c; --nt:#92c3eb; --cf:#f0894a; --vf:#ffc636; --eG:#5b8ae0;
   --eA:#e0b24a; --eR:#f08a4c; --eS:#92c3eb; --eF:#8593ab; --eM:#3b4b6b;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.45); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1727; --dot:rgba(146,195,235,.07); --panel:#162036; --panel2:#1b2740; --line:#2b3b5c;
   --fg:#e8edf6; --muted:#a7b4c9; --faint:#74839c;
   --accent:#92c3eb; --accent-dark:#92c3eb; --accent-soft:#223457; --ink-title:#e8edf6;
-  --vig:#5b8ae0; --alt:#e0b24a; --rev:#b9bec8; --nl:#74839c; --nt:#92c3eb; --cf:#f0894a;
+  --vig:#5b8ae0; --alt:#e0b24a; --rev:#b9bec8; --nl:#74839c; --nt:#92c3eb; --cf:#f0894a; --vf:#ffc636; --eG:#5b8ae0;
   --eA:#e0b24a; --eR:#f08a4c; --eS:#92c3eb; --eF:#8593ab; --eM:#3b4b6b;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.45); color-scheme:dark}
 
@@ -84,7 +84,7 @@ h3{font:600 17px/1.25 var(--display);margin:18px 0 8px}
 .pill{display:inline-flex;align-items:center;gap:6px;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
 .pill.vigente{background:var(--vig)}.pill.alterada{background:var(--alt);color:#1a1200}.pill.revogada{background:var(--rev)}
 .pill.nao_localizada,.pill.desconhecida{background:var(--panel2);color:var(--muted);border:1px dashed var(--nl)}
-.pill.tramitacao{background:var(--nt);color:#0f1727}.pill.conflito,.pill.verificar{background:var(--cf);color:#1a0d00}
+.pill.tramitacao{background:var(--nt);color:#0f1727}.pill.conflito{background:var(--cf);color:#1a0d00}.pill.verificar{background:var(--vf);color:#1a1200}
 .pill.lvl{background:var(--accent-soft);color:var(--fg)}
 .pill.g1{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}.pill.g2{background:var(--ufpb-azul-claro);color:#0f1727}.pill.g3{background:var(--ufpb-amarelo-escuro);color:#1a1200}.pill.g4{background:var(--ufpb-laranja);color:#1a0d00}.pill.g5{background:#2a2a2a;color:#fff}
 .tfiltro{display:flex;gap:8px;align-items:center;margin:8px 0;flex-wrap:wrap}
@@ -173,7 +173,7 @@ a.fn:hover{transform:translateY(-2px);box-shadow:var(--shadow);filter:saturate(1
 .rl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .rl li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
 .k{font:600 11px var(--cond);letter-spacing:.06em;padding:2px 6px;border-radius:5px;background:var(--panel2);border:1px solid var(--line);white-space:nowrap;margin-top:2px;display:inline-block}
-.k.A{border-color:var(--eA);color:var(--eA)}.k.R,.k.P{border-color:var(--eR);color:var(--eR)}.k.S{border-color:var(--eS);color:var(--eS)}.k.X{border-color:var(--nt);color:var(--nt)}
+.k.A{border-color:var(--eA);color:var(--eA)}.k.G{border-color:var(--eG);color:var(--eG)}.k.R,.k.P{border-color:var(--eR);color:var(--eR)}.k.S{border-color:var(--eS);color:var(--eS)}.k.X{border-color:var(--nt);color:var(--nt)}
 .k.sug{border-style:dashed}
 .rl li.disp{grid-template-columns:minmax(0,1fr)}.rl li.disp .k{white-space:normal;justify-self:start}
 .rl a.n{font-weight:600;text-decoration:none}
@@ -195,7 +195,18 @@ summary{cursor:pointer;font-weight:600;font-size:14px}
 .texto p.inc{margin-left:2.5em}
 .texto p.ali{margin-left:3.5em}
 .texto p.rev{color:var(--muted)}
-.texto s{text-decoration-color:var(--eR);color:var(--muted)}
+.texto s,.texto .revogado .tx{text-decoration:line-through;text-decoration-thickness:1.5px;text-decoration-color:var(--eR);color:var(--muted)}
+/* marcas de vigência em linha, no fim do dispositivo (como nos textos compilados) */
+.texto .marca{font:italic 400 13.5px/1.5 var(--body);color:var(--muted);text-decoration:none;white-space:normal}
+.texto .marca::before{content:"";display:inline-block;width:.55em;height:.55em;margin:0 .35em .08em 0;border-radius:2px;background:var(--eA);vertical-align:middle}
+.texto .marca.R::before,.texto .marca.P::before{background:var(--eR)}.texto .marca.S::before{background:var(--eS)}
+.texto .marca a{font-style:normal;font-weight:600;text-decoration:none}
+.texto .marca abbr.tip{text-decoration:none;margin-left:.25em;font-style:normal;color:var(--faint)}
+.texto .revogado .marca{text-decoration:none}
+.texto p.incl{border-left:3px dashed var(--eA);padding-left:10px;margin-left:-13px}
+.texto p.incl .rotincl{font-weight:600}
+.legenda-texto{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin:4px 0 12px}
+.legenda-texto .ex{font-family:var(--serif)}
 .texto h3.cab{font:600 15px/1.3 var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1.6em 0 .6em}
 .texto p.cab2{font-weight:600;letter-spacing:.03em;color:var(--muted)}
 .texto .pagina{color:var(--faint);font:600 11.5px var(--cond);letter-spacing:.08em;text-transform:uppercase;margin:1.2em 0 .4em}
@@ -210,6 +221,7 @@ summary{cursor:pointer;font-weight:600;font-size:14px}
 .nota-art a.n{font-weight:600;text-decoration:none}
 .nota-art .d{color:var(--muted);font-size:12.5px;flex-basis:100%}
 .nota-art .q{color:var(--muted);font-size:12.5px;font-style:italic;flex-basis:100%}
+.nota-art.sobra ul{margin:4px 0 0;padding-left:1.2em}.nota-art.sobra li{margin:3px 0}
 .nota-art .t{font:600 11px var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
 /* tabelas e listas de painéis */

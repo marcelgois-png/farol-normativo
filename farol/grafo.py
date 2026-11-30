@@ -190,3 +190,87 @@ def notas_por_artigo(b: Base, id_: str) -> dict[str, list[Relacao]]:
     for lst in notas.values():
         lst.sort(key=lambda r: (_data_norm(r.inicio_efeito) or "9999", r.origem))
     return notas
+
+
+# ---- alvos de vigência por dispositivo (artigo, parágrafo, inciso, alínea) ---
+# Um alvo é a tupla (artigo, parágrafo, inciso, alínea). Parágrafo: "" (o artigo
+# inteiro), "caput", "u" (parágrafo único) ou o número do §. Só se desce abaixo do
+# artigo quando o trecho cita um único artigo; nos demais casos o alvo é o artigo.
+_RE_PAR_UNICO = re.compile(r"par[áa]grafo\s+[úu]nico", re.I)
+_RE_PARAGRAFOS = re.compile(r"(?:§§?|par[áa]grafos?)\s*((?:\d+\s*[ºo°]?\s*(?:,|e|a)?\s*)+)", re.I)
+_RE_INCISOS = re.compile(r"\bincisos?\s+((?:[IVXLC]+\b\s*(?:,|e|a)?\s*)+)")
+_RE_ALINEAS = re.compile(r"\bal[íi]neas?\s+[\"“]?((?:[a-z]\b[\"”]?\s*(?:,|e)?\s*[\"“]?)+)", re.I)
+_RE_CAPUT = re.compile(r"\bcaput\b", re.I)
+_RE_SUBUNIDADE = re.compile(r"§|par[áa]grafo|\bincisos?\b|al[íi]neas?|\bcaput\b", re.I)
+_RE_DIVIDE = re.compile(r",?\s+e\s+(?:o|a|os|as)\s+(?=inc|§|par|al[íi]|cap|art)|,\s+(?=(?:o|a|os|as)\s+(?:inc|§|par|al[íi]))", re.I)
+
+
+def _lista(txt: str, rx: str) -> list[str]:
+    return [x for x in re.findall(rx, txt) if x.lower() not in ("e", "a")]
+
+
+def alvos_do_dispositivo(disp: str) -> list[tuple[str, str, str, str]]:
+    """"§ 2º do art. 5º" → [("5", "2", "", "")]; "incisos I e II do caput do art. 3º"
+    → [("3", "caput", "I", ""), ("3", "caput", "II", "")]; "art. 4º; art. 8º" →
+    [("4", "", "", ""), ("8", "", "", "")]."""
+    alvos: list[tuple[str, str, str, str]] = []
+
+    def junta(a):
+        if a not in alvos:
+            alvos.append(a)
+
+    segs = []
+    for seg in re.split(r";", disp or ""):
+        pedacos = [x for x in _RE_DIVIDE.split(seg) if x and x.strip()]
+        if len(pedacos) > 1 and all(len(artigos_do_dispositivo(x)) == 1 for x in pedacos):
+            segs.extend(pedacos)
+        else:
+            segs.append(seg)
+    for seg in segs:
+        arts = artigos_do_dispositivo(seg)
+        if not arts:
+            continue
+        if len(arts) > 1:
+            parte = bool(_RE_SUBUNIDADE.search(seg))  # "incisos … dos arts. 4 e 5": parte do artigo, sem saber qual
+            for a in arts:
+                junta((a, "*" if parte else "", "", ""))
+            continue
+        a = arts[0]
+        pars: list[str] = []
+        if _RE_PAR_UNICO.search(seg):
+            pars = ["u"]
+        else:
+            m = _RE_PARAGRAFOS.search(seg)
+            if m:
+                pars = _lista(m.group(1), r"\d+")
+        mi = _RE_INCISOS.search(seg)
+        incs = _lista(mi.group(1), r"[IVXLC]+") if mi else []
+        ma = _RE_ALINEAS.search(seg)
+        alis = [x.lower() for x in _lista(ma.group(1), r"\b[a-z]\b")] if ma else []
+        if len(pars) > 1:
+            incs, alis = [], []
+        if len(incs) > 1:
+            alis = []
+        if not pars and incs:
+            pars = ["caput"]
+        if not pars and _RE_CAPUT.search(seg) and not incs:
+            pars = ["caput"]
+        for p in pars or [""]:
+            for i in incs or [""]:
+                for al in (alis if i or not incs else []) or [""]:
+                    junta((a, "" if p == "caput" and not i else p, i, al))
+    return alvos
+
+
+def notas_por_dispositivo(b: Base, id_: str) -> dict[tuple[str, str, str, str], list[Relacao]]:
+    """Como ``notas_por_artigo``, mas descendo ao parágrafo, inciso e alínea
+    quando o dispositivo registrado na base permite."""
+    notas: dict[tuple[str, str, str, str], list[Relacao]] = {}
+    for r in b.entrada.get(id_, []):
+        if r.tipo not in TIPOS_VIGENCIA or r.sugestao:
+            continue
+        for alvo in alvos_do_dispositivo(r.disp_destino):
+            notas.setdefault(alvo, []).append(r)
+    for lst in notas.values():
+        lst.sort(key=lambda r: (_data_norm(r.inicio_efeito) or "9999", r.origem))
+    return notas
