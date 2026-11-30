@@ -57,7 +57,7 @@
    "farol04-03-ir-ao-art",
    "farol04-04-citacoes"
   ],
-  "bytes": 7898
+  "bytes": 8921
  },
  "FAROL05": {
   "nome": "FAROL05R00 - Farol Normativo - Teia de Normas: Norma de Partida, Vizinhança e Ficha",
@@ -72,7 +72,7 @@
    "farol05-06-exemplos",
    "farol05-07-celular"
   ],
-  "bytes": 11163
+  "bytes": 11389
  },
  "FAROL06": {
   "nome": "FAROL06R00 - Farol Normativo - Teia de Normas: Filtros, Vista, Máquina do Tempo e Mapas",
@@ -86,7 +86,7 @@
    "farol06-05-salvar",
    "farol06-06-avancada"
   ],
-  "bytes": 10127
+  "bytes": 10551
  },
  "FAROL07": {
   "nome": "FAROL07R00 - Farol Normativo - Estatuto e Regimentos",
@@ -97,7 +97,7 @@
    "farol07-02-regimentos",
    "farol07-03-unidades"
   ],
-  "bytes": 8023
+  "bytes": 8109
  },
  "FAROL08": {
   "nome": "FAROL08R00 - Farol Normativo - Quadro de Vigência",
